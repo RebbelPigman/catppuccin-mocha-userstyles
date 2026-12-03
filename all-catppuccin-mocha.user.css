@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name         Catppuccin Mocha — Everything
 @namespace    github.com/RebbelPigman
-@version      1.8.0
+@version      1.8.1
 @description  One-click install of every Catppuccin Mocha userstyle in this repo (Kick, Rumble, YouTube, YouTube Music, Google, Teams, OneDrive, GitHub, Grok, Discord, Spotify, QuillBot, Claude, DuckDuckGo, Stylus, Proton). Use this OR the per-site styles — not both. Mocha base #1e1e2e, peach primary, mauve links, sky names.
 @author       Rebbel
 @license      MIT
@@ -4334,6 +4334,13 @@
   :root[data-desktop-ui=""].dark paint #282726 directly, and
   :root[data-desktop-ui=""]:not(.light) does the same for prefers-color-scheme
   dark with no explicit class — all three need the override too.
+
+  1.0.6: theme classes (.grok-vx5nx5, .grok-zlp6fj, .grok-ca6fkf, …) re-set
+  --grok-canvas / --grok-base / --grok-pane on descendants. Inherited :root
+  !important loses to a specified value on the child, so tokens also apply
+  on html * and [class^="grok-"]. Do not paint background on html * —
+  that would slab every control. Buttons use --grok-bg-primary → --grok-base
+  (#2c2c2b / #e6e5e3) and hard hex #40403e hover.
 */
 
 @-moz-document domain("grok.com") {
@@ -4355,7 +4362,10 @@
   :root[data-desktop-ui=""].dark,
   :root[data-desktop-ui=""].light,
   :root[data-desktop-ui=""]:not(.light),
-  html[data-desktop-ui] {
+  html[data-desktop-ui],
+  html *,
+  [class^="grok-"],
+  [class*=" grok-"] {
     color-scheme: dark !important;
     scrollbar-color: #585b70 #181825;
 
@@ -4498,8 +4508,11 @@
     --grok-bg-tertiary: #313244 !important;
     --grok-bg-quaternary: #45475a !important;
     --grok-bg-primary: #313244 !important;
-    --grok-bg-primary-hover: #45475a !important;
-    --grok-bg-primary-active: #585b70 !important;
+    --grok-bg-primary-hover: #45475a !important;   /* was hard #40403e */
+    --grok-bg-primary-active: #585b70 !important;  /* was hard #1b1b1b */
+    --grok-bg-primary-disabled: #313244 !important;
+    --grok-gray-150: #313244 !important;
+    --grok-gray-1000: #181825 !important;
     --grok-bg-accent-primary: #fab387 !important;
     --grok-bg-accent-primary-hover: #f9e2af !important;
     --grok-bg-scrim: #11111bcc !important;
@@ -4527,18 +4540,37 @@
     --x-fg-secondary: #a6adc8 !important;
     --x-btn-primary: #313244 !important;
     --x-btn-primary-hover: #45475a !important;
-
-    background: #1e1e2e !important;
-    background-color: #1e1e2e !important;
-    color: #cdd6f4 !important;
   }
+
+  /* Do not set background/color on html * — that slabs every control. */
 
   /* Dec 2026 canvas redesign paints these roots #282726 directly; match
      selector-for-selector so specificity ties break on source order + !important */
   :root[data-desktop-ui=dark],
-  :root[data-desktop-ui=""].dark,
-  :root[data-desktop-ui=""]:not(.light) {
+  html[data-desktop-ui],
+  html[data-desktop-ui] body {
     background-color: #1e1e2e !important;
+    color: #cdd6f4 !important;
+  }
+
+  html.dark,
+  html.dark body {
+    background-color: #1e1e2e !important;
+    color: #cdd6f4 !important;
+  }
+
+  /* Grey buttons: --grok-bg-primary aliases --grok-base (#2c2c2b / #e6e5e3)
+     and hover is hard #40403e. Token remap on html * covers most. */
+  button,
+  [role="button"] {
+    background-color: #313244 !important;
+    color: #cdd6f4 !important;
+    border-color: #45475a !important;
+  }
+
+  button:hover,
+  [role="button"]:hover {
+    background-color: #45475a !important;
   }
 
   /* Layout shell — kill leftover pure-black slabs */
