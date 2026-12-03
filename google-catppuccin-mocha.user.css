@@ -1,8 +1,8 @@
 /* ==UserStyle==
 @name         Google Catppuccin Mocha
 @namespace    github.com/RebbelPigman
-@version      1.1.0
-@description  Catppuccin Mocha for Google: Search (incl. international TLDs + Images), Drive, Gemini, and Photos. Shared Material tokens for *.google.com, excludes accounts.google.com. Peach primary, mauve links, sky secondary names.
+@version      1.2.0
+@description  Catppuccin Mocha for Google: Search (incl. international TLDs + Images), Drive, Gemini, Photos, and Colab. Shared Material tokens for *.google.com, excludes accounts.google.com. Peach primary, mauve links, sky secondary names.
 @author       Rebbel
 @license      MIT
 @updateURL    https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/google-catppuccin-mocha.user.css
@@ -22,6 +22,8 @@
   Drive, Gemini, and Photos token maps are ported from the matching
   catppuccin/userstyles child styles (google-drive, google-gemini,
   google-photos) as Mocha hex with peach primary / mauve links.
+  Colab has no upstream port — live --colab-* tokens from
+  colab.research.google.com bundle.css (2026-12-03).
 */
 
 @-moz-document regexp("https?://(?!accounts\\.google\\.com)(?:[a-z0-9-]+\\.)*google\\.com/.*") {
@@ -641,6 +643,263 @@
   div[role="menuitem"]:hover,
   div[role="option"]:hover {
     background: #313244 !important;
+  }
+
+  ::selection {
+    background: #cba6f7;
+    color: #11111b;
+  }
+}
+
+/*
+  Colab. No catppuccin/userstyles port. Live --colab-* / --md-sys-*
+  harvest from bundle.css (2026-12-03). Force Mocha on html[theme=light]
+  and html[theme=dark] — Colab's JS theme attr cannot be set from CSS.
+  Do not paint every button: toolbar/run/menu items use those roles.
+  Output iframes are sandboxed; chrome + cell shells only.
+*/
+@-moz-document domain("colab.research.google.com"), domain("colab.google") {
+  :root,
+  html,
+  html[theme="light"],
+  html[theme="dark"],
+  html[theme="dark"].embedded {
+    color-scheme: dark !important;
+    scrollbar-color: #585b70 #181825;
+
+    --colab-primary-surface-color: #1e1e2e !important;
+    --colab-secondary-surface-color: #181825 !important;
+    --colab-surface-container-low-color: #11111b !important;
+    --colab-surface-container-color: #181825 !important;
+    --colab-surface-container-high-color: #313244 !important;
+    --colab-surface-container-highest-color: #45475a !important;
+    --colab-primary-text-color: #cdd6f4 !important;
+    --colab-primary-text-color-rgb: 205, 214, 244 !important;
+    --colab-secondary-text-color: #a6adc8 !important;
+    --colab-border-color: #45475a !important;
+    --colab-border-color-rgb: 69, 71, 90 !important;
+    --colab-bold-border-color: #585b70 !important;
+    --colab-soft-border-color: rgba(69, 71, 90, 0.5) !important;
+    --colab-divider-color: #313244 !important;
+    --colab-primary-color: #fab387 !important;
+    --colab-primary-color-rgb: 250, 179, 135 !important;
+    --colab-on-primary-color: #11111b !important;
+    --colab-primary-container-color: #45475a !important;
+    --colab-on-primary-container-color: #fab387 !important;
+    --colab-secondary-container-color: #313244 !important;
+    --colab-on-secondary-container-color: #cba6f7 !important;
+    --colab-anchor-color: #cba6f7 !important;
+    --colab-icon-color: #cdd6f4 !important;
+    --colab-editor-background: #1e1e2e !important;
+    --colab-focus-ring-color: #fab387 !important;
+    --colab-highlighted-surface-color: #313244 !important;
+    --colab-error-color: #f38ba8 !important;
+    --colab-error-container-color: #313244 !important;
+    --colab-on-error-container-color: #f38ba8 !important;
+    --colab-success-color: #a6e3a1 !important;
+    --colab-warning-color: #f9e2af !important;
+    --colab-warning-container-color: #45475a !important;
+    --colab-on-warning-container-color: #f9e2af !important;
+    --colab-inverse-surface-color: #cdd6f4 !important;
+    --colab-inverse-on-surface-color: #1e1e2e !important;
+    --colab-inverse-primary-color: #fab387 !important;
+    --colab-diff-editor-background: #181825 !important;
+    --colab-composer-diff-background: #313244 !important;
+    --colab-highlight-color: #45475a !important;
+    --colab-highlight-color-rgb: 69, 71, 90 !important;
+    --colab-comment-highlight-color: #313244 !important;
+    --colab-debugger-highlight-color: #f38ba8 !important;
+    --colab-debugger-breakpoint-color: #f38ba8 !important;
+    --colab-logo-dark: #fab387 !important;
+    --colab-logo-light: #fab387 !important;
+    --colab-scrollbar-color: rgba(205, 214, 244, 0.24) !important;
+    --colab-scrollbar-hover-color: rgba(205, 214, 244, 0.48) !important;
+    --colab-disabled-text-color: rgba(205, 214, 244, 0.38) !important;
+    --colab-disabled-border-color: rgba(205, 214, 244, 0.12) !important;
+
+    --ansi-black: #45475a !important;
+    --ansi-red: #f38ba8 !important;
+    --ansi-green: #a6e3a1 !important;
+    --ansi-yellow: #f9e2af !important;
+    --ansi-blue: #89b4fa !important;
+    --ansi-magenta: #cba6f7 !important;
+    --ansi-cyan: #89dceb !important;
+    --ansi-gray: #cdd6f4 !important;
+    --ansi-bright-black: #585b70 !important;
+    --ansi-bright-red: #f38ba8 !important;
+    --ansi-bright-green: #a6e3a1 !important;
+    --ansi-bright-yellow: #f9e2af !important;
+    --ansi-bright-blue: #89b4fa !important;
+    --ansi-bright-magenta: #f5c2e7 !important;
+    --ansi-bright-cyan: #89dceb !important;
+    --ansi-bright-gray: #cdd6f4 !important;
+
+    --md-sys-color-surface: #1e1e2e !important;
+    --md-sys-color-on-surface: #cdd6f4 !important;
+    --md-sys-color-on-surface-variant: #a6adc8 !important;
+    --md-sys-color-surface-container-low: #181825 !important;
+    --md-sys-color-surface-container: #313244 !important;
+    --md-sys-color-surface-container-high: #45475a !important;
+    --md-sys-color-surface-container-highest: #585b70 !important;
+    --md-sys-color-primary: #fab387 !important;
+    --md-sys-color-on-primary: #11111b !important;
+    --md-sys-color-primary-container: #45475a !important;
+    --md-sys-color-on-primary-container: #fab387 !important;
+    --md-sys-color-secondary-container: #313244 !important;
+    --md-sys-color-on-secondary-container: #cba6f7 !important;
+    --md-sys-color-outline: #585b70 !important;
+    --md-sys-color-outline-variant: #45475a !important;
+    --md-sys-color-error: #f38ba8 !important;
+    --md-sys-color-inverse-surface: #cdd6f4 !important;
+    --md-sys-color-inverse-on-surface: #1e1e2e !important;
+
+    --mdc-theme-primary: #fab387 !important;
+    --mdc-theme-on-primary: #11111b !important;
+    --mdc-theme-error: #f38ba8 !important;
+    --mdc-dialog-heading-ink-color: #cdd6f4 !important;
+    --mdc-dialog-content-ink-color: #cdd6f4 !important;
+    --mdc-text-field-fill-color: #313244 !important;
+    --mdc-text-field-ink-color: #cdd6f4 !important;
+    --mdc-text-field-label-ink-color: #a6adc8 !important;
+    --mdc-select-fill-color: #313244 !important;
+    --mdc-select-ink-color: #cdd6f4 !important;
+    --mdc-select-label-ink-color: #a6adc8 !important;
+
+    background: #1e1e2e !important;
+    background-color: #1e1e2e !important;
+    color: #cdd6f4 !important;
+  }
+
+  html[editor],
+  html[editor="Default Light"],
+  html[editor="Classic Light"],
+  html[editor="Classic Dark"],
+  html[editor="High Contrast Dark"] {
+    --colab-editor-background: #1e1e2e !important;
+  }
+
+  html,
+  body,
+  colab-external-homepage,
+  colab-tab-layout-container,
+  .notebook-horizontal,
+  .notebook-vertical,
+  .notebook-content,
+  .notebook-content-background,
+  .notebook-container,
+  .notebook-cell-list {
+    background: #1e1e2e !important;
+    background-color: #1e1e2e !important;
+    color: #cdd6f4 !important;
+  }
+
+  colab-notebook-toolbar,
+  .toolbar-root,
+  .header-onegoogle-container,
+  colab-status-bar,
+  colab-collaborator-bar,
+  .tab-pane-header {
+    background: #181825 !important;
+    background-color: #181825 !important;
+    color: #cdd6f4 !important;
+    border-color: #313244 !important;
+  }
+
+  colab-left-pane,
+  .colab-left-pane-nib,
+  .left-pane-top {
+    background: #181825 !important;
+    background-color: #181825 !important;
+    color: #cdd6f4 !important;
+    border-color: #313244 !important;
+  }
+
+  .left-pane-button[aria-pressed="true"],
+  .left-pane-button[aria-selected="true"] {
+    background: #313244 !important;
+    color: #fab387 !important;
+  }
+
+  colab-notebook-toolbar a,
+  colab-left-pane a,
+  .notebook-content a,
+  .markdown a {
+    color: #cba6f7 !important;
+  }
+
+  colab-notebook-toolbar a:hover,
+  .notebook-content a:hover,
+  .markdown a:hover {
+    color: #f5c2e7 !important;
+  }
+
+  input#doc-name,
+  input[aria-label*="name" i] {
+    background: #313244 !important;
+    color: #cdd6f4 !important;
+    caret-color: #fab387 !important;
+  }
+
+  .cell,
+  .notebook-cell,
+  .cell-contents,
+  .codecell-input-output,
+  .inputarea {
+    background: #1e1e2e !important;
+    color: #cdd6f4 !important;
+    border-color: #313244 !important;
+  }
+
+  .cell.text,
+  .text-cell-section-header,
+  .markdown {
+    color: #cdd6f4 !important;
+  }
+
+  .output,
+  .output-header,
+  .output-content,
+  .output-info {
+    background: #181825 !important;
+    color: #cdd6f4 !important;
+    border-color: #313244 !important;
+  }
+
+  .monaco-editor,
+  .monaco-editor-background,
+  .monaco-editor .inputarea.ime-input,
+  .margin-view-overlays {
+    background-color: #1e1e2e !important;
+  }
+
+  .monaco-editor .line-numbers,
+  .monaco-editor .current-line ~ .line-numbers {
+    color: #6c7086 !important;
+  }
+
+  .monaco-editor .mtk1 {
+    color: #cdd6f4 !important;
+  }
+
+  mwc-dialog,
+  md-dialog,
+  .mdc-dialog__surface,
+  [role="menu"],
+  [role="listbox"] {
+    background: #181825 !important;
+    background-color: #181825 !important;
+    color: #cdd6f4 !important;
+    border: 1px solid #313244 !important;
+  }
+
+  [role="menuitem"]:hover,
+  [role="option"]:hover {
+    background: #313244 !important;
+  }
+
+  colab-snackbar {
+    background: #313244 !important;
+    color: #cdd6f4 !important;
   }
 
   ::selection {
