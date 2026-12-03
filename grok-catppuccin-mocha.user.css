@@ -1,8 +1,8 @@
 /* ==UserStyle==
 @name         Grok Catppuccin Mocha
 @namespace    github.com/RebbelPigman
-@version      1.0.6
-@description  Catppuccin Mocha for grok.com. Forces Mocha over Grok's Dec 2026 data-desktop-ui canvas redesign. Tokens reapplied on html * so hashed .grok-* wrappers cannot keep #1e1d1d / #282726 / grey buttons. Peach primary, mauve links, sky accents.
+@version      1.0.7
+@description  Catppuccin Mocha for grok.com. Forces Mocha over Grok's Dec 2026 data-desktop-ui canvas. Tokens on html * (hashed .grok-* cannot keep #1e1d1d / #282726). Sidebar chats/headings stay ghost — no nuclear button paint. Peach primary, mauve links, sky accents.
 @author       Rebbel
 @license      MIT
 @updateURL    https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/grok-catppuccin-mocha.user.css
@@ -26,12 +26,11 @@
   :root[data-desktop-ui=""]:not(.light) does the same for prefers-color-scheme
   dark with no explicit class — all three need the override too.
 
-  1.0.6: theme classes (.grok-vx5nx5, .grok-zlp6fj, .grok-ca6fkf, …) re-set
-  --grok-canvas / --grok-base / --grok-pane on descendants. Inherited :root
-  !important loses to a specified value on the child, so tokens also apply
-  on html * and [class^="grok-"]. Do not paint background on html * —
-  that would slab every control. Buttons use --grok-bg-primary → --grok-base
-  (#2c2c2b / #e6e5e3) and hard hex #40403e hover.
+  1.0.6: theme classes re-set --grok-canvas / --grok-base / --grok-pane on
+  descendants, so tokens also apply on html * and [class^="grok-"].
+  1.0.7: drop nuclear button/[role=button] fills. Those turned sidebar
+  chats, section headings, Imagine/Library, and bot rows into chips.
+  Canvas stays Mocha via html * token remap; list rows stay ghost.
 */
 
 @-moz-document domain("grok.com") {
@@ -248,20 +247,6 @@
   html.dark body {
     background-color: #1e1e2e !important;
     color: #cdd6f4 !important;
-  }
-
-  /* Grey buttons: --grok-bg-primary aliases --grok-base (#2c2c2b / #e6e5e3)
-     and hover is hard #40403e. Token remap on html * covers most. */
-  button,
-  [role="button"] {
-    background-color: #313244 !important;
-    color: #cdd6f4 !important;
-    border-color: #45475a !important;
-  }
-
-  button:hover,
-  [role="button"]:hover {
-    background-color: #45475a !important;
   }
 
   /* Layout shell — kill leftover pure-black slabs */
