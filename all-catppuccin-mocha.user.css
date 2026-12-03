@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name         Catppuccin Mocha — Everything
 @namespace    github.com/RebbelPigman
-@version      1.7.2
+@version      1.8.0
 @description  One-click install of every Catppuccin Mocha userstyle in this repo (Kick, Rumble, YouTube, YouTube Music, Google, Teams, OneDrive, GitHub, Grok, Discord, Spotify, QuillBot, Claude, DuckDuckGo, Stylus, Proton). Use this OR the per-site styles — not both. Mocha base #1e1e2e, peach primary, mauve links, sky names.
 @author       Rebbel
 @license      MIT
@@ -2884,10 +2884,16 @@
 /*
   Shared painting matches every google.com host except accounts.google.com.
   Product blocks below only add what the shared tokens miss.
-  Future blocks: mail, docs, calendar, keep, photos, meet, chat.
+  Future blocks: mail, docs, calendar, keep, meet, chat (not in upstream yet).
   domain("google.com") is not used: it cannot exclude accounts, and it
   would also miss nothing we want — the regexp covers nested hosts
   such as console.cloud.google.com.
+
+  Search/Images get their own regexp below because international TLDs
+  (google.de, google.co.uk, ...) are outside the *.google.com pattern above.
+  Drive, Gemini, and Photos token maps are ported from the matching
+  catppuccin/userstyles child styles (google-drive, google-gemini,
+  google-photos) as Mocha hex with peach primary / mauve links.
 */
 
 @-moz-document regexp("https?://(?!accounts\\.google\\.com)(?:[a-z0-9-]+\\.)*google\\.com/.*") {
@@ -3074,8 +3080,156 @@
   }
 }
 
-/* Drive. Tokens come from the shared block; this only paints Drive chrome. */
+/*
+  Search + Images. Own regexp (not just *.google.com) so international
+  TLDs match too: google.de, google.co.uk, google.co.in, etc. The optional
+  www./images. prefix plus literal "google." immediately after the scheme
+  also naturally excludes accounts.google.com (its host has an "accounts."
+  prefix that neither alternative matches), so no explicit exclusion needed.
+  Token names (--gm3-sys-color-*, --uv-styles-*) ported from upstream
+  catppuccin/userstyles google.user.less; result/cite classes are long-lived
+  Search DOM hooks (.LC20lb title, .qzEoUb/.iUh30 cite breadcrumb).
+*/
+@-moz-document regexp("^https?://(www\\.|images\\.)?google\\..*") {
+  :root,
+  html,
+  body {
+    color-scheme: dark;
+    scrollbar-color: #585b70 #181825;
+
+    --gm3-sys-color-background: #1e1e2e !important;
+    --gm3-sys-color-on-background: #cdd6f4 !important;
+    --gm3-sys-color-surface: #1e1e2e !important;
+    --gm3-sys-color-surface-container-lowest: #11111b !important;
+    --gm3-sys-color-surface-container-low: #181825 !important;
+    --gm3-sys-color-surface-container: #313244 !important;
+    --gm3-sys-color-surface-container-high: #45475a !important;
+    --gm3-sys-color-surface-container-highest: #585b70 !important;
+    --gm3-sys-color-on-surface: #cdd6f4 !important;
+    --gm3-sys-color-on-surface-variant: #a6adc8 !important;
+    --gm3-sys-color-outline: #585b70 !important;
+    --gm3-sys-color-outline-variant: #45475a !important;
+    --gm3-sys-color-primary: #fab387 !important;
+    --gm3-sys-color-on-primary: #11111b !important;
+    --gm3-sys-color-secondary: #cba6f7 !important;
+    --gm3-sys-color-on-secondary: #11111b !important;
+    --gm3-sys-color-error: #f38ba8 !important;
+
+    --uv-styles-color-background: #1e1e2e !important;
+    --uv-styles-color-on-background: #cdd6f4 !important;
+    --uv-styles-color-surface: #181825 !important;
+    --uv-styles-color-surface-variant: #313244 !important;
+    --uv-styles-color-primary: #fab387 !important;
+    --uv-styles-color-on-primary: #11111b !important;
+    --uv-styles-color-link: #cba6f7 !important;
+    --uv-styles-color-outline: #45475a !important;
+
+    background: #1e1e2e !important;
+    background-color: #1e1e2e !important;
+    color: #cdd6f4 !important;
+  }
+
+  #gb,
+  #gb .gb_Z,
+  .gb_Ld,
+  .gb_cd,
+  header[role="banner"] {
+    background: #181825 !important;
+    background-color: #181825 !important;
+    color: #cdd6f4 !important;
+    border-color: #313244 !important;
+  }
+
+  #gb a,
+  #gb button,
+  .gb_A,
+  .gb_B {
+    color: #cdd6f4 !important;
+  }
+
+  #searchform,
+  .RNNXgb,
+  .gLFyf {
+    background: #313244 !important;
+    color: #cdd6f4 !important;
+  }
+
+  #search a,
+  #rso a,
+  .LC20lb,
+  h3 {
+    color: #cba6f7;
+  }
+
+  cite,
+  .qzEoUb,
+  .iUh30 {
+    color: #a6adc8 !important;
+  }
+
+  a {
+    color: #cba6f7;
+  }
+
+  a:visited {
+    color: #cba6f7 !important;
+  }
+
+  a:hover {
+    color: #f5c2e7;
+  }
+
+  #rhs,
+  .kp-wholepage,
+  [data-attrid] {
+    background: #181825 !important;
+    color: #cdd6f4 !important;
+  }
+
+  #foot,
+  #fbar {
+    background: #11111b !important;
+    color: #a6adc8 !important;
+  }
+
+  ::selection {
+    background: #cba6f7;
+    color: #11111b;
+  }
+
+  input,
+  textarea {
+    color: #cdd6f4;
+    caret-color: #fab387;
+  }
+
+  input::placeholder,
+  textarea::placeholder {
+    color: #6c7086;
+  }
+}
+
+/*
+  Drive. Shared --dt-* tokens cover the base; this block ports the rest of
+  upstream catppuccin/userstyles google-drive (--dt-*, 2026.10.17) plus Drive
+  chrome that isn't token-driven.
+*/
 @-moz-document url-prefix("https://drive.google.com/") {
+  :root,
+  html,
+  body {
+    --dt-list-item-selected: #313244 !important;
+    --dt-list-item-hover: #313244 !important;
+    --dt-icon-selected: #fab387 !important;
+    --dt-link: #cba6f7 !important;
+    --dt-link-hover: #b4befe !important;
+    --dt-focus-ring: #cba6f7 !important;
+    --dt-tooltip-background: #313244 !important;
+    --dt-tooltip-on-background: #cdd6f4 !important;
+    --dt-progress-track: #313244 !important;
+    --dt-progress-indicator: #fab387 !important;
+  }
+
   body,
   #drive-active-item-info,
   .a-s-tb-pa {
@@ -3149,7 +3303,11 @@
   }
 }
 
-/* Gemini. Own token set (--gem-sys-color--, --bard-color-synthetic--). */
+/*
+  Gemini. Own token set (--gem-sys-color--, --bard-color-synthetic--).
+  Expanded with upstream catppuccin/userstyles google-gemini (2026.08.16)
+  --bard-color-synthetic-- coverage for sidebar/input/bubble surfaces.
+*/
 @-moz-document url-prefix("https://gemini.google.com/") {
   :root,
   html,
@@ -3158,6 +3316,28 @@
   :where(.theme-host) {
     color-scheme: dark;
     --bard-color-synthetic--chat-window-surface: #1e1e2e !important;
+    --bard-color-synthetic--surface: #1e1e2e !important;
+    --bard-color-synthetic--surface-container: #313244 !important;
+    --bard-color-synthetic--surface-container-high: #45475a !important;
+    --bard-color-synthetic--on-surface: #cdd6f4 !important;
+    --bard-color-synthetic--on-surface-variant: #a6adc8 !important;
+    --bard-color-synthetic--sidebar-surface: #181825 !important;
+    --bard-color-synthetic--input-surface: #181825 !important;
+    --bard-color-synthetic--user-bubble: #313244 !important;
+    --bard-color-synthetic--primary: #fab387 !important;
+    --bard-color-synthetic--on-primary: #11111b !important;
+    --bard-color-synthetic--link: #cba6f7 !important;
+    --bard-color-main-container-background: #1e1e2e !important;
+    --bard-color-window-container-background: #1e1e2e !important;
+    --bard-color-response-container-background: #1e1e2e !important;
+    --bard-color-surface-container: #181825 !important;
+    --bard-color-surface-container-highest: #313244 !important;
+    --bard-color-neutral-90: #181825 !important;
+    --bard-color-neutral-96: #11111b !important;
+    --bard-color-form-field-placeholder: #a6adc8 !important;
+    --bard-color-footer-background: #181825 !important;
+    --bard-color-new-conversation-button: #313244 !important;
+    --bard-color-on-new-conversation-button: #cdd6f4 !important;
     --gem-sys-color--surface: #1e1e2e !important;
     --gem-sys-color--surface-surface: #1e1e2e !important;
     --gem-sys-color--surface-bright: #313244 !important;
@@ -3271,9 +3451,81 @@
 }
 
 /*
-  Future product blocks go here, same shape as Drive and Gemini.
+  Photos. GM3 tokens plus upstream catppuccin/userstyles google-photos
+  (2026.08.16) root classes: .dm7YTc is the site's own dark root, .zKHdkd
+  its light root — both forced to Mocha so Photos follows this userstyle
+  regardless of the in-app theme toggle. Chrome/UI only: photo and video
+  thumbnails are left unfiltered on purpose.
+*/
+@-moz-document domain("photos.google.com") {
+  :root,
+  html,
+  body,
+  .dm7YTc,
+  .zKHdkd {
+    color-scheme: dark !important;
+    --gm3-sys-color-background: #1e1e2e !important;
+    --gm3-sys-color-on-background: #cdd6f4 !important;
+    --gm3-sys-color-surface: #1e1e2e !important;
+    --gm3-sys-color-surface-container-lowest: #11111b !important;
+    --gm3-sys-color-surface-container-low: #181825 !important;
+    --gm3-sys-color-surface-container: #313244 !important;
+    --gm3-sys-color-surface-container-high: #45475a !important;
+    --gm3-sys-color-on-surface: #cdd6f4 !important;
+    --gm3-sys-color-on-surface-variant: #a6adc8 !important;
+    --gm3-sys-color-outline: #585b70 !important;
+    --gm3-sys-color-outline-variant: #45475a !important;
+    --gm3-sys-color-primary: #fab387 !important;
+    --gm3-sys-color-on-primary: #11111b !important;
+    --gm3-sys-color-secondary: #cba6f7 !important;
+    --gm3-sys-color-on-secondary: #11111b !important;
+
+    background: #1e1e2e !important;
+    color: #cdd6f4 !important;
+  }
+
+  a {
+    color: #cba6f7 !important;
+  }
+
+  [role="navigation"],
+  header,
+  c-wiz[role="navigation"] {
+    background: #181825 !important;
+    color: #cdd6f4 !important;
+    border-color: #313244 !important;
+  }
+
+  [role="navigation"] [aria-selected="true"],
+  [role="navigation"] [aria-current="page"] {
+    background: #313244 !important;
+    color: #fab387 !important;
+  }
+
+  div[role="dialog"],
+  div[role="menu"],
+  div[role="listbox"] {
+    background: #181825 !important;
+    color: #cdd6f4 !important;
+    border: 1px solid #313244 !important;
+  }
+
+  div[role="menuitem"]:hover,
+  div[role="option"]:hover {
+    background: #313244 !important;
+  }
+
+  ::selection {
+    background: #cba6f7;
+    color: #11111b;
+  }
+}
+
+/*
+  Future product blocks go here, same shape as Drive/Gemini/Photos.
   mail.google.com, docs.google.com, calendar.google.com, keep.google.com,
-  photos.google.com, meet.google.com, chat.google.com.
+  meet.google.com, chat.google.com — none of these are in
+  catppuccin/userstyles yet.
 */
 
 /* ===== teams-catppuccin-mocha.user.css ===== */
@@ -4073,6 +4325,15 @@
   utilities: .bg-black → #000, .bg-neutral-950
   plus --grok-chrome / --grok-pane / --grok-base near-black literals.
   Fix: remap palette HSL components + force surface / grok tokens on every dark root.
+
+  Dec 2026 redesign: the shell gates on html[data-desktop-ui] instead of just
+  .dark, and body background now reads var(--grok-bg-canvas) (aliases
+  --grok-canvas). Dark literals seen: --grok-canvas:#1e1d1d, --grok-pane:#282726,
+  --grok-base:#2c2c2b, --grok-base-wash:#2b1c00, --grok-elevated:#282726,
+  glass-fill:#282726a8. :root[data-desktop-ui=dark] and
+  :root[data-desktop-ui=""].dark paint #282726 directly, and
+  :root[data-desktop-ui=""]:not(.light) does the same for prefers-color-scheme
+  dark with no explicit class — all three need the override too.
 */
 
 @-moz-document domain("grok.com") {
@@ -4087,7 +4348,14 @@
   html.scheme-light,
   .scheme-light,
   .light,
-  .scheme-dark {
+  .scheme-dark,
+  :root[data-desktop-ui],
+  :root[data-desktop-ui="dark"],
+  :root[data-desktop-ui=""],
+  :root[data-desktop-ui=""].dark,
+  :root[data-desktop-ui=""].light,
+  :root[data-desktop-ui=""]:not(.light),
+  html[data-desktop-ui] {
     color-scheme: dark !important;
     scrollbar-color: #585b70 #181825;
 
@@ -4213,24 +4481,38 @@
 
     /* Newer Grok design-system tokens (dark literals were #1e1d1d / #282726 / #2c2c2b) */
     --grok-base: #1e1e2e !important;
+    --grok-base-wash: #181825 !important;      /* was #2b1c00 */
     --grok-chrome: #181825 !important;
     --grok-elevated: #181825 !important;
     --grok-pane: #1e1e2e !important;
+    --grok-canvas: #1e1e2e !important;          /* was #1e1d1d */
+    --grok-bg-canvas: #1e1e2e !important;       /* body reads this, aliases --grok-canvas */
     --grok-bg-chat: #1e1e2e !important;
     --grok-bg-chrome: #181825 !important;
     --grok-bg-sidebar: #181825 !important;
     --grok-bg-pane: #1e1e2e !important;
     --grok-bg-elevated: #181825 !important;
+    --grok-bg-hover: #313244 !important;
+    --grok-bg-active: #45475a !important;
+    --grok-bg-secondary: #181825 !important;
+    --grok-bg-tertiary: #313244 !important;
+    --grok-bg-quaternary: #45475a !important;
     --grok-bg-primary: #313244 !important;
     --grok-bg-primary-hover: #45475a !important;
     --grok-bg-primary-active: #585b70 !important;
+    --grok-bg-accent-primary: #fab387 !important;
+    --grok-bg-accent-primary-hover: #f9e2af !important;
     --grok-bg-scrim: #11111bcc !important;
+    --grok-glass-fill: #1e1e2ea8 !important;    /* was #282726a8 */
+    --grok-glass-fill-hover: #313244a8 !important;
+    --grok-icon-primary: #cdd6f4 !important;
     --grok-text-primary: #cdd6f4 !important;
     --grok-text-secondary: #a6adc8 !important;
     --grok-text-tertiary: #7f849c !important;
     --grok-text-quaternary: #6c7086 !important;
     --grok-text-chrome: #a6adc8 !important;
     --grok-text-accent-primary: #fab387 !important;
+    --grok-text-link: #cba6f7 !important;
     --grok-border-primary: #45475a !important;
     --grok-border-secondary: #313244 !important;
     --grok-border-tertiary: #313244 !important;
@@ -4249,6 +4531,14 @@
     background: #1e1e2e !important;
     background-color: #1e1e2e !important;
     color: #cdd6f4 !important;
+  }
+
+  /* Dec 2026 canvas redesign paints these roots #282726 directly; match
+     selector-for-selector so specificity ties break on source order + !important */
+  :root[data-desktop-ui=dark],
+  :root[data-desktop-ui=""].dark,
+  :root[data-desktop-ui=""]:not(.light) {
+    background-color: #1e1e2e !important;
   }
 
   /* Layout shell — kill leftover pure-black slabs */

@@ -1,8 +1,8 @@
 /* ==UserStyle==
 @name         Grok Catppuccin Mocha
 @namespace    github.com/RebbelPigman
-@version      1.0.4
-@description  Catppuccin Mocha for grok.com. Forces Mocha over Grok 2026 near-black surfaces + settings/dashboard popouts (shell, menu-panel, overlay, cmdk). Peach primary, mauve links, sky accents.
+@version      1.0.5
+@description  Catppuccin Mocha for grok.com. Forces Mocha over Grok's Dec 2026 data-desktop-ui canvas redesign + near-black surfaces + settings/dashboard popouts (shell, menu-panel, overlay, cmdk). Peach primary, mauve links, sky accents.
 @author       Rebbel
 @license      MIT
 @updateURL    https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/grok-catppuccin-mocha.user.css
@@ -16,6 +16,15 @@
   utilities: .bg-black → #000, .bg-neutral-950
   plus --grok-chrome / --grok-pane / --grok-base near-black literals.
   Fix: remap palette HSL components + force surface / grok tokens on every dark root.
+
+  Dec 2026 redesign: the shell gates on html[data-desktop-ui] instead of just
+  .dark, and body background now reads var(--grok-bg-canvas) (aliases
+  --grok-canvas). Dark literals seen: --grok-canvas:#1e1d1d, --grok-pane:#282726,
+  --grok-base:#2c2c2b, --grok-base-wash:#2b1c00, --grok-elevated:#282726,
+  glass-fill:#282726a8. :root[data-desktop-ui=dark] and
+  :root[data-desktop-ui=""].dark paint #282726 directly, and
+  :root[data-desktop-ui=""]:not(.light) does the same for prefers-color-scheme
+  dark with no explicit class — all three need the override too.
 */
 
 @-moz-document domain("grok.com") {
@@ -30,7 +39,14 @@
   html.scheme-light,
   .scheme-light,
   .light,
-  .scheme-dark {
+  .scheme-dark,
+  :root[data-desktop-ui],
+  :root[data-desktop-ui="dark"],
+  :root[data-desktop-ui=""],
+  :root[data-desktop-ui=""].dark,
+  :root[data-desktop-ui=""].light,
+  :root[data-desktop-ui=""]:not(.light),
+  html[data-desktop-ui] {
     color-scheme: dark !important;
     scrollbar-color: #585b70 #181825;
 
@@ -156,24 +172,38 @@
 
     /* Newer Grok design-system tokens (dark literals were #1e1d1d / #282726 / #2c2c2b) */
     --grok-base: #1e1e2e !important;
+    --grok-base-wash: #181825 !important;      /* was #2b1c00 */
     --grok-chrome: #181825 !important;
     --grok-elevated: #181825 !important;
     --grok-pane: #1e1e2e !important;
+    --grok-canvas: #1e1e2e !important;          /* was #1e1d1d */
+    --grok-bg-canvas: #1e1e2e !important;       /* body reads this, aliases --grok-canvas */
     --grok-bg-chat: #1e1e2e !important;
     --grok-bg-chrome: #181825 !important;
     --grok-bg-sidebar: #181825 !important;
     --grok-bg-pane: #1e1e2e !important;
     --grok-bg-elevated: #181825 !important;
+    --grok-bg-hover: #313244 !important;
+    --grok-bg-active: #45475a !important;
+    --grok-bg-secondary: #181825 !important;
+    --grok-bg-tertiary: #313244 !important;
+    --grok-bg-quaternary: #45475a !important;
     --grok-bg-primary: #313244 !important;
     --grok-bg-primary-hover: #45475a !important;
     --grok-bg-primary-active: #585b70 !important;
+    --grok-bg-accent-primary: #fab387 !important;
+    --grok-bg-accent-primary-hover: #f9e2af !important;
     --grok-bg-scrim: #11111bcc !important;
+    --grok-glass-fill: #1e1e2ea8 !important;    /* was #282726a8 */
+    --grok-glass-fill-hover: #313244a8 !important;
+    --grok-icon-primary: #cdd6f4 !important;
     --grok-text-primary: #cdd6f4 !important;
     --grok-text-secondary: #a6adc8 !important;
     --grok-text-tertiary: #7f849c !important;
     --grok-text-quaternary: #6c7086 !important;
     --grok-text-chrome: #a6adc8 !important;
     --grok-text-accent-primary: #fab387 !important;
+    --grok-text-link: #cba6f7 !important;
     --grok-border-primary: #45475a !important;
     --grok-border-secondary: #313244 !important;
     --grok-border-tertiary: #313244 !important;
@@ -192,6 +222,14 @@
     background: #1e1e2e !important;
     background-color: #1e1e2e !important;
     color: #cdd6f4 !important;
+  }
+
+  /* Dec 2026 canvas redesign paints these roots #282726 directly; match
+     selector-for-selector so specificity ties break on source order + !important */
+  :root[data-desktop-ui=dark],
+  :root[data-desktop-ui=""].dark,
+  :root[data-desktop-ui=""]:not(.light) {
+    background-color: #1e1e2e !important;
   }
 
   /* Layout shell — kill leftover pure-black slabs */
