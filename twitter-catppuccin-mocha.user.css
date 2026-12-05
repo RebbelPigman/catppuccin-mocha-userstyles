@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name X / Twitter Catppuccin Mocha
 @namespace github.com/RebbelPigman
-@version 1.0.2
+@version 1.0.3
 @description Catppuccin Mocha for x.com and twitter.com. Base #1e1e2e. Peach follow/post/accent, mauve links, sky names. Coverage from catppuccin/userstyles twitter 2026.08.16.
 @author Rebbel
 @license MIT
@@ -143,8 +143,10 @@
 
     // bg color
     [data-testid="primaryColumn"],
-    .r-kemksi {
-      background-color: @base;
+    .r-kemksi,
+    [data-testid="xchatEmbedRoute"],
+    [data-testid="xchatEmbedRoute"] iframe {
+      background-color: @base !important;
     }
 
     // chat / DM text contrast slab (upstream PR 2236)
@@ -984,7 +986,9 @@
 
 /* Chat (/i/chat) paints its own black canvas — timeline tokens miss it. */
 @-moz-document url-prefix("https://x.com/i/chat"),
-  url-prefix("https://twitter.com/i/chat") {
+  url-prefix("https://twitter.com/i/chat"),
+  domain("chat.x.com"),
+  domain("chat.twitter.com") {
   html,
   body,
   #react-root,
@@ -994,9 +998,23 @@
   #react-root > div > div > div > div,
   main,
   [role="main"],
-  aside {
+  aside,
+  [data-testid="xchatEmbedRoute"],
+  [data-testid="xchatEmbedRoute"] iframe,
+  iframe {
     background-color: #1e1e2e !important;
     color: #cdd6f4 !important;
+  }
+
+  html,
+  html * {
+    --background: 240 21% 15%;
+    --background-color: #1e1e2e;
+    --color-gray-0: 237 16% 23%;
+    --color-text: 226 64% 88%;
+    --color-gray-100: 234 13% 31%;
+    --color-gray-700: 231 11% 47%;
+    --primary: 23 92% 75%;
   }
 
   .bg-black,
