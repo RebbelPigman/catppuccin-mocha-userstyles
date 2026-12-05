@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name         Catppuccin Mocha — Everything
 @namespace    github.com/RebbelPigman
-@version      1.8.5
+@version      1.8.6
 @description  One-click install of every Catppuccin Mocha userstyle in this repo (Kick, Rumble, YouTube, YouTube Music, Google, Teams, OneDrive, GitHub, Grok, Discord, Spotify, QuillBot, Claude, DuckDuckGo, Stylus, Proton, X/Twitter). Use this OR the per-site styles — not both. Mocha base #1e1e2e, peach primary, mauve links, sky names.
 @author       Rebbel
 @license      MIT
@@ -7925,18 +7925,19 @@
     body.LightsOut,
     body.Dim,
     html {
-      --background: #lib.hslify(@base)[];
+      color-scheme: dark;
+      --background: 240 21% 15%;
       --background-color: @base;
       --border-color: @surface0;
       --color: @overlay1;
       --color-emphasis: @text;
       --hover-bg-color: @surface0;
       --cpft-text-primary: @text;
-      --color-gray-0: #lib.hslify(@surface0)[];
-      --color-text: #lib.hslify(@text)[];
-      --color-gray-100: #lib.hslify(@surface1)[];
-      --color-gray-700: #lib.hslify(@overlay0)[];
-      --primary: #lib.hslify(@accent)[];
+      --color-gray-0: 237 16% 23%;
+      --color-text: 226 64% 88%;
+      --color-gray-100: 234 13% 31%;
+      --color-gray-700: 231 11% 47%;
+      --primary: 23 92% 75%;
     }
 
     body.LightsOut {
@@ -8001,13 +8002,25 @@
     }
 
     html * {
-      --background: #lib.hslify(@base)[];
+      --background: 240 21% 15%;
       --background-color: @base;
-      --color-gray-0: #lib.hslify(@surface0)[];
-      --color-text: #lib.hslify(@text)[];
-      --color-gray-100: #lib.hslify(@surface1)[];
-      --color-gray-700: #lib.hslify(@overlay0)[];
-      --primary: #lib.hslify(@accent)[];
+      --color-gray-0: 237 16% 23%;
+      --color-text: 226 64% 88%;
+      --color-gray-100: 234 13% 31%;
+      --color-gray-700: 231 11% 47%;
+      --primary: 23 92% 75%;
+    }
+
+    #react-root,
+    #react-root > div {
+      background-color: @base !important;
+    }
+
+    .bg-black,
+    .bg-zinc-950,
+    .bg-neutral-950,
+    .bg-gray-950 {
+      background-color: @base !important;
     }
 
     #ScriptLoadFailure span {
@@ -8567,7 +8580,14 @@
     }
 
     [style*="background-color: rgb(0, 0, 0)"],
-    [style*="background-color: #000"] {
+    [style*="background-color:rgb(0, 0, 0)"],
+    [style*="background-color: rgb(0,0,0)"],
+    [style*="background-color: #000"],
+    [style*="background-color:#000"],
+    [style*="background-color: #000000"],
+    [style*="background-color: black"],
+    [style*="background: rgb(0, 0, 0)"],
+    [style*="background:#000"] {
       background-color: @base !important;
     }
 
@@ -8850,5 +8870,39 @@
     .dropdown-caret .caret-inner {
       border-bottom-color: @surface0;
     }
+  }
+}
+
+/* Chat (/i/chat) paints its own black canvas — timeline tokens miss it. */
+@-moz-document url-prefix("https://x.com/i/chat"),
+  url-prefix("https://twitter.com/i/chat") {
+  html,
+  body,
+  #react-root,
+  #react-root > div,
+  #react-root > div > div,
+  #react-root > div > div > div,
+  #react-root > div > div > div > div,
+  main,
+  [role="main"],
+  aside {
+    background-color: #1e1e2e !important;
+    color: #cdd6f4 !important;
+  }
+
+  .bg-black,
+  .bg-zinc-950,
+  .bg-neutral-950,
+  .bg-gray-950 {
+    background-color: #1e1e2e !important;
+  }
+
+  [style*="background-color: rgb(0, 0, 0)"],
+  [style*="background-color:rgb(0, 0, 0)"],
+  [style*="background-color: rgb(0,0,0)"],
+  [style*="background-color: #000"],
+  [style*="background-color:#000"],
+  [style*="background-color: #000000"] {
+    background-color: #1e1e2e !important;
   }
 }
