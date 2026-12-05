@@ -10,50 +10,50 @@ Install with [Stylus](https://add0n.com/stylus.html). Leave **Check for updates*
 
 One Stylus install pulls every site style in this repo. Use **either** this pack **or** the per-site styles — not both (they would double-apply).
 
-[![Install everything](https://img.shields.io/badge/Install-Everything_1.8.7-cba6f7?style=for-the-badge)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/all-catppuccin-mocha.user.css)
+[![Install everything](https://img.shields.io/badge/Install-Everything_1.8.8-cba6f7?style=for-the-badge)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/all-catppuccin-mocha.user.css)
 
 Raw: [all-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/all-catppuccin-mocha.user.css)
 
 ## Install one site
 
-[![Install Kick](https://img.shields.io/badge/Install-Kick_1.0.3-116b59)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/kick-catppuccin-mocha.user.css)
-[![Install Rumble](https://img.shields.io/badge/Install-Rumble_1.0.1-116b59)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/rumble-catppuccin-mocha.user.css)
-[![Install YouTube](https://img.shields.io/badge/Install-YouTube_1.1.3-116b59)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/youtube-catppuccin-mocha.user.css)
-[![Install YouTube Music](https://img.shields.io/badge/Install-YouTube_Music_1.0.0-116b59)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/youtube-music-catppuccin-mocha.user.css)
-[![Install Google](https://img.shields.io/badge/Install-Google_1.2.0-116b59)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/google-catppuccin-mocha.user.css)
-[![Install Teams](https://img.shields.io/badge/Install-Teams_1.0.0-116b59)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/teams-catppuccin-mocha.user.css)
-[![Install OneDrive](https://img.shields.io/badge/Install-OneDrive_1.0.0-116b59)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/onedrive-catppuccin-mocha.user.css)
-[![Install GitHub](https://img.shields.io/badge/Install-GitHub_1.0.0-116b59)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/github-catppuccin-mocha.user.css)
-[![Install Grok](https://img.shields.io/badge/Install-Grok_1.0.7-116b59)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/grok-catppuccin-mocha.user.css)
-[![Install Discord](https://img.shields.io/badge/Install-Discord_1.1.1-116b59)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/discord-catppuccin-mocha.user.css)
-[![Install Spotify](https://img.shields.io/badge/Install-Spotify_1.0.0-116b59)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/spotify-catppuccin-mocha.user.css)
-[![Install QuillBot](https://img.shields.io/badge/Install-QuillBot_1.0.4-116b59)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/quillbot-catppuccin-mocha.user.css)
-[![Install Claude](https://img.shields.io/badge/Install-Claude_1.0.0-116b59)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/claude-catppuccin-mocha.user.css)
-[![Install DuckDuckGo](https://img.shields.io/badge/Install-DuckDuckGo_1.0.0-116b59)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/duckduckgo-catppuccin-mocha.user.css)
-[![Install Stylus](https://img.shields.io/badge/Install-Stylus_1.0.0-116b59)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/stylus-catppuccin-mocha.user.css)
-[![Install Proton](https://img.shields.io/badge/Install-Proton_1.0.0-116b59)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/proton-catppuccin-mocha.user.css)
-[![Install X / Twitter](https://img.shields.io/badge/Install-X_Twitter_1.0.3-116b59)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/twitter-catppuccin-mocha.user.css)
+[![Install Kick](https://img.shields.io/badge/Install-Kick_1.0.3-116b59)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/kick-catppuccin-mocha.user.css)
+[![Install Rumble](https://img.shields.io/badge/Install-Rumble_1.0.1-116b59)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/rumble-catppuccin-mocha.user.css)
+[![Install YouTube](https://img.shields.io/badge/Install-YouTube_1.1.3-116b59)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/youtube-catppuccin-mocha.user.css)
+[![Install YouTube Music](https://img.shields.io/badge/Install-YouTube_Music_1.0.0-116b59)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/youtube-music-catppuccin-mocha.user.css)
+[![Install Google](https://img.shields.io/badge/Install-Google_1.2.0-116b59)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/google-catppuccin-mocha.user.css)
+[![Install Teams](https://img.shields.io/badge/Install-Teams_1.0.0-116b59)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/teams-catppuccin-mocha.user.css)
+[![Install OneDrive](https://img.shields.io/badge/Install-OneDrive_1.0.0-116b59)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/onedrive-catppuccin-mocha.user.css)
+[![Install GitHub](https://img.shields.io/badge/Install-GitHub_1.0.0-116b59)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/github-catppuccin-mocha.user.css)
+[![Install Grok](https://img.shields.io/badge/Install-Grok_1.0.7-116b59)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/grok-catppuccin-mocha.user.css)
+[![Install Discord](https://img.shields.io/badge/Install-Discord_1.1.1-116b59)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/discord-catppuccin-mocha.user.css)
+[![Install Spotify](https://img.shields.io/badge/Install-Spotify_1.0.0-116b59)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/spotify-catppuccin-mocha.user.css)
+[![Install QuillBot](https://img.shields.io/badge/Install-QuillBot_1.0.4-116b59)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/quillbot-catppuccin-mocha.user.css)
+[![Install Claude](https://img.shields.io/badge/Install-Claude_1.0.0-116b59)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/claude-catppuccin-mocha.user.css)
+[![Install DuckDuckGo](https://img.shields.io/badge/Install-DuckDuckGo_1.0.0-116b59)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/duckduckgo-catppuccin-mocha.user.css)
+[![Install Stylus](https://img.shields.io/badge/Install-Stylus_1.0.0-116b59)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/stylus-catppuccin-mocha.user.css)
+[![Install Proton](https://img.shields.io/badge/Install-Proton_1.0.0-116b59)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/proton-catppuccin-mocha.user.css)
+[![Install X / Twitter](https://img.shields.io/badge/Install-X_Twitter_1.0.3-116b59)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/twitter-catppuccin-mocha.user.css)
 
 | Style | Version | File |
 | --- | --- | --- |
-| **Everything** | **1.8.7** | [all-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/all-catppuccin-mocha.user.css) |
-| Kick Catppuccin Mocha | 1.0.3 | [kick-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/kick-catppuccin-mocha.user.css) |
-| Rumble Catppuccin Mocha | 1.0.1 | [rumble-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/rumble-catppuccin-mocha.user.css) |
-| YouTube Catppuccin Mocha | 1.1.3 | [youtube-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/youtube-catppuccin-mocha.user.css) |
-| YouTube Music Catppuccin Mocha | 1.0.0 | [youtube-music-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/youtube-music-catppuccin-mocha.user.css) |
-| Google Catppuccin Mocha | 1.2.0 | [google-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/google-catppuccin-mocha.user.css) |
-| Teams Catppuccin Mocha | 1.0.0 | [teams-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/teams-catppuccin-mocha.user.css) |
-| OneDrive Catppuccin Mocha | 1.0.0 | [onedrive-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/onedrive-catppuccin-mocha.user.css) |
-| GitHub Catppuccin Mocha | 1.0.0 | [github-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/github-catppuccin-mocha.user.css) |
-| Grok Catppuccin Mocha | 1.0.7 | [grok-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/grok-catppuccin-mocha.user.css) |
-| Discord Catppuccin Mocha | 1.1.1 | [discord-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/discord-catppuccin-mocha.user.css) |
-| Spotify Catppuccin Mocha | 1.0.0 | [spotify-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/spotify-catppuccin-mocha.user.css) |
-| QuillBot Catppuccin Mocha | 1.0.4 | [quillbot-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/quillbot-catppuccin-mocha.user.css) |
-| Claude Catppuccin Mocha | 1.0.0 | [claude-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/claude-catppuccin-mocha.user.css) |
-| DuckDuckGo Catppuccin Mocha | 1.0.0 | [duckduckgo-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/duckduckgo-catppuccin-mocha.user.css) |
-| Stylus Catppuccin Mocha | 1.0.0 | [stylus-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/stylus-catppuccin-mocha.user.css) |
-| Proton Catppuccin Mocha | 1.0.0 | [proton-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/proton-catppuccin-mocha.user.css) |
-| X / Twitter Catppuccin Mocha | 1.0.3 | [twitter-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/twitter-catppuccin-mocha.user.css) |
+| **Everything** | **1.8.8** | [all-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/all-catppuccin-mocha.user.css) |
+| Kick Catppuccin Mocha | 1.0.3 | [individual/kick-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/kick-catppuccin-mocha.user.css) |
+| Rumble Catppuccin Mocha | 1.0.1 | [individual/rumble-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/rumble-catppuccin-mocha.user.css) |
+| YouTube Catppuccin Mocha | 1.1.3 | [individual/youtube-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/youtube-catppuccin-mocha.user.css) |
+| YouTube Music Catppuccin Mocha | 1.0.0 | [individual/youtube-music-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/youtube-music-catppuccin-mocha.user.css) |
+| Google Catppuccin Mocha | 1.2.0 | [individual/google-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/google-catppuccin-mocha.user.css) |
+| Teams Catppuccin Mocha | 1.0.0 | [individual/teams-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/teams-catppuccin-mocha.user.css) |
+| OneDrive Catppuccin Mocha | 1.0.0 | [individual/onedrive-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/onedrive-catppuccin-mocha.user.css) |
+| GitHub Catppuccin Mocha | 1.0.0 | [individual/github-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/github-catppuccin-mocha.user.css) |
+| Grok Catppuccin Mocha | 1.0.7 | [individual/grok-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/grok-catppuccin-mocha.user.css) |
+| Discord Catppuccin Mocha | 1.1.1 | [individual/discord-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/discord-catppuccin-mocha.user.css) |
+| Spotify Catppuccin Mocha | 1.0.0 | [individual/spotify-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/spotify-catppuccin-mocha.user.css) |
+| QuillBot Catppuccin Mocha | 1.0.4 | [individual/quillbot-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/quillbot-catppuccin-mocha.user.css) |
+| Claude Catppuccin Mocha | 1.0.0 | [individual/claude-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/claude-catppuccin-mocha.user.css) |
+| DuckDuckGo Catppuccin Mocha | 1.0.0 | [individual/duckduckgo-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/duckduckgo-catppuccin-mocha.user.css) |
+| Stylus Catppuccin Mocha | 1.0.0 | [individual/stylus-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/stylus-catppuccin-mocha.user.css) |
+| Proton Catppuccin Mocha | 1.0.0 | [individual/proton-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/proton-catppuccin-mocha.user.css) |
+| X / Twitter Catppuccin Mocha | 1.0.3 | [individual/twitter-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/twitter-catppuccin-mocha.user.css) |
 
 ## Notes per style
 

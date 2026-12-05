@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name         Catppuccin Mocha — Everything
 @namespace    github.com/RebbelPigman
-@version      1.8.7
+@version      1.8.8
 @description  One-click install of every Catppuccin Mocha userstyle in this repo (Kick, Rumble, YouTube, YouTube Music, Google, Teams, OneDrive, GitHub, Grok, Discord, Spotify, QuillBot, Claude, DuckDuckGo, Stylus, Proton, X/Twitter). Use this OR the per-site styles — not both. Mocha base #1e1e2e, peach primary, mauve links, sky names.
 @author       Rebbel
 @license      MIT
@@ -21,7 +21,7 @@
 
 /* Bundled build — regenerate with: python3 scripts/build-all.py */
 
-/* ===== kick-catppuccin-mocha.user.css ===== */
+/* ===== individual/kick-catppuccin-mocha.user.css ===== */
 @-moz-document domain("kick.com") {
   :root, html {
     color-scheme: dark;
@@ -191,7 +191,7 @@
   }
 }
 
-/* ===== rumble-catppuccin-mocha.user.css ===== */
+/* ===== individual/rumble-catppuccin-mocha.user.css ===== */
 @-moz-document domain("rumble.com") {
   :root {
     --ctp-rosewater: #f5e0dc;
@@ -602,7 +602,7 @@
   }
 }
 
-/* ===== youtube-catppuccin-mocha.user.css ===== */
+/* ===== individual/youtube-catppuccin-mocha.user.css ===== */
 @import "https://userstyles.catppuccin.com/lib/std/v1.less";
 
 @-moz-document domain("youtube.com") {
@@ -2293,7 +2293,7 @@
   }
 }
 
-/* ===== youtube-music-catppuccin-mocha.user.css ===== */
+/* ===== individual/youtube-music-catppuccin-mocha.user.css ===== */
 @-moz-document domain("music.youtube.com") {
   :root,
   html,
@@ -2882,7 +2882,7 @@
   }
 }
 
-/* ===== google-catppuccin-mocha.user.css ===== */
+/* ===== individual/google-catppuccin-mocha.user.css ===== */
 /*
   Shared painting matches every google.com host except accounts.google.com.
   Product blocks below only add what the shared tokens miss.
@@ -3789,7 +3789,7 @@
   catppuccin/userstyles yet.
 */
 
-/* ===== teams-catppuccin-mocha.user.css ===== */
+/* ===== individual/teams-catppuccin-mocha.user.css ===== */
 /*
   New Teams (teams.cloud.microsoft/v2, also served on teams.microsoft.com)
   paints through Fluent UI v9 tokens on fui-FluentProvider. Those win
@@ -4125,7 +4125,7 @@
   }
 }
 
-/* ===== onedrive-catppuccin-mocha.user.css ===== */
+/* ===== individual/onedrive-catppuccin-mocha.user.css ===== */
 /*
   OneDrive for Business lives on {tenant}-my.sharepoint.com, not the
   team-site host. eduvosonline-my.sharepoint.com is that host.
@@ -4434,7 +4434,7 @@
   }
 }
 
-/* ===== github-catppuccin-mocha.user.css ===== */
+/* ===== individual/github-catppuccin-mocha.user.css ===== */
 @-moz-document domain("github.com"), domain("gist.github.com") {
   :root,
   html,
@@ -4578,7 +4578,7 @@
   }
 }
 
-/* ===== grok-catppuccin-mocha.user.css ===== */
+/* ===== individual/grok-catppuccin-mocha.user.css ===== */
 /*
   No catppuccin/userstyles Grok port. Grok 2026 dark theme paints pure/near-black:
   .dark → --surface-base: hsl(var(--neutral-1000)) with --neutral-1000: 0 0% 2%
@@ -5045,12 +5045,12 @@
   }
 }
 
-/* ===== discord-catppuccin-mocha.user.css ===== */
+/* ===== individual/discord-catppuccin-mocha.user.css ===== */
 @-moz-document domain("discord.com") {
   @import url("https://catppuccin.github.io/discord/dist/catppuccin-macchiato.theme.css");
 }
 
-/* ===== spotify-catppuccin-mocha.user.css ===== */
+/* ===== individual/spotify-catppuccin-mocha.user.css ===== */
 @-moz-document domain("open.spotify.com") {
   :root,
   html,
@@ -5239,7 +5239,7 @@
   }
 }
 
-/* ===== quillbot-catppuccin-mocha.user.css ===== */
+/* ===== individual/quillbot-catppuccin-mocha.user.css ===== */
 /*
   Root cause of “empty main”: emotion puts a second grid-area:content layer
   (sticky, z-index ~1202, pointer-events:none) over the tool. Painting every
@@ -5635,7 +5635,7 @@
   }
 }
 
-/* ===== claude-catppuccin-mocha.user.css ===== */
+/* ===== individual/claude-catppuccin-mocha.user.css ===== */
 @import "https://userstyles.catppuccin.com/lib/std/v1.less";
 
 @-moz-document domain("claude.ai") {
@@ -6143,7 +6143,7 @@
   @raw: e(%("%s %s% %s%", hue(@color), saturation(@color), lightness(@color)));
 }
 
-/* ===== duckduckgo-catppuccin-mocha.user.css ===== */
+/* ===== individual/duckduckgo-catppuccin-mocha.user.css ===== */
 @import "https://userstyles.catppuccin.com/lib/std/v1.less";
 
 @-moz-document domain("duckduckgo.com"), domain("duck.ai") {
@@ -7342,7 +7342,7 @@
   }
 }
 
-/* ===== stylus-catppuccin-mocha.user.css ===== */
+/* ===== individual/stylus-catppuccin-mocha.user.css ===== */
 @import "https://userstyles.catppuccin.com/lib/std/v1.less";
 
 /* Stylus extension pages only match via extension URL prefixes + Stylus CSS vars. */
@@ -7603,7 +7603,7 @@
   }
 }
 
-/* ===== proton-catppuccin-mocha.user.css ===== */
+/* ===== individual/proton-catppuccin-mocha.user.css ===== */
 @import "https://userstyles.catppuccin.com/lib/std/v1.less";
 
 @-moz-document regexp("https://(account|mail|drive|calendar|lumo|pass|vpn|docs|photos|wallet|meet)\.proton\.me/.*") {
@@ -7907,7 +7907,7 @@
   }
 }
 
-/* ===== twitter-catppuccin-mocha.user.css ===== */
+/* ===== individual/twitter-catppuccin-mocha.user.css ===== */
 @import "https://userstyles.catppuccin.com/lib/std/v1.less";
 
 @-moz-document domain("twitter.com"), domain("x.com") {

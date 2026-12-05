@@ -7,26 +7,26 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "all-catppuccin-mocha.user.css"
-VERSION = "1.8.7"
+VERSION = "1.8.8"
 
 FILES = [
-    "kick-catppuccin-mocha.user.css",
-    "rumble-catppuccin-mocha.user.css",
-    "youtube-catppuccin-mocha.user.css",
-    "youtube-music-catppuccin-mocha.user.css",
-    "google-catppuccin-mocha.user.css",
-    "teams-catppuccin-mocha.user.css",
-    "onedrive-catppuccin-mocha.user.css",
-    "github-catppuccin-mocha.user.css",
-    "grok-catppuccin-mocha.user.css",
-    "discord-catppuccin-mocha.user.css",
-    "spotify-catppuccin-mocha.user.css",
-    "quillbot-catppuccin-mocha.user.css",
-    "claude-catppuccin-mocha.user.css",
-    "duckduckgo-catppuccin-mocha.user.css",
-    "stylus-catppuccin-mocha.user.css",
-    "proton-catppuccin-mocha.user.css",
-    "twitter-catppuccin-mocha.user.css",
+    "individual/kick-catppuccin-mocha.user.css",
+    "individual/rumble-catppuccin-mocha.user.css",
+    "individual/youtube-catppuccin-mocha.user.css",
+    "individual/youtube-music-catppuccin-mocha.user.css",
+    "individual/google-catppuccin-mocha.user.css",
+    "individual/teams-catppuccin-mocha.user.css",
+    "individual/onedrive-catppuccin-mocha.user.css",
+    "individual/github-catppuccin-mocha.user.css",
+    "individual/grok-catppuccin-mocha.user.css",
+    "individual/discord-catppuccin-mocha.user.css",
+    "individual/spotify-catppuccin-mocha.user.css",
+    "individual/quillbot-catppuccin-mocha.user.css",
+    "individual/claude-catppuccin-mocha.user.css",
+    "individual/duckduckgo-catppuccin-mocha.user.css",
+    "individual/stylus-catppuccin-mocha.user.css",
+    "individual/proton-catppuccin-mocha.user.css",
+    "individual/twitter-catppuccin-mocha.user.css",
 ]
 
 META_RE = re.compile(r"/\*\s*==UserStyle==.*?==/UserStyle==\s*\*/", re.S)

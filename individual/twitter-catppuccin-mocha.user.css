@@ -13,8 +13,8 @@
 
 @var checkbox colorizeLogo "Colorize Logo" 0
 @var checkbox darkenShadows "Darken Shadows on Dark Themes" 1
-@updateURL    https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/twitter-catppuccin-mocha.user.css
-@downloadURL  https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/twitter-catppuccin-mocha.user.css
+@updateURL    https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/twitter-catppuccin-mocha.user.css
+@downloadURL  https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/twitter-catppuccin-mocha.user.css
 ==/UserStyle== */
 
 @import "https://userstyles.catppuccin.com/lib/std/v1.less";

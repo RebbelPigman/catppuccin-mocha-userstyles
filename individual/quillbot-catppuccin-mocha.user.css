@@ -5,8 +5,8 @@
 @description  Catppuccin Mocha for quillbot.com. v1.0.4: stop painting the sticky content overlay (z-index 1202, pointer-events none) opaque — it was covering the whole paraphraser. Transparent sheets over mocha body; opaque only on real panels.
 @author       Rebbel
 @license      MIT
-@updateURL    https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/quillbot-catppuccin-mocha.user.css
-@downloadURL  https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/quillbot-catppuccin-mocha.user.css
+@updateURL    https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/quillbot-catppuccin-mocha.user.css
+@downloadURL  https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/quillbot-catppuccin-mocha.user.css
 ==/UserStyle== */
 
 /*
