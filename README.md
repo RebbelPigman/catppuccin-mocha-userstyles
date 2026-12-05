@@ -10,7 +10,7 @@ Install with [Stylus](https://add0n.com/stylus.html). Leave **Check for updates*
 
 One Stylus install pulls every site style in this repo. Use **either** this pack **or** the per-site styles — not both (they would double-apply).
 
-[![Install everything](https://img.shields.io/badge/Install-Everything_1.8.4-cba6f7?style=for-the-badge)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/all-catppuccin-mocha.user.css)
+[![Install everything](https://img.shields.io/badge/Install-Everything_1.8.5-cba6f7?style=for-the-badge)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/all-catppuccin-mocha.user.css)
 
 Raw: [all-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/all-catppuccin-mocha.user.css)
 
@@ -32,11 +32,11 @@ Raw: [all-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPig
 [![Install DuckDuckGo](https://img.shields.io/badge/Install-DuckDuckGo_1.0.0-116b59)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/duckduckgo-catppuccin-mocha.user.css)
 [![Install Stylus](https://img.shields.io/badge/Install-Stylus_1.0.0-116b59)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/stylus-catppuccin-mocha.user.css)
 [![Install Proton](https://img.shields.io/badge/Install-Proton_1.0.0-116b59)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/proton-catppuccin-mocha.user.css)
-[![Install X / Twitter](https://img.shields.io/badge/Install-X_Twitter_1.0.0-116b59)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/twitter-catppuccin-mocha.user.css)
+[![Install X / Twitter](https://img.shields.io/badge/Install-X_Twitter_1.0.1-116b59)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/twitter-catppuccin-mocha.user.css)
 
 | Style | Version | File |
 | --- | --- | --- |
-| **Everything** | **1.8.4** | [all-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/all-catppuccin-mocha.user.css) |
+| **Everything** | **1.8.5** | [all-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/all-catppuccin-mocha.user.css) |
 | Kick Catppuccin Mocha | 1.0.3 | [kick-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/kick-catppuccin-mocha.user.css) |
 | Rumble Catppuccin Mocha | 1.0.1 | [rumble-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/rumble-catppuccin-mocha.user.css) |
 | YouTube Catppuccin Mocha | 1.1.3 | [youtube-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/youtube-catppuccin-mocha.user.css) |
@@ -53,7 +53,7 @@ Raw: [all-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPig
 | DuckDuckGo Catppuccin Mocha | 1.0.0 | [duckduckgo-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/duckduckgo-catppuccin-mocha.user.css) |
 | Stylus Catppuccin Mocha | 1.0.0 | [stylus-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/stylus-catppuccin-mocha.user.css) |
 | Proton Catppuccin Mocha | 1.0.0 | [proton-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/proton-catppuccin-mocha.user.css) |
-| X / Twitter Catppuccin Mocha | 1.0.0 | [twitter-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/twitter-catppuccin-mocha.user.css) |
+| X / Twitter Catppuccin Mocha | 1.0.1 | [twitter-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/twitter-catppuccin-mocha.user.css) |
 
 ## Notes per style
 
@@ -83,7 +83,7 @@ Raw: [all-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPig
 
 **Proton** one style for Proton web apps: `mail`, `calendar`, `drive`, `account`, `pass`, `vpn`, `docs`, `photos`, `wallet`, `meet`, `lumo` on `*.proton.me`. Forced Mocha, peach accent. Token map from [catppuccin/userstyles](https://github.com/catppuccin/userstyles) Proton 2026.08.16 (`--background-*`, `--interaction-*`, mail/calendar optionals, logo recolor). Prefer Proton theme **Dark** if anything flashes light.
 
-**X / Twitter** matches `x.com` and `twitter.com` (plus `api.x.com` / `api.twitter.com` OAuth). Adapted from [catppuccin/userstyles](https://github.com/catppuccin/userstyles) twitter 2026.08.16. Forced Mocha; peach follow/post/tabs, mauve links, sky names. Prefer X **Lights out** / dark. Atomic CSS class hashes (`.r-*`) can drift after X deploys.
+**X / Twitter** matches `x.com` and `twitter.com` (plus `api.x.com` / `api.twitter.com` OAuth). Adapted from [catppuccin/userstyles](https://github.com/catppuccin/userstyles) twitter 2026.08.16 plus unmerged chat tokens (PR 2236). Forced Mocha; peach follow/post/tabs, mauve links, sky names. Prefer X **Lights out** / dark. `/i/chat` uses Chat CSS vars (`--background`, `--color-gray-*`) — v1.0.1 remaps those. Atomic CSS class hashes (`.r-*`) can drift after X deploys.
 
 **Kick / Rumble** match `kick.com` / `rumble.com`. Peach / mauve / sky accents on Mocha base.
 

@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name         Catppuccin Mocha — Everything
 @namespace    github.com/RebbelPigman
-@version      1.8.4
+@version      1.8.5
 @description  One-click install of every Catppuccin Mocha userstyle in this repo (Kick, Rumble, YouTube, YouTube Music, Google, Teams, OneDrive, GitHub, Grok, Discord, Spotify, QuillBot, Claude, DuckDuckGo, Stylus, Proton, X/Twitter). Use this OR the per-site styles — not both. Mocha base #1e1e2e, peach primary, mauve links, sky names.
 @author       Rebbel
 @license      MIT
@@ -7922,12 +7922,27 @@
     @mauve: #cba6f7;
     @accent: #fab387;
 
-    body.LightsOut {
+    body.LightsOut,
+    body.Dim,
+    html {
+      --background: #lib.hslify(@base)[];
+      --background-color: @base;
       --border-color: @surface0;
       --color: @overlay1;
       --color-emphasis: @text;
       --hover-bg-color: @surface0;
       --cpft-text-primary: @text;
+      --color-gray-0: #lib.hslify(@surface0)[];
+      --color-text: #lib.hslify(@text)[];
+      --color-gray-100: #lib.hslify(@surface1)[];
+      --color-gray-700: #lib.hslify(@overlay0)[];
+      --primary: #lib.hslify(@accent)[];
+    }
+
+    body.LightsOut {
+      .bg-primary .text-white {
+        color: if(@flavor = latte, #fff, @crust);
+      }
 
       // shadows
       .r-qo02w8,
@@ -7975,9 +7990,24 @@
 
     body,
     .PageContainer,
-    #placeholder {
+    #placeholder,
+    [data-testid="DMDrawer"],
+    [data-testid="DMActivity"],
+    [data-testid="inbox-list"],
+    [data-testid="conversation"],
+    [data-testid="DmScrollerContainer"] {
       background-color: @base !important;
       color: @text;
+    }
+
+    html * {
+      --background: #lib.hslify(@base)[];
+      --background-color: @base;
+      --color-gray-0: #lib.hslify(@surface0)[];
+      --color-text: #lib.hslify(@text)[];
+      --color-gray-100: #lib.hslify(@surface1)[];
+      --color-gray-700: #lib.hslify(@overlay0)[];
+      --primary: #lib.hslify(@accent)[];
     }
 
     #ScriptLoadFailure span {
@@ -7993,6 +8023,11 @@
     [data-testid="primaryColumn"],
     .r-kemksi {
       background-color: @base;
+    }
+
+    // chat / DM text contrast slab (upstream PR 2236)
+    .r-1otebnk {
+      background-color: @text;
     }
 
     // arrow on account switcher
