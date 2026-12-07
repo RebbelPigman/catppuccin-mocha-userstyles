@@ -7,7 +7,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "all-catppuccin-mocha.user.css"
-VERSION = "1.8.8"
+VERSION = "1.9.0"
 
 FILES = [
     "individual/kick-catppuccin-mocha.user.css",
@@ -27,6 +27,7 @@ FILES = [
     "individual/stylus-catppuccin-mocha.user.css",
     "individual/proton-catppuccin-mocha.user.css",
     "individual/twitter-catppuccin-mocha.user.css",
+    "individual/whatsapp-catppuccin-mocha.user.css",
 ]
 
 META_RE = re.compile(r"/\*\s*==UserStyle==.*?==/UserStyle==\s*\*/", re.S)
@@ -35,7 +36,7 @@ HEADER = f"""/* ==UserStyle==
 @name         Catppuccin Mocha — Everything
 @namespace    github.com/RebbelPigman
 @version      {VERSION}
-@description  One-click install of every Catppuccin Mocha userstyle in this repo (Kick, Rumble, YouTube, YouTube Music, Google, Teams, OneDrive, GitHub, Grok, Discord, Spotify, QuillBot, Claude, DuckDuckGo, Stylus, Proton, X/Twitter). Use this OR the per-site styles — not both. Mocha base #1e1e2e, peach primary, mauve links, sky names.
+@description  One-click install of every Catppuccin Mocha userstyle in this repo (Kick, Rumble, YouTube, YouTube Music, Google, Teams, OneDrive, GitHub, Grok, Discord, Spotify, QuillBot, Claude, DuckDuckGo, Stylus, Proton, X/Twitter, WhatsApp Web). Use this OR the per-site styles — not both. Mocha base #1e1e2e, peach primary, mauve links, sky names.
 @author       Rebbel
 @license      MIT
 
@@ -48,6 +49,7 @@ HEADER = f"""/* ==UserStyle==
 @var checkbox sponsorBlock "Enable SponsorBlock segments" 1
 @var checkbox colorizeLogo "Colorize X logo" 0
 @var checkbox darkenShadows "Darken Shadows on Dark Themes" 1
+@var checkbox lighterMessages "Elevated incoming WhatsApp messages" 0
 @updateURL    https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/all-catppuccin-mocha.user.css
 @downloadURL  https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/all-catppuccin-mocha.user.css
 ==/UserStyle== */
