@@ -1,0 +1,407 @@
+/* ==UserStyle==
+@name         Takealot Catppuccin Mocha
+@namespace    github.com/RebbelPigman
+@version      1.0.0
+@description  Catppuccin Mocha for takealot.com. Forced Mocha dark; peach primary (replaces Takealot blue), mauve links, sky names/chips. Floating portals (modals, dropdowns, autocomplete, toasts, cookie bar) included. No upstream Catppuccin userstyle. Upstream: https://github.com/catppuccin/userstyles
+@author       Rebbel
+@license      MIT
+@updateURL    https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/takealot-catppuccin-mocha.user.css
+@downloadURL  https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/takealot-catppuccin-mocha.user.css
+==/UserStyle== */
+
+/*
+  Takealot is a React app with CSS-module class names
+  (e.g. "top-nav-module_top-nav_1a2b3"). Hashes drift on deploy, so this
+  style keys on stable prefixes via [class*="…-module_…"] plus a
+  transparent-by-default sheet over a Mocha body (QuillBot pattern):
+  white module panels go see-through, only real chrome/cards/popups
+  get opaque Mocha surfaces. Product images are never touched.
+*/
+
+@-moz-document domain("takealot.com") {
+  :root {
+    color-scheme: dark !important;
+    scrollbar-color: #585b70 #181825;
+
+    --ctp-base: #1e1e2e;
+    --ctp-mantle: #181825;
+    --ctp-crust: #11111b;
+    --ctp-surface0: #313244;
+    --ctp-surface1: #45475a;
+    --ctp-surface2: #585b70;
+    --ctp-overlay0: #6c7086;
+    --ctp-text: #cdd6f4;
+    --ctp-subtext0: #a6adc8;
+    --ctp-subtext1: #bac2de;
+    --ctp-peach: #fab387;
+    --ctp-mauve: #cba6f7;
+    --ctp-lavender: #b4befe;
+    --ctp-sky: #89dceb;
+    --ctp-green: #a6e3a1;
+    --ctp-red: #f38ba8;
+    --ctp-yellow: #f9e2af;
+    --ctp-blue: #89b4fa;
+  }
+
+  html,
+  body,
+  #root,
+  #__next,
+  #body,
+  .app,
+  main {
+    background: #1e1e2e !important;
+    background-color: #1e1e2e !important;
+    color: #cdd6f4 !important;
+  }
+
+  /* Transparent default: kills white module sheets without covering content */
+  body *:not(img):not(picture):not(video):not(canvas):not(svg):not(path):not(circle):not(rect):not(line):not(polyline):not(polygon):not(use):not(iframe) {
+    background-color: transparent !important;
+    border-color: #313244 !important;
+  }
+
+  /* ---------- Text ---------- */
+  body,
+  p, h1, h2, h3, h4, h5, h6, li, dt, dd, label, span, small, strong, b, em,
+  td, th, figcaption, legend, div {
+    color: #cdd6f4 !important;
+  }
+
+  [class*="subtitle"],
+  [class*="secondary"],
+  [class*="muted"],
+  [class*="caption"],
+  [class*="breadcrumb"],
+  [class*="meta"],
+  [class*="review-count"],
+  [class*="stock-availability"] {
+    color: #a6adc8 !important;
+  }
+
+  ::placeholder {
+    color: #6c7086 !important;
+    opacity: 1 !important;
+  }
+
+  a {
+    color: #cba6f7 !important;
+  }
+  a:hover {
+    color: #b4befe !important;
+  }
+
+  /* Product titles / brand / seller names → sky */
+  [class*="product-title"],
+  [class*="product-card-module_title"],
+  [class*="brand-link"],
+  [class*="seller"] a,
+  [class*="pdp-module_brand"],
+  a[href*="/all?filter=Brand"] {
+    color: #89dceb !important;
+  }
+
+  /* Prices → peach, list/strike → subtext, savings → green */
+  [class*="currency"],
+  [class*="price"]:not([class*="list-price"]):not([class*="old"]) {
+    color: #fab387 !important;
+  }
+  [class*="list-price"],
+  [class*="old-price"],
+  del, s {
+    color: #6c7086 !important;
+  }
+  [class*="saving"],
+  [class*="in-stock"],
+  [class*="discount"] {
+    color: #a6e3a1 !important;
+  }
+
+  /* Ratings stars */
+  [class*="star-rating"] svg,
+  [class*="rating-module"] svg {
+    color: #f9e2af !important;
+    fill: #f9e2af !important;
+  }
+
+  /* ---------- Chrome (opaque) ---------- */
+  header,
+  nav,
+  footer,
+  [class*="top-nav-module"],
+  [class*="header-module"],
+  [class*="search-bar-module"]:not(input),
+  [class*="sub-nav-module"],
+  [class*="footer-module"],
+  [class*="mobile-nav-module"],
+  [class*="left-nav"],
+  [class*="department-nav"] {
+    background-color: #181825 !important;
+    color: #cdd6f4 !important;
+  }
+
+  footer,
+  [class*="footer-module"] {
+    background-color: #11111b !important;
+  }
+
+  header svg,
+  nav svg,
+  [class*="top-nav-module"] svg,
+  [class*="header-module"] svg {
+    color: #cdd6f4 !important;
+    fill: currentColor !important;
+  }
+
+  /* ---------- Cards / panels ---------- */
+  [class*="product-card-module_product-card"],
+  [class*="product-card-module_card"],
+  [class*="card-module"],
+  [class*="widget-module"],
+  [class*="panel"],
+  [class*="buybox-module"],
+  [class*="pdp-module_sidebar"],
+  [class*="cart-item"],
+  [class*="cart-summary"],
+  [class*="checkout"] section,
+  [class*="account-module"] section,
+  [class*="facets-module"],
+  [class*="filter-module"],
+  .card,
+  .panel,
+  .box {
+    background-color: #181825 !important;
+    color: #cdd6f4 !important;
+    border-color: #313244 !important;
+  }
+
+  [class*="product-card-module"]:hover {
+    box-shadow: 0 0 0 1px #45475a, 0 6px 20px rgba(17, 17, 27, 0.5) !important;
+  }
+
+  /* Product images sit on white → keep a light frame so packshots look intentional */
+  [class*="product-card-module"] [class*="image"],
+  [class*="gallery-module"],
+  [class*="product-gallery"] {
+    background-color: #cdd6f4 !important;
+    border-radius: 8px;
+  }
+
+  /* ---------- Inputs ---------- */
+  input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="file"]),
+  textarea,
+  select,
+  [class*="search-field"],
+  [class*="search-bar-module"] input {
+    background-color: #313244 !important;
+    color: #cdd6f4 !important;
+    border-color: #45475a !important;
+    caret-color: #fab387 !important;
+  }
+
+  input:focus,
+  textarea:focus,
+  select:focus {
+    border-color: #fab387 !important;
+    outline-color: #fab387 !important;
+  }
+
+  input[type="checkbox"],
+  input[type="radio"] {
+    accent-color: #fab387;
+  }
+
+  /* ---------- Buttons ---------- */
+  button,
+  .button,
+  [class*="button-module"],
+  [role="button"]:not([class*="product-card"]) {
+    color: #cdd6f4 !important;
+    border-color: #45475a !important;
+  }
+
+  /* Primary: add to cart, checkout, search submit, sign in */
+  .button.primary,
+  .button.add-to-cart,
+  button[type="submit"],
+  [class*="add-to-cart"],
+  [class*="add-to-cart-button"],
+  [class*="checkout-button"],
+  [class*="search-btn"],
+  [class*="button-module_primary"],
+  [data-ref="add-to-cart-button"],
+  [data-ref="checkout-now-button"],
+  [data-ref="search-submit-button"] {
+    background-color: #fab387 !important;
+    color: #11111b !important;
+    border-color: #fab387 !important;
+  }
+
+  .button.primary *,
+  [class*="add-to-cart"] *,
+  [class*="checkout-button"] *,
+  [class*="button-module_primary"] *,
+  [data-ref="add-to-cart-button"] *,
+  [data-ref="search-submit-button"] * {
+    color: #11111b !important;
+    fill: #11111b !important;
+  }
+
+  .button.primary:hover,
+  [class*="add-to-cart"]:hover,
+  [class*="checkout-button"]:hover,
+  [class*="button-module_primary"]:hover {
+    background-color: #f9c99e !important;
+  }
+
+  /* Secondary / outlined / wishlist */
+  .button.secondary,
+  .button.hollow,
+  [class*="button-module_secondary"],
+  [class*="wishlist"] button,
+  [class*="add-to-list"] {
+    background-color: #313244 !important;
+    color: #cdd6f4 !important;
+  }
+
+  button:hover:not([class*="add-to-cart"]):not([class*="primary"]):not([type="submit"]) {
+    background-color: rgba(203, 166, 247, 0.12) !important;
+  }
+
+  /* ---------- Chips / badges / tabs ---------- */
+  [class*="badge"],
+  [class*="chip"],
+  [class*="pill"],
+  [class*="tag-module"],
+  [class*="filter-pill"],
+  [class*="applied-filter"] {
+    background-color: #313244 !important;
+    color: #89dceb !important;
+    border-color: #45475a !important;
+  }
+
+  /* Deal / Daily Deals / Blue Dot badges → peach */
+  [class*="deal-badge"],
+  [class*="daily-deal"],
+  [class*="promo-badge"],
+  [class*="sale-badge"] {
+    background-color: #fab387 !important;
+    color: #11111b !important;
+  }
+
+  [class*="tab"][class*="active"],
+  [class*="tab"][aria-selected="true"],
+  .tabs-title.is-active > a {
+    color: #fab387 !important;
+    border-color: #fab387 !important;
+  }
+
+  [class*="pagination"] [class*="active"],
+  [class*="pagination"] [aria-current] {
+    background-color: #fab387 !important;
+    color: #11111b !important;
+  }
+
+  hr,
+  [class*="divider"],
+  [class*="separator"] {
+    border-color: #313244 !important;
+    background-color: #313244 !important;
+  }
+
+  [class*="skeleton"],
+  [class*="placeholder-module"],
+  [class*="shimmer"] {
+    background-color: #313244 !important;
+    background-image: none !important;
+  }
+
+  [class*="spinner"],
+  [class*="loader"] {
+    color: #fab387 !important;
+    border-color: #fab387 #313244 #313244 !important;
+  }
+
+  /* ---------- Floating portals ---------- */
+  .ReactModal__Overlay,
+  [class*="modal-module_overlay"],
+  [class*="backdrop"],
+  .reveal-overlay {
+    background-color: rgba(17, 17, 27, 0.72) !important;
+  }
+
+  .ReactModal__Content,
+  [class*="modal-module_modal"],
+  [class*="modal-module_content"],
+  [class*="drawer-module"],
+  [class*="dialog"],
+  [role="dialog"],
+  .reveal,
+  [class*="dropdown"],
+  [class*="popover"],
+  [class*="flyout"],
+  [class*="mega-menu"],
+  [class*="menu-module"],
+  [role="menu"],
+  [role="listbox"],
+  [class*="autocomplete"],
+  [class*="suggestions"],
+  [class*="search-suggest"],
+  [class*="mini-cart"],
+  [class*="cart-drawer"] {
+    background-color: #181825 !important;
+    color: #cdd6f4 !important;
+    border: 1px solid #313244 !important;
+    box-shadow: 0 8px 32px rgba(17, 17, 27, 0.55) !important;
+  }
+
+  [role="option"]:hover,
+  [role="option"][aria-selected="true"],
+  [role="menuitem"]:hover,
+  [class*="autocomplete"] li:hover,
+  [class*="suggestions"] li:hover,
+  [class*="dropdown"] li:hover {
+    background-color: #313244 !important;
+  }
+
+  [class*="tooltip"],
+  [role="tooltip"] {
+    background-color: #313244 !important;
+    color: #cdd6f4 !important;
+  }
+
+  [class*="toast"],
+  [class*="notification"],
+  [class*="snackbar"],
+  [class*="alert"],
+  [class*="banner-module"],
+  [class*="cookie"],
+  #onetrust-banner-sdk,
+  #onetrust-pc-sdk {
+    background-color: #313244 !important;
+    color: #cdd6f4 !important;
+  }
+
+  [class*="cookie"] button,
+  #onetrust-accept-btn-handler {
+    background-color: #fab387 !important;
+    color: #11111b !important;
+  }
+
+  [class*="alert"][class*="success"] { border-left: 3px solid #a6e3a1 !important; }
+  [class*="alert"][class*="error"] { border-left: 3px solid #f38ba8 !important; }
+  [class*="alert"][class*="warning"] { border-left: 3px solid #f9e2af !important; }
+
+  img, picture, video, canvas {
+    background-color: transparent !important;
+  }
+
+  ::selection {
+    background: #cba6f733;
+    color: #cdd6f4;
+  }
+
+  :focus-visible {
+    outline-color: #fab387 !important;
+  }
+}

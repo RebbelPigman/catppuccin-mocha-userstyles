@@ -1,6 +1,6 @@
 # Catppuccin Mocha userstyles
 
-Stylus userstyles for Kick, Rumble, YouTube, YouTube Music, Google, Teams, OneDrive, GitHub, Grok, Discord, Spotify, QuillBot, Claude, DuckDuckGo, Stylus, Proton, X/Twitter, and WhatsApp Web. Mocha base `#1e1e2e`, peach primary, mauve links/chips, sky channel names. Google includes Colab.
+Stylus userstyles for Kick, Rumble, YouTube, YouTube Music, Google, Teams, OneDrive, GitHub, Grok, Discord, Spotify, QuillBot, Claude, DuckDuckGo, Stylus, Proton, X/Twitter, WhatsApp Web, Takealot, and Wootware. Mocha base `#1e1e2e`, peach primary, mauve links/chips, sky channel names. Google includes Colab.
 
 **Upstream base:** site themes are checked against and often adapted from [catppuccin/userstyles](https://github.com/catppuccin/userstyles) (Mocha + peach/mauve/sky pack conventions on top).
 
@@ -10,7 +10,7 @@ Install with [Stylus](https://add0n.com/stylus.html). Leave **Check for updates*
 
 One Stylus install pulls every site style in this repo. Use **either** this pack **or** the per-site styles — not both (they would double-apply).
 
-[![Install everything](https://img.shields.io/badge/Install-Everything_1.9.0-cba6f7?style=for-the-badge)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/all-catppuccin-mocha.user.css)
+[![Install everything](https://img.shields.io/badge/Install-Everything_1.10.0-cba6f7?style=for-the-badge)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/all-catppuccin-mocha.user.css)
 
 Raw: [all-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/all-catppuccin-mocha.user.css)
 
@@ -34,10 +34,12 @@ Raw: [all-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPig
 [![Install Proton](https://img.shields.io/badge/Install-Proton_1.0.0-116b59)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/proton-catppuccin-mocha.user.css)
 [![Install X / Twitter](https://img.shields.io/badge/Install-X_Twitter_1.0.3-116b59)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/twitter-catppuccin-mocha.user.css)
 [![Install WhatsApp Web](https://img.shields.io/badge/Install-WhatsApp_Web_1.0.0-116b59)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/whatsapp-catppuccin-mocha.user.css)
+[![Install Takealot](https://img.shields.io/badge/Install-Takealot_1.0.0-116b59)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/takealot-catppuccin-mocha.user.css)
+[![Install Wootware](https://img.shields.io/badge/Install-Wootware_1.0.0-116b59)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/wootware-catppuccin-mocha.user.css)
 
 | Style | Version | File |
 | --- | --- | --- |
-| **Everything** | **1.9.0** | [all-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/all-catppuccin-mocha.user.css) |
+| **Everything** | **1.10.0** | [all-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/all-catppuccin-mocha.user.css) |
 | Kick Catppuccin Mocha | 1.0.3 | [individual/kick-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/kick-catppuccin-mocha.user.css) |
 | Rumble Catppuccin Mocha | 1.0.1 | [individual/rumble-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/rumble-catppuccin-mocha.user.css) |
 | YouTube Catppuccin Mocha | 1.1.3 | [individual/youtube-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/youtube-catppuccin-mocha.user.css) |
@@ -56,6 +58,8 @@ Raw: [all-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPig
 | Proton Catppuccin Mocha | 1.0.0 | [individual/proton-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/proton-catppuccin-mocha.user.css) |
 | X / Twitter Catppuccin Mocha | 1.0.3 | [individual/twitter-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/twitter-catppuccin-mocha.user.css) |
 | WhatsApp Web Catppuccin Mocha | 1.0.0 | [individual/whatsapp-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/whatsapp-catppuccin-mocha.user.css) |
+| Takealot Catppuccin Mocha | 1.0.0 | [individual/takealot-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/takealot-catppuccin-mocha.user.css) |
+| Wootware Catppuccin Mocha | 1.0.0 | [individual/wootware-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/wootware-catppuccin-mocha.user.css) |
 
 ## Notes per style
 
@@ -88,6 +92,10 @@ Raw: [all-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPig
 **X / Twitter** matches `x.com` and `twitter.com` (plus `api.x.com` / `api.twitter.com` OAuth). Adapted from [catppuccin/userstyles](https://github.com/catppuccin/userstyles) twitter 2026.08.16 plus unmerged chat tokens (PR 2236). Forced Mocha; peach follow/post/tabs, mauve links, sky names. Prefer X **Lights out** / dark. `/i/chat` hosts Chat in `[data-testid=xchatEmbedRoute]` (often `chat.x.com` iframe) — v1.0.3 themes that host; parent `x.com` CSS cannot paint inside a cross-origin iframe. Atomic CSS class hashes (`.r-*`) can drift after X deploys.
 
 **WhatsApp Web** matches `web.whatsapp.com`. Straight from [catppuccin/userstyles](https://github.com/catppuccin/userstyles) whatsapp-web 2026.08.16 (WDS tokens, splash screen, chat bubbles), with Mocha as the default for both WhatsApp light and dark and a peach accent. Optional **Elevated incoming messages** toggle from upstream.
+
+**Takealot** matches `takealot.com` (and subdomains). Hand-rolled (no upstream Catppuccin userstyle). Forced Mocha; peach replaces Takealot blue on add-to-cart/checkout/search, mauve links, sky product titles/brands/chips, peach prices. Keys on stable CSS-module prefixes (`[class*="…-module_…"]`) since hashes drift on deploy. Packshots get a light frame. Floating portals (React modals, dropdowns, search suggestions, toasts, cookie bar) covered.
+
+**Wootware** matches `wootware.co.za`. Hand-rolled (no upstream Catppuccin userstyle). Forced Mocha; peach add-to-cart/checkout/search, mauve links, sky product names/filter chips, stock status in green/yellow/red. Selectors cover Magento 1 and Magento 2 markup. Floating portals (mega menu, mini-cart, search autocomplete, Fancybox/Magento modals, tooltips, cookie notice) covered.
 
 **Kick / Rumble** match `kick.com` / `rumble.com`. Peach / mauve / sky accents on Mocha base.
 

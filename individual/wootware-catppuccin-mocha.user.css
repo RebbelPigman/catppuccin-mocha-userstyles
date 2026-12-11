@@ -1,0 +1,530 @@
+/* ==UserStyle==
+@name         Wootware Catppuccin Mocha
+@namespace    github.com/RebbelPigman
+@version      1.0.0
+@description  Catppuccin Mocha for wootware.co.za. Forced Mocha dark; peach primary (add to cart, checkout), mauve links, sky product names/chips. Floating portals (mini-cart, mega menu, search autocomplete, modals, tooltips, cookie bar) included. Magento 1 + 2 selectors. No upstream Catppuccin userstyle. Upstream: https://github.com/catppuccin/userstyles
+@author       Rebbel
+@license      MIT
+@updateURL    https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/wootware-catppuccin-mocha.user.css
+@downloadURL  https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/wootware-catppuccin-mocha.user.css
+==/UserStyle== */
+
+/*
+  Wootware runs Magento. Selectors cover both the Magento 1 theme
+  (.wrapper/.page/.header-container/#nav/.products-grid/.price-box/
+  button.button > span) and Magento 2 Luma-style markup (.page-header/
+  .navigation/.product-item/.action.primary/.minicart/.modal-popup), so a
+  re-platform does not drop the theme. Transparent-by-default over a Mocha
+  body; opaque surfaces only on chrome, panels and popups.
+*/
+
+@-moz-document domain("wootware.co.za") {
+  :root {
+    color-scheme: dark !important;
+    scrollbar-color: #585b70 #181825;
+  }
+
+  html,
+  body,
+  .wrapper,
+  .page,
+  .page-wrapper,
+  .main-container,
+  .col-main,
+  .main,
+  #maincontent,
+  .columns {
+    background: #1e1e2e !important;
+    background-color: #1e1e2e !important;
+    color: #cdd6f4 !important;
+  }
+
+  body *:not(img):not(picture):not(video):not(canvas):not(svg):not(path):not(circle):not(rect):not(line):not(polyline):not(polygon):not(use):not(iframe) {
+    background-color: transparent !important;
+    border-color: #313244 !important;
+    text-shadow: none !important;
+  }
+
+  /* ---------- Text ---------- */
+  body,
+  p, h1, h2, h3, h4, h5, h6, li, dt, dd, label, span, small, strong, b, em,
+  td, th, caption, legend, div, .std {
+    color: #cdd6f4 !important;
+  }
+
+  .breadcrumbs,
+  .breadcrumbs li,
+  .breadcrumbs span,
+  .sku,
+  .product-sku,
+  .amount,
+  .toolbar .sorter,
+  .toolbar-amount,
+  .limiter,
+  .note,
+  .note-msg,
+  .legend,
+  .short-description,
+  .ratings .rating-links,
+  .review-count {
+    color: #a6adc8 !important;
+  }
+
+  ::placeholder {
+    color: #6c7086 !important;
+    opacity: 1 !important;
+  }
+
+  a {
+    color: #cba6f7 !important;
+  }
+  a:hover {
+    color: #b4befe !important;
+  }
+
+  /* Product names / manufacturer → sky */
+  .product-name,
+  .product-name a,
+  .product-item-name,
+  .product-item-link,
+  .page-title,
+  .product-view .product-name h1,
+  .product-shop .product-name,
+  .manufacturer,
+  .brand a {
+    color: #89dceb !important;
+  }
+
+  /* Prices */
+  .price,
+  .price-box .price,
+  .regular-price .price,
+  .special-price .price,
+  .price-wrapper,
+  .price-final_price .price,
+  .minimal-price .price {
+    color: #fab387 !important;
+  }
+  .old-price .price,
+  .old-price,
+  .price-box .old-price .price,
+  del, s {
+    color: #6c7086 !important;
+  }
+  .price-label,
+  .special-price .price-label {
+    color: #a6adc8 !important;
+  }
+
+  /* Stock */
+  .availability.in-stock,
+  .availability.in-stock span,
+  .stock.available,
+  .in-stock {
+    color: #a6e3a1 !important;
+  }
+  .availability.out-of-stock,
+  .availability.out-of-stock span,
+  .stock.unavailable,
+  .out-of-stock {
+    color: #f38ba8 !important;
+  }
+  .availability.pre-order,
+  .backorder,
+  [class*="lead-time"],
+  [class*="eta"] {
+    color: #f9e2af !important;
+  }
+
+  .rating-box .rating,
+  .rating-summary .rating-result > span:before {
+    color: #f9e2af !important;
+  }
+
+  /* ---------- Chrome ---------- */
+  .header-container,
+  .header,
+  .page-header,
+  .header.content,
+  .panel.header,
+  .top-bar,
+  .header-top,
+  .quick-access,
+  .nav-container,
+  #nav,
+  .navigation,
+  .nav-sections,
+  .sections.nav-sections,
+  .sidebar,
+  .col-left,
+  .col-right,
+  .block-layered-nav,
+  .filter-options {
+    background-color: #181825 !important;
+    color: #cdd6f4 !important;
+  }
+
+  #nav > li > a,
+  .navigation .level0 > .level-top {
+    color: #cdd6f4 !important;
+  }
+  #nav > li:hover > a,
+  #nav > li.active > a,
+  #nav > li.over > a,
+  .navigation .level0.active > .level-top,
+  .navigation .level0:hover > .level-top {
+    color: #fab387 !important;
+    border-color: #fab387 !important;
+  }
+
+  .footer-container,
+  .footer,
+  .page-footer,
+  .footer-links,
+  .copyright {
+    background-color: #11111b !important;
+    color: #a6adc8 !important;
+  }
+
+  /* ---------- Panels / cards ---------- */
+  .block,
+  .block-title,
+  .box,
+  .box-content,
+  .products-grid > li,
+  .products-grid .item,
+  .products-list > li,
+  .product-item-info,
+  .product-view,
+  .product-essential,
+  .product-collateral,
+  .box-collateral,
+  .tabs-content,
+  .data.item.content,
+  .cart-table,
+  .cart .totals,
+  .cart-summary,
+  .opc .section,
+  .opc .step,
+  .checkout-container .step-content,
+  .opc-block-summary,
+  .account-login .content,
+  .my-account,
+  .dashboard .box,
+  .toolbar,
+  .pager,
+  .data-table thead th,
+  table.data thead th {
+    background-color: #181825 !important;
+    color: #cdd6f4 !important;
+    border-color: #313244 !important;
+  }
+
+  .block-title,
+  .block .block-title strong,
+  .data-table thead th {
+    background-color: #11111b !important;
+  }
+
+  .data-table tbody tr:nth-child(even),
+  .data-table tr.even,
+  table.data tbody tr:nth-child(even) {
+    background-color: #1e1e2e !important;
+  }
+  .data-table tbody tr:nth-child(odd),
+  .data-table tr.odd {
+    background-color: #181825 !important;
+  }
+
+  .products-grid > li:hover,
+  .product-item-info:hover {
+    box-shadow: 0 0 0 1px #45475a, 0 6px 20px rgba(17, 17, 27, 0.5) !important;
+  }
+
+  /* Packshots are white JPGs → light frame so they look intentional */
+  .product-image,
+  .product-image-container,
+  .product-image-photo,
+  .product-img-box .product-image,
+  .fotorama__stage {
+    background-color: #cdd6f4 !important;
+    border-radius: 6px;
+  }
+
+  /* ---------- Inputs ---------- */
+  input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="file"]):not([type="image"]),
+  .input-text,
+  textarea,
+  select {
+    background-color: #313244 !important;
+    color: #cdd6f4 !important;
+    border-color: #45475a !important;
+    caret-color: #fab387 !important;
+  }
+
+  input:focus,
+  .input-text:focus,
+  textarea:focus,
+  select:focus {
+    border-color: #fab387 !important;
+    outline-color: #fab387 !important;
+    box-shadow: none !important;
+  }
+
+  input[type="checkbox"],
+  input[type="radio"] {
+    accent-color: #fab387;
+  }
+
+  /* ---------- Buttons ---------- */
+  button.button,
+  button.button > span,
+  button.button > span > span,
+  .action,
+  .btn {
+    color: #cdd6f4 !important;
+    border-color: #45475a !important;
+  }
+
+  button.button,
+  .action.secondary,
+  .btn-default {
+    background-color: #313244 !important;
+  }
+  button.button > span,
+  button.button > span > span {
+    background: transparent !important;
+  }
+
+  /* Primary: add to cart, checkout, search, login, submit */
+  button.btn-cart,
+  button.btn-checkout,
+  button.btn-proceed-checkout,
+  .btn-checkout,
+  .button.btn-cart,
+  #search_mini_form button,
+  .form-search button,
+  .action.primary,
+  .action.tocart,
+  .action.checkout,
+  .action.search,
+  .block-search .action.search,
+  button[type="submit"],
+  .btn-primary {
+    background-color: #fab387 !important;
+    background-image: none !important;
+    color: #11111b !important;
+    border-color: #fab387 !important;
+  }
+
+  button.btn-cart *,
+  button.btn-checkout *,
+  button.btn-proceed-checkout *,
+  #search_mini_form button *,
+  .action.primary *,
+  .action.tocart *,
+  .action.checkout *,
+  button[type="submit"] * {
+    color: #11111b !important;
+    fill: #11111b !important;
+  }
+
+  button.btn-cart:hover,
+  button.btn-checkout:hover,
+  .action.primary:hover,
+  .action.tocart:hover,
+  button[type="submit"]:hover {
+    background-color: #f9c99e !important;
+  }
+
+  button.button:hover:not(.btn-cart):not(.btn-checkout):not([type="submit"]),
+  .action.secondary:hover {
+    background-color: rgba(203, 166, 247, 0.16) !important;
+  }
+
+  .link-wishlist,
+  .link-compare,
+  .action.towishlist,
+  .action.tocompare {
+    color: #cba6f7 !important;
+  }
+
+  /* ---------- Chips / badges / tabs ---------- */
+  .currently li,
+  .currently .label,
+  .filter-current .item,
+  .badge,
+  .label-tag,
+  .product-label,
+  [class*="sticker"],
+  .swatch-option.text {
+    background-color: #313244 !important;
+    color: #89dceb !important;
+    border-color: #45475a !important;
+  }
+
+  .sale-label,
+  .new-label,
+  .product-label.sale,
+  [class*="special-badge"],
+  [class*="deal"] .label {
+    background-color: #fab387 !important;
+    color: #11111b !important;
+  }
+
+  .toggle-tabs li.current,
+  .toggle-tabs li.current span,
+  .product-tabs li.active a,
+  .data.item.title.active > .switch {
+    color: #fab387 !important;
+    border-color: #fab387 !important;
+    background-color: #181825 !important;
+  }
+
+  .pages li.current,
+  .pages .current,
+  .pages .item.current .page {
+    background-color: #fab387 !important;
+    color: #11111b !important;
+  }
+
+  hr,
+  .divider {
+    border-color: #313244 !important;
+    background-color: #313244 !important;
+  }
+
+  /* ---------- Messages ---------- */
+  .messages li,
+  .messages li li,
+  .message,
+  .success-msg,
+  .error-msg,
+  .notice-msg,
+  .warning-msg,
+  .note-msg {
+    background-color: #313244 !important;
+    background-image: none !important;
+    color: #cdd6f4 !important;
+  }
+  .success-msg, .message-success { border-left: 3px solid #a6e3a1 !important; }
+  .error-msg, .message-error { border-left: 3px solid #f38ba8 !important; }
+  .notice-msg, .note-msg, .message-notice, .message-info { border-left: 3px solid #89b4fa !important; }
+  .warning-msg, .message-warning { border-left: 3px solid #f9e2af !important; }
+
+  /* ---------- Floating portals ---------- */
+  #nav ul,
+  #nav .level0 > ul,
+  #nav div,
+  .navigation .submenu,
+  .navigation .level0 .submenu,
+  .ui-menu,
+  .mega-menu,
+  [class*="megamenu"],
+  [class*="dropdown"],
+  .skip-content,
+  .header-minicart .block-cart,
+  #header-cart,
+  .block-minicart,
+  .minicart-wrapper .block-minicart,
+  #header-account,
+  .header-links,
+  .search-autocomplete,
+  #search_autocomplete,
+  .ui-autocomplete,
+  .autocomplete-suggestions,
+  [class*="searchsuite"],
+  [class*="search-results"],
+  .modal-popup .modal-inner-wrap,
+  .modal-slide .modal-inner-wrap,
+  #fancybox-wrap,
+  #fancybox-content,
+  .fancybox-skin,
+  .fancybox-inner,
+  .mfp-content,
+  .lightbox,
+  .popup,
+  [role="dialog"],
+  [role="menu"],
+  [role="listbox"] {
+    background-color: #181825 !important;
+    color: #cdd6f4 !important;
+    border: 1px solid #313244 !important;
+    box-shadow: 0 8px 32px rgba(17, 17, 27, 0.55) !important;
+  }
+
+  .search-autocomplete li:hover,
+  .search-autocomplete li.selected,
+  #search_autocomplete li:hover,
+  #search_autocomplete li.selected,
+  .ui-menu-item:hover,
+  .ui-state-focus,
+  .ui-state-active,
+  .autocomplete-suggestion:hover,
+  .autocomplete-selected,
+  #nav ul li:hover,
+  #nav ul li.over,
+  [role="option"]:hover,
+  [role="option"][aria-selected="true"] {
+    background-color: #313244 !important;
+    color: #cdd6f4 !important;
+  }
+
+  .modals-overlay,
+  .modal-overlay,
+  #fancybox-overlay,
+  .fancybox-overlay,
+  .mfp-bg,
+  .ui-widget-overlay,
+  #overlay,
+  .loading-mask {
+    background-color: rgba(17, 17, 27, 0.72) !important;
+  }
+
+  .loading-mask .loader > p,
+  #loading-mask,
+  .please-wait {
+    background-color: #313244 !important;
+    color: #cdd6f4 !important;
+  }
+
+  .tooltip,
+  .tooltip-content,
+  [role="tooltip"],
+  .ui-tooltip,
+  .field-tooltip .field-tooltip-content {
+    background-color: #313244 !important;
+    color: #cdd6f4 !important;
+    border-color: #45475a !important;
+  }
+
+  .notice-cookie,
+  .global-site-notice,
+  [class*="cookie"],
+  #onetrust-banner-sdk,
+  #onetrust-pc-sdk,
+  .cc-window {
+    background-color: #313244 !important;
+    color: #cdd6f4 !important;
+  }
+
+  [class*="cookie"] button,
+  .cc-btn,
+  #onetrust-accept-btn-handler {
+    background-color: #fab387 !important;
+    color: #11111b !important;
+  }
+
+  img, picture, video, canvas {
+    background-color: transparent !important;
+  }
+
+  ::selection {
+    background: #cba6f733;
+    color: #cdd6f4;
+  }
+
+  :focus-visible {
+    outline-color: #fab387 !important;
+  }
+}
