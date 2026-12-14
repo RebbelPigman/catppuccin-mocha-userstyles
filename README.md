@@ -10,7 +10,7 @@ Install with [Stylus](https://add0n.com/stylus.html). Leave **Check for updates*
 
 One Stylus install pulls every site style in this repo. Use **either** this pack **or** the per-site styles — not both (they would double-apply).
 
-[![Install everything](https://img.shields.io/badge/Install-Everything_1.10.0-cba6f7?style=for-the-badge)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/all-catppuccin-mocha.user.css)
+[![Install everything](https://img.shields.io/badge/Install-Everything_1.11.0-cba6f7?style=for-the-badge)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/all-catppuccin-mocha.user.css)
 
 Raw: [all-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/all-catppuccin-mocha.user.css)
 
@@ -18,12 +18,12 @@ Raw: [all-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPig
 
 [![Install Kick](https://img.shields.io/badge/Install-Kick_1.0.3-116b59)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/kick-catppuccin-mocha.user.css)
 [![Install Rumble](https://img.shields.io/badge/Install-Rumble_1.0.1-116b59)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/rumble-catppuccin-mocha.user.css)
-[![Install YouTube](https://img.shields.io/badge/Install-YouTube_1.1.3-116b59)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/youtube-catppuccin-mocha.user.css)
+[![Install YouTube](https://img.shields.io/badge/Install-YouTube_1.1.4-116b59)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/youtube-catppuccin-mocha.user.css)
 [![Install YouTube Music](https://img.shields.io/badge/Install-YouTube_Music_1.0.0-116b59)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/youtube-music-catppuccin-mocha.user.css)
 [![Install Google](https://img.shields.io/badge/Install-Google_1.2.0-116b59)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/google-catppuccin-mocha.user.css)
 [![Install Teams](https://img.shields.io/badge/Install-Teams_1.0.0-116b59)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/teams-catppuccin-mocha.user.css)
 [![Install OneDrive](https://img.shields.io/badge/Install-OneDrive_1.0.0-116b59)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/onedrive-catppuccin-mocha.user.css)
-[![Install GitHub](https://img.shields.io/badge/Install-GitHub_1.0.0-116b59)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/github-catppuccin-mocha.user.css)
+[![Install GitHub](https://img.shields.io/badge/Install-GitHub_1.1.0-116b59)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/github-catppuccin-mocha.user.css)
 [![Install Grok](https://img.shields.io/badge/Install-Grok_1.0.7-116b59)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/grok-catppuccin-mocha.user.css)
 [![Install Discord](https://img.shields.io/badge/Install-Discord_1.1.1-116b59)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/discord-catppuccin-mocha.user.css)
 [![Install Spotify](https://img.shields.io/badge/Install-Spotify_1.0.0-116b59)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/spotify-catppuccin-mocha.user.css)
@@ -32,22 +32,22 @@ Raw: [all-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPig
 [![Install DuckDuckGo](https://img.shields.io/badge/Install-DuckDuckGo_1.0.0-116b59)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/duckduckgo-catppuccin-mocha.user.css)
 [![Install Stylus](https://img.shields.io/badge/Install-Stylus_1.0.0-116b59)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/stylus-catppuccin-mocha.user.css)
 [![Install Proton](https://img.shields.io/badge/Install-Proton_1.0.0-116b59)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/proton-catppuccin-mocha.user.css)
-[![Install X / Twitter](https://img.shields.io/badge/Install-X_Twitter_1.0.3-116b59)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/twitter-catppuccin-mocha.user.css)
+[![Install X / Twitter](https://img.shields.io/badge/Install-X_Twitter_1.1.0-116b59)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/twitter-catppuccin-mocha.user.css)
 [![Install WhatsApp Web](https://img.shields.io/badge/Install-WhatsApp_Web_1.0.0-116b59)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/whatsapp-catppuccin-mocha.user.css)
 [![Install Takealot](https://img.shields.io/badge/Install-Takealot_1.0.0-116b59)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/takealot-catppuccin-mocha.user.css)
 [![Install Wootware](https://img.shields.io/badge/Install-Wootware_1.0.0-116b59)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/wootware-catppuccin-mocha.user.css)
 
 | Style | Version | File |
 | --- | --- | --- |
-| **Everything** | **1.10.0** | [all-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/all-catppuccin-mocha.user.css) |
+| **Everything** | **1.11.0** | [all-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/all-catppuccin-mocha.user.css) |
 | Kick Catppuccin Mocha | 1.0.3 | [individual/kick-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/kick-catppuccin-mocha.user.css) |
 | Rumble Catppuccin Mocha | 1.0.1 | [individual/rumble-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/rumble-catppuccin-mocha.user.css) |
-| YouTube Catppuccin Mocha | 1.1.3 | [individual/youtube-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/youtube-catppuccin-mocha.user.css) |
+| YouTube Catppuccin Mocha | 1.1.4 | [individual/youtube-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/youtube-catppuccin-mocha.user.css) |
 | YouTube Music Catppuccin Mocha | 1.0.0 | [individual/youtube-music-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/youtube-music-catppuccin-mocha.user.css) |
 | Google Catppuccin Mocha | 1.2.0 | [individual/google-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/google-catppuccin-mocha.user.css) |
 | Teams Catppuccin Mocha | 1.0.0 | [individual/teams-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/teams-catppuccin-mocha.user.css) |
 | OneDrive Catppuccin Mocha | 1.0.0 | [individual/onedrive-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/onedrive-catppuccin-mocha.user.css) |
-| GitHub Catppuccin Mocha | 1.0.0 | [individual/github-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/github-catppuccin-mocha.user.css) |
+| GitHub Catppuccin Mocha | 1.1.0 | [individual/github-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/github-catppuccin-mocha.user.css) |
 | Grok Catppuccin Mocha | 1.0.7 | [individual/grok-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/grok-catppuccin-mocha.user.css) |
 | Discord Catppuccin Mocha | 1.1.1 | [individual/discord-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/discord-catppuccin-mocha.user.css) |
 | Spotify Catppuccin Mocha | 1.0.0 | [individual/spotify-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/spotify-catppuccin-mocha.user.css) |
@@ -56,7 +56,7 @@ Raw: [all-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPig
 | DuckDuckGo Catppuccin Mocha | 1.0.0 | [individual/duckduckgo-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/duckduckgo-catppuccin-mocha.user.css) |
 | Stylus Catppuccin Mocha | 1.0.0 | [individual/stylus-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/stylus-catppuccin-mocha.user.css) |
 | Proton Catppuccin Mocha | 1.0.0 | [individual/proton-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/proton-catppuccin-mocha.user.css) |
-| X / Twitter Catppuccin Mocha | 1.0.3 | [individual/twitter-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/twitter-catppuccin-mocha.user.css) |
+| X / Twitter Catppuccin Mocha | 1.1.0 | [individual/twitter-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/twitter-catppuccin-mocha.user.css) |
 | WhatsApp Web Catppuccin Mocha | 1.0.0 | [individual/whatsapp-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/whatsapp-catppuccin-mocha.user.css) |
 | Takealot Catppuccin Mocha | 1.0.0 | [individual/takealot-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/takealot-catppuccin-mocha.user.css) |
 | Wootware Catppuccin Mocha | 1.0.0 | [individual/wootware-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/wootware-catppuccin-mocha.user.css) |
@@ -71,7 +71,7 @@ Raw: [all-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPig
 
 **OneDrive** matches `onedrive.live.com`, `photos.onedrive.com`, and every `{tenant}-my.sharepoint.com` host (OneDrive for Business, including `eduvosonline-my.sharepoint.com`). Team sites on `{tenant}.sharepoint.com` are not matched. File-type icons and photo thumbnails are left alone. Set OneDrive to Dark, and enable Stylus CSP patching if the shell stays blue.
 
-**GitHub** matches `github.com` and `gist.github.com`. Peach primary buttons, mauve links, sky mentions/names.
+**GitHub** matches `github.com` and `gist.github.com`. Peach primary buttons, mauve links, sky mentions/names. v1.1.0 adds a `docs.github.com` block (Primer Brand tokens, banners, menus/search overlay) from [catppuccin/userstyles](https://github.com/catppuccin/userstyles) GitHub Docs (PR 2366), forced Mocha.
 
 **Grok** matches `grok.com`. Forced Mocha over the Dec 2026 `data-desktop-ui` canvas redesign. Tokens on `html *` so hashed `.grok-*` wrappers cannot keep warm-grey `#1e1d1d` / `#282726`. v1.0.7 stops painting every `button`/`[role=button]` (that turned sidebar chats and headings into chips). Peach primary, mauve links, sky accents. Prefer Grok **Dark**. No upstream Catppuccin userstyle.
 
@@ -89,7 +89,7 @@ Raw: [all-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPig
 
 **Proton** one style for Proton web apps: `mail`, `calendar`, `drive`, `account`, `pass`, `vpn`, `docs`, `photos`, `wallet`, `meet`, `lumo` on `*.proton.me`. Forced Mocha, peach accent. Token map from [catppuccin/userstyles](https://github.com/catppuccin/userstyles) Proton 2026.08.16 (`--background-*`, `--interaction-*`, mail/calendar optionals, logo recolor). Prefer Proton theme **Dark** if anything flashes light.
 
-**X / Twitter** matches `x.com` and `twitter.com` (plus `api.x.com` / `api.twitter.com` OAuth). Adapted from [catppuccin/userstyles](https://github.com/catppuccin/userstyles) twitter 2026.08.16 plus unmerged chat tokens (PR 2236). Forced Mocha; peach follow/post/tabs, mauve links, sky names. Prefer X **Lights out** / dark. `/i/chat` hosts Chat in `[data-testid=xchatEmbedRoute]` (often `chat.x.com` iframe) — v1.0.3 themes that host; parent `x.com` CSS cannot paint inside a cross-origin iframe. Atomic CSS class hashes (`.r-*`) can drift after X deploys.
+**X / Twitter** matches `x.com` and `twitter.com` (plus `api.x.com` / `api.twitter.com` OAuth). Adapted from [catppuccin/userstyles](https://github.com/catppuccin/userstyles) twitter 2026.12.11 (x-web `--x-*` design tokens on every `data-theme` root, PR 2388) plus chat tokens (PR 2236). Forced Mocha; peach follow/post/tabs, mauve links, sky names. Prefer X **Lights out** / dark. `/i/chat` hosts Chat in `[data-testid=xchatEmbedRoute]` (often `chat.x.com` iframe) — v1.0.3 themes that host; parent `x.com` CSS cannot paint inside a cross-origin iframe. Atomic CSS class hashes (`.r-*`) can drift after X deploys.
 
 **WhatsApp Web** matches `web.whatsapp.com`. Straight from [catppuccin/userstyles](https://github.com/catppuccin/userstyles) whatsapp-web 2026.08.16 (WDS tokens, splash screen, chat bubbles), with Mocha as the default for both WhatsApp light and dark and a peach accent. Optional **Elevated incoming messages** toggle from upstream.
 

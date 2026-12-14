@@ -19,6 +19,7 @@ __pycache__/
 *~
 *.swp
 .ipynb_checkpoints/
+.upstream/
 
 # Claude Code: private instance config and symlinked shared skills.
 CLAUDE.local.md

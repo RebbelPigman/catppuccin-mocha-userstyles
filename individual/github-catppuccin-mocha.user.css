@@ -1,8 +1,8 @@
 /* ==UserStyle==
 @name         GitHub Catppuccin Mocha
 @namespace    github.com/RebbelPigman
-@version      1.0.0
-@description  Catppuccin Mocha for github.com. Base #1e1e2e, peach primary/actions, mauve links, sky names.
+@version      1.1.0
+@description  Catppuccin Mocha for github.com and GitHub Docs. Base #1e1e2e, peach primary/actions, mauve links, sky names.
 @author       Rebbel
 @license      MIT
 @updateURL    https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/github-catppuccin-mocha.user.css
@@ -149,5 +149,161 @@
 
   ::selection {
     background: #cba6f733;
+  }
+}
+
+/*
+  GitHub Docs (upstream PR #2366). Primer Brand tokens. Menus and the search
+  overlay set data-color-mode without a theme; we force Mocha on all of them.
+  Peach accent/buttons, mauve links. Footer social-icon filters are omitted
+  (upstream derives them from lib filter helpers).
+*/
+@-moz-document domain("docs.github.com") {
+  :root,
+  [data-color-mode],
+  [data-color-mode="dark"],
+  [data-color-mode="light"],
+  [data-color-mode="light"][data-light-theme="dark"],
+  [data-color-mode="dark"][data-dark-theme="light"] {
+    color-scheme: dark;
+
+    --color-fg-default: #cdd6f4;
+    --color-canvas-default: #1e1e2e;
+    --color-canvas-subtle: #181825;
+    --tooltip-fgColor: #1e1e2e;
+    --tooltip-bgColor: #9399b2;
+
+    /* Primer Brand */
+    --brand-color-canvas-default: #1e1e2e;
+    --brand-color-canvas-inset: #11111b;
+    --brand-color-canvas-invert: #cdd6f4;
+    --brand-color-canvas-muted: #181825;
+    --brand-color-canvas-overlay: #313244;
+    --brand-color-canvas-subtle: #fab3871a;
+    --brand-color-text-default: #cdd6f4;
+    --brand-color-text-muted: #bac2de;
+    --brand-color-text-onEmphasis: #1e1e2e;
+    --brand-color-text-emphasized: #fab387;
+    --brand-color-text-link-rest: #cba6f7;
+    --brand-color-text-link-pressed: #b4befe;
+    --brand-color-text-danger: #f38ba8;
+    --brand-color-accent-primary: #fab387;
+    --brand-color-accent-secondary: #f9e2af;
+    --brand-color-border-default: #585b70;
+    --brand-color-border-muted: #313244;
+    --brand-color-border-subtle: #45475a;
+    --brand-color-focus: #fab387;
+    --brand-color-success-fg: #a6e3a1;
+    --brand-color-success-emphasis: #a6e3a1;
+    --brand-color-success-muted: #a6e3a14d;
+    --brand-color-success-subtle: #a6e3a126;
+    --brand-color-danger-fg: #f38ba8;
+    --brand-color-danger-emphasis: #f38ba8;
+    --brand-color-danger-muted: #f38ba84d;
+    --brand-color-danger-subtle: #f38ba826;
+    --brand-color-neutral-emphasisPlus: #cdd6f4;
+    --brand-color-neutral-emphasis: #7f849c;
+    --brand-color-neutral-muted: #45475a;
+    --brand-color-neutral-subtle: #313244;
+
+    /* Buttons */
+    --brand-button-primary-bgColor-rest: #fab387;
+    --brand-button-primary-bgColor-hover: #fab387cc;
+    --brand-button-primary-bgColor-active: #fab387cc;
+    --brand-button-primary-bgColor-disabled: #45475a;
+    --brand-button-primary-borderColor-active: #fab387cc;
+    --brand-button-primary-fgColor-rest: #1e1e2e;
+    --brand-button-primary-fgColor-disabled: #7f849c;
+    --brand-button-secondary-bgColor-rest: #313244;
+    --brand-button-secondary-bgColor-hover: #45475a;
+    --brand-button-secondary-bgColor-active: #585b70;
+    --brand-button-secondary-borderColor-rest: #45475a;
+    --brand-button-secondary-borderColor-hover: #585b70;
+    --brand-button-secondary-borderColor-active: #585b70;
+    --brand-button-secondary-fgColor-disabled: #7f849c;
+    --brand-button-subtle-bgColor-hover: #313244;
+    --brand-button-subtle-bgColor-active: #45475a;
+    --brand-button-subtle-borderColor-rest: #45475a;
+    --brand-button-subtle-borderColor-hover: #585b70;
+    --brand-button-subtle-borderColor-active: #585b70;
+    --brand-button-subtle-fgColor-disabled: #7f849c;
+
+    /* Navigation bar */
+    --brand-SubdomainNavBar-canvas-default: #1e1e2e80;
+    --brand-SubdomainNavBar-canvas-overflow-default: #313244;
+    --brand-SubdomainNavBar-canvas-overflow-hover: #45475a;
+    --brand-SubdomainNavBar-fg-overflow-default: #cdd6f4;
+    --brand-SubdomainNavBar-color-link-bgColor: #313244;
+    --brand-SubdomainNavBar-border-nav-default: #6c7086;
+    --brand-SubdomainNavBar-border-nav-pressed: #cdd6f4;
+    --brand-SubdomainNavBar-border-button-hover: #cdd6f4;
+    --brand-ActionMenu-color-item-hover: #313244;
+    --brand-ActionMenu-color-scrollbar-thumb-bg: #585b70;
+    --brand-breadcrumbs-separator-borderColor: #7f849c;
+
+    /* Footer */
+    --brand-footer-borderColor: #fab387;
+    --brand-footer-backToTop-borderColor-rest: #45475a;
+    --brand-footer-backToTop-borderColor-hover: #585b70;
+    --brand-footer-backToTop-borderColor-active: #585b70;
+    --brand-footer-backToTop-bgColor-hover: #313244;
+    --brand-footer-backToTop-bgColor-active: #45475a;
+
+    /* Form controls */
+    --brand-control-color-border-default: #585b70;
+    --brand-control-color-border-disabled: #45475a;
+    --brand-control-color-canvas-disabled: #181825;
+    --brand-control-color-fg-disabled: #7f849c;
+    --brand-control-color-focus: #fab387;
+    --brand-control-checkbox-bg-default: #313244;
+    --brand-control-checkbox-bg-checked: #fab387;
+    --brand-control-checkbox-bg-checked-hover: #fab387cc;
+    --brand-control-checkbox-bg-indeterminate-hover: #fab387cc;
+    --brand-control-checkbox-fg-checked: #1e1e2e;
+    --brand-control-checkbox-border-hover: #6c7086;
+    --brand-control-checkbox-border-checked: #fab387;
+    --brand-control-checkbox-border-checked-hover: #fab387cc;
+    --brand-control-checkbox-border-indeterminate-hover: #fab387cc;
+
+    /* Tokens */
+    --brand-Token-bgColor-default: #313244;
+    --brand-Token-bgColor-accent: #fab387;
+    --brand-Token-bgColor-hover-default: #45475a;
+    --brand-Token-bgColor-hover-accent: #fab387cc;
+    --brand-Token-bgColor-hover-outline: #313244;
+    --brand-Token-bgColor-hover-invisible: #313244;
+    --brand-Token-fgColor-accent: #1e1e2e;
+
+    --brand-Tooltip-color-default: #1e1e2e;
+  }
+
+  /* Muted text on surface0 tokens/buttons */
+  [class*="Token-module__Token"],
+  [class*="prc-Button-ButtonBase"] {
+    --brand-color-text-muted: #cdd6f4;
+    --fgColor-muted: #cdd6f4;
+  }
+
+  /* Shares the regexp colour on this site, links are blue in the style guide */
+  .hljs-link {
+    color: #89b4fa;
+  }
+
+  [class*="Banner_default__"] {
+    --banner-bg: #1e1e2e;
+    --banner-border: #89b4fa;
+    --banner-fg: #cdd6f4;
+  }
+
+  [class*="Banner_warning__"] {
+    --banner-bg: #1e1e2e;
+    --banner-border: #f9e2af;
+    --banner-fg: #cdd6f4;
+  }
+
+  [class*="Banner_danger__"] {
+    --banner-bg: #1e1e2e;
+    --banner-border: #f38ba8;
+    --banner-fg: #cdd6f4;
   }
 }

@@ -7,7 +7,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "all-catppuccin-mocha.user.css"
-VERSION = "1.10.0"
+VERSION = "1.11.0"
 
 FILES = [
     "individual/kick-catppuccin-mocha.user.css",

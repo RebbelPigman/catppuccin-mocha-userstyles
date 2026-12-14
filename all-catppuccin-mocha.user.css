@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name         Catppuccin Mocha — Everything
 @namespace    github.com/RebbelPigman
-@version      1.10.0
+@version      1.11.0
 @description  One-click install of every Catppuccin Mocha userstyle in this repo (Kick, Rumble, YouTube, YouTube Music, Google, Teams, OneDrive, GitHub, Grok, Discord, Spotify, QuillBot, Claude, DuckDuckGo, Stylus, Proton, X/Twitter, WhatsApp Web, Takealot, Wootware). Use this OR the per-site styles — not both. Mocha base #1e1e2e, peach primary, mauve links, sky names.
 @author       Rebbel
 @license      MIT
@@ -1675,14 +1675,11 @@
     .ytLockupMetadataViewModelMetadata {
       color: @subtext0 !important;
     }
-    // Badges (e.g. "CC", "New")
+    // Badges (e.g. "CC", "New") — upstream PR #2325 adds the "new" thumbnail badge
+    .ytBadgeShapeThumbnailSpecial,
     .ytBadgeShapeDefault {
-      color: @subtext0;
-      background: @surface1;
-
-      &.ytBadgeShapeModern {
-        background: none;
-      }
+      color: @base;
+      background: @accent;
     }
     // "Fundraiser"
     .ytBadgeShapeCommerce {
@@ -4576,6 +4573,162 @@
 
   ::selection {
     background: #cba6f733;
+  }
+}
+
+/*
+  GitHub Docs (upstream PR #2366). Primer Brand tokens. Menus and the search
+  overlay set data-color-mode without a theme; we force Mocha on all of them.
+  Peach accent/buttons, mauve links. Footer social-icon filters are omitted
+  (upstream derives them from lib filter helpers).
+*/
+@-moz-document domain("docs.github.com") {
+  :root,
+  [data-color-mode],
+  [data-color-mode="dark"],
+  [data-color-mode="light"],
+  [data-color-mode="light"][data-light-theme="dark"],
+  [data-color-mode="dark"][data-dark-theme="light"] {
+    color-scheme: dark;
+
+    --color-fg-default: #cdd6f4;
+    --color-canvas-default: #1e1e2e;
+    --color-canvas-subtle: #181825;
+    --tooltip-fgColor: #1e1e2e;
+    --tooltip-bgColor: #9399b2;
+
+    /* Primer Brand */
+    --brand-color-canvas-default: #1e1e2e;
+    --brand-color-canvas-inset: #11111b;
+    --brand-color-canvas-invert: #cdd6f4;
+    --brand-color-canvas-muted: #181825;
+    --brand-color-canvas-overlay: #313244;
+    --brand-color-canvas-subtle: #fab3871a;
+    --brand-color-text-default: #cdd6f4;
+    --brand-color-text-muted: #bac2de;
+    --brand-color-text-onEmphasis: #1e1e2e;
+    --brand-color-text-emphasized: #fab387;
+    --brand-color-text-link-rest: #cba6f7;
+    --brand-color-text-link-pressed: #b4befe;
+    --brand-color-text-danger: #f38ba8;
+    --brand-color-accent-primary: #fab387;
+    --brand-color-accent-secondary: #f9e2af;
+    --brand-color-border-default: #585b70;
+    --brand-color-border-muted: #313244;
+    --brand-color-border-subtle: #45475a;
+    --brand-color-focus: #fab387;
+    --brand-color-success-fg: #a6e3a1;
+    --brand-color-success-emphasis: #a6e3a1;
+    --brand-color-success-muted: #a6e3a14d;
+    --brand-color-success-subtle: #a6e3a126;
+    --brand-color-danger-fg: #f38ba8;
+    --brand-color-danger-emphasis: #f38ba8;
+    --brand-color-danger-muted: #f38ba84d;
+    --brand-color-danger-subtle: #f38ba826;
+    --brand-color-neutral-emphasisPlus: #cdd6f4;
+    --brand-color-neutral-emphasis: #7f849c;
+    --brand-color-neutral-muted: #45475a;
+    --brand-color-neutral-subtle: #313244;
+
+    /* Buttons */
+    --brand-button-primary-bgColor-rest: #fab387;
+    --brand-button-primary-bgColor-hover: #fab387cc;
+    --brand-button-primary-bgColor-active: #fab387cc;
+    --brand-button-primary-bgColor-disabled: #45475a;
+    --brand-button-primary-borderColor-active: #fab387cc;
+    --brand-button-primary-fgColor-rest: #1e1e2e;
+    --brand-button-primary-fgColor-disabled: #7f849c;
+    --brand-button-secondary-bgColor-rest: #313244;
+    --brand-button-secondary-bgColor-hover: #45475a;
+    --brand-button-secondary-bgColor-active: #585b70;
+    --brand-button-secondary-borderColor-rest: #45475a;
+    --brand-button-secondary-borderColor-hover: #585b70;
+    --brand-button-secondary-borderColor-active: #585b70;
+    --brand-button-secondary-fgColor-disabled: #7f849c;
+    --brand-button-subtle-bgColor-hover: #313244;
+    --brand-button-subtle-bgColor-active: #45475a;
+    --brand-button-subtle-borderColor-rest: #45475a;
+    --brand-button-subtle-borderColor-hover: #585b70;
+    --brand-button-subtle-borderColor-active: #585b70;
+    --brand-button-subtle-fgColor-disabled: #7f849c;
+
+    /* Navigation bar */
+    --brand-SubdomainNavBar-canvas-default: #1e1e2e80;
+    --brand-SubdomainNavBar-canvas-overflow-default: #313244;
+    --brand-SubdomainNavBar-canvas-overflow-hover: #45475a;
+    --brand-SubdomainNavBar-fg-overflow-default: #cdd6f4;
+    --brand-SubdomainNavBar-color-link-bgColor: #313244;
+    --brand-SubdomainNavBar-border-nav-default: #6c7086;
+    --brand-SubdomainNavBar-border-nav-pressed: #cdd6f4;
+    --brand-SubdomainNavBar-border-button-hover: #cdd6f4;
+    --brand-ActionMenu-color-item-hover: #313244;
+    --brand-ActionMenu-color-scrollbar-thumb-bg: #585b70;
+    --brand-breadcrumbs-separator-borderColor: #7f849c;
+
+    /* Footer */
+    --brand-footer-borderColor: #fab387;
+    --brand-footer-backToTop-borderColor-rest: #45475a;
+    --brand-footer-backToTop-borderColor-hover: #585b70;
+    --brand-footer-backToTop-borderColor-active: #585b70;
+    --brand-footer-backToTop-bgColor-hover: #313244;
+    --brand-footer-backToTop-bgColor-active: #45475a;
+
+    /* Form controls */
+    --brand-control-color-border-default: #585b70;
+    --brand-control-color-border-disabled: #45475a;
+    --brand-control-color-canvas-disabled: #181825;
+    --brand-control-color-fg-disabled: #7f849c;
+    --brand-control-color-focus: #fab387;
+    --brand-control-checkbox-bg-default: #313244;
+    --brand-control-checkbox-bg-checked: #fab387;
+    --brand-control-checkbox-bg-checked-hover: #fab387cc;
+    --brand-control-checkbox-bg-indeterminate-hover: #fab387cc;
+    --brand-control-checkbox-fg-checked: #1e1e2e;
+    --brand-control-checkbox-border-hover: #6c7086;
+    --brand-control-checkbox-border-checked: #fab387;
+    --brand-control-checkbox-border-checked-hover: #fab387cc;
+    --brand-control-checkbox-border-indeterminate-hover: #fab387cc;
+
+    /* Tokens */
+    --brand-Token-bgColor-default: #313244;
+    --brand-Token-bgColor-accent: #fab387;
+    --brand-Token-bgColor-hover-default: #45475a;
+    --brand-Token-bgColor-hover-accent: #fab387cc;
+    --brand-Token-bgColor-hover-outline: #313244;
+    --brand-Token-bgColor-hover-invisible: #313244;
+    --brand-Token-fgColor-accent: #1e1e2e;
+
+    --brand-Tooltip-color-default: #1e1e2e;
+  }
+
+  /* Muted text on surface0 tokens/buttons */
+  [class*="Token-module__Token"],
+  [class*="prc-Button-ButtonBase"] {
+    --brand-color-text-muted: #cdd6f4;
+    --fgColor-muted: #cdd6f4;
+  }
+
+  /* Shares the regexp colour on this site, links are blue in the style guide */
+  .hljs-link {
+    color: #89b4fa;
+  }
+
+  [class*="Banner_default__"] {
+    --banner-bg: #1e1e2e;
+    --banner-border: #89b4fa;
+    --banner-fg: #cdd6f4;
+  }
+
+  [class*="Banner_warning__"] {
+    --banner-bg: #1e1e2e;
+    --banner-border: #f9e2af;
+    --banner-fg: #cdd6f4;
+  }
+
+  [class*="Banner_danger__"] {
+    --banner-bg: #1e1e2e;
+    --banner-border: #f38ba8;
+    --banner-fg: #cdd6f4;
   }
 }
 
@@ -7916,12 +8069,278 @@
     #catppuccin(@darkFlavor);
   }
 
+  /*
+    x-web --x-* design tokens (upstream PR #2388). Upstream switches on
+    data-theme / prefers-color-scheme; we force Mocha on every theme root.
+  */
+  :root,
+  :root[data-theme="light"],
+  :root[data-theme="light"][data-accent],
+  :root[data-theme="light"][data-high-contrast],
+  :root[data-accent] [data-theme="light"],
+  :root [data-theme="light"],
+  .light-theme,
+  :root[data-theme="dark"],
+  :root[data-theme="dark"][data-accent],
+  :root[data-theme="dark"][data-high-contrast],
+  :root[data-accent] [data-theme="dark"],
+  :root [data-theme="dark"],
+  .dark-theme {
+    #x-web-tokens(@darkFlavor);
+  }
+
+  #x-color-scale(@token, @color) {
+    --x-@{token}-000: mix(@color, @base, 12%);
+    --x-@{token}-050: mix(@color, @base, 18%);
+    --x-@{token}-100: mix(@color, @base, 28%);
+    --x-@{token}-200: mix(@color, @base, 45%);
+    --x-@{token}-300: mix(@color, @base, 65%);
+    --x-@{token}-400: mix(@color, @base, 82%);
+    --x-@{token}-500: @color;
+    --x-@{token}-600: mix(@color, @text, 85%);
+    --x-@{token}-700: mix(@color, @text, 70%);
+    --x-@{token}-800: mix(@color, @text, 55%);
+    --x-@{token}-900: mix(@color, @text, 40%);
+    --x-@{token}-1000: mix(@color, @text, 25%);
+    --x-@{token}-1100: mix(@color, @text, 15%);
+  }
+
+  #x-alpha-scale(@prefix, @color) {
+    --x-@{prefix}-00: fade(@color, 0%);
+    --x-@{prefix}-01: fade(@color, 1%);
+    --x-@{prefix}-02: fade(@color, 2%);
+    --x-@{prefix}-03: fade(@color, 3%);
+    --x-@{prefix}-04: fade(@color, 4%);
+    --x-@{prefix}-05: fade(@color, 5%);
+    --x-@{prefix}-06: fade(@color, 6%);
+    --x-@{prefix}-07: fade(@color, 7%);
+    --x-@{prefix}-08: fade(@color, 8%);
+    --x-@{prefix}-09: fade(@color, 9%);
+    --x-@{prefix}-10: fade(@color, 10%);
+    --x-@{prefix}-15: fade(@color, 15%);
+    --x-@{prefix}-20: fade(@color, 20%);
+    --x-@{prefix}-30: fade(@color, 30%);
+    --x-@{prefix}-40: fade(@color, 40%);
+    --x-@{prefix}-50: fade(@color, 50%);
+    --x-@{prefix}-60: fade(@color, 60%);
+    --x-@{prefix}-70: fade(@color, 70%);
+    --x-@{prefix}-80: fade(@color, 80%);
+    --x-@{prefix}-85: fade(@color, 85%);
+    --x-@{prefix}-90: fade(@color, 90%);
+    --x-@{prefix}-95: fade(@color, 95%);
+  }
+
+  #x-web-tokens(@flavor) {
+    #lib.palette();
+    @peach: #fab387;
+    @mauve: #cba6f7;
+    @accent: #fab387;
+
+    @black-tone: if(@flavor = latte, @text, @crust);
+    @white-tone: if(@flavor = latte, #fff, @text);
+    @on-accent: if(@flavor = latte, #fff, @crust);
+    @shadow-tone: if(
+      @flavor = latte,
+      @crust,
+      if(@darkenShadows = 1, @crust, @text)
+    );
+
+    color-scheme: if(@flavor = latte, light, dark);
+
+    --x-black: @black-tone;
+    --x-white: @white-tone;
+
+    & when (@flavor = latte) {
+      --x-neutral-000: @mantle;
+      --x-neutral-050: @crust;
+      --x-neutral-100: @surface0;
+      --x-neutral-200: @surface1;
+      --x-neutral-300: @surface2;
+      --x-neutral-400: @overlay0;
+      --x-neutral-500: @overlay1;
+      --x-neutral-600: @overlay2;
+      --x-neutral-700: @subtext0;
+      --x-neutral-800: @subtext1;
+      --x-neutral-900: @text;
+      --x-neutral-1000: @text;
+      --x-neutral-1100: @text;
+    }
+
+    & when not(@flavor = latte) {
+      --x-neutral-000: @text;
+      --x-neutral-050: @text;
+      --x-neutral-100: @subtext1;
+      --x-neutral-200: @subtext0;
+      --x-neutral-300: @overlay2;
+      --x-neutral-400: @overlay1;
+      --x-neutral-500: @overlay0;
+      --x-neutral-600: @surface2;
+      --x-neutral-700: @surface2;
+      --x-neutral-800: @surface1;
+      --x-neutral-900: @surface0;
+      --x-neutral-1000: @mantle;
+      --x-neutral-1100: @crust;
+    }
+
+    #x-color-scale(blue, @accent);
+    #x-color-scale(green, @green);
+    #x-color-scale(red, @red);
+    #x-color-scale(orange, @peach);
+    #x-color-scale(yellow, @yellow);
+    #x-color-scale(purple, @mauve);
+    #x-color-scale(plum, @pink);
+    #x-color-scale(magenta, @red);
+    #x-color-scale(teal, @teal);
+
+    #x-alpha-scale(black, @black-tone);
+    #x-alpha-scale(white, @white-tone);
+    #x-alpha-scale(fg-alpha, @text);
+    --x-fg-alpha-100: @text;
+    #x-alpha-scale(bg-alpha, @base);
+    --x-bg-alpha-100: @base;
+
+    --x-bg-primary: @base;
+    --x-bg-secondary: @mantle;
+    --x-bg-tertiary: @surface0;
+    --x-bg-quaternary: fade(@text, 4%);
+    --x-bg-modal: @base;
+    --x-bg-sheets: @mantle;
+    --x-bg-inputs: @surface0;
+    --x-bg-destructive: var(--x-red-050);
+    --x-bg-success: var(--x-green-000);
+    --x-bg-info: var(--x-blue-000);
+    --x-bg-warning: var(--x-yellow-000);
+    --x-bg-subscribe: var(--x-plum-050);
+
+    --x-fg-primary: @text;
+    --x-fg-secondary: @subtext0;
+    --x-fg-tertiary: @overlay1;
+    --x-fg-inverted: @on-accent;
+    --x-fg-on-color: @on-accent;
+    --x-fg-on-brand: @on-accent;
+    --x-fg-brand: @accent;
+    --x-brand-subtle: mix(@accent, @base, 14%);
+    --x-brand-wash: fade(@accent, 58%);
+    --x-fg-destructive: @red;
+    --x-fg-success: @green;
+    --x-fg-warning: @yellow;
+    --x-fg-subscribe: @mauve;
+
+    --x-border-normal: @surface0;
+    --x-border-divider: @surface0;
+    --x-border-hover: @surface1;
+    --x-border-active: @surface2;
+    --x-border-media: @surface0;
+    --x-border-elevated: @surface1;
+    --x-border-destructive: @red;
+    --x-border-destructive-light: var(--x-red-100);
+
+    --x-btn-primary: @text;
+    --x-btn-primary-hover: @subtext1;
+    --x-btn-primary-pressed: @subtext0;
+    --x-btn-secondary: @surface0;
+    --x-btn-secondary-hover: @surface1;
+    --x-btn-secondary-pressed: @surface2;
+    --x-btn-tertiary: fade(@text, 8%);
+    --x-btn-tertiary-hover: fade(@text, 14%);
+    --x-btn-tertiary-pressed: fade(@text, 20%);
+    --x-btn-tertiary-opaque: @surface0;
+    --x-btn-tertiary-opaque-hover: @surface1;
+    --x-btn-tertiary-opaque-pressed: @surface2;
+    --x-btn-ghost-hover: fade(@text, 8%);
+    --x-btn-ghost-pressed: fade(@text, 15%);
+    --x-btn-inverted: @base;
+    --x-btn-inverted-hover: @mantle;
+    --x-btn-inverted-pressed: @crust;
+    --x-btn-brand: @accent;
+    --x-btn-brand-hover: var(--x-blue-600);
+    --x-btn-brand-pressed: var(--x-blue-700);
+    --x-btn-destructive: @red;
+    --x-btn-destructive-hover: var(--x-red-600);
+    --x-btn-destructive-pressed: var(--x-red-700);
+
+    --x-hover-subtle: fade(@text, 8%);
+    --x-hover-faint: fade(@text, 3%);
+    --x-skeleton-shimmer: fade(@text, 8%);
+    --x-overlay-normal: fade(@crust, 45%);
+    --x-overlay-strong: fade(@crust, 75%);
+    --x-toast-bg: fade(@surface0, 95%);
+    --x-tooltip-bg: @surface1;
+    --x-tooltip-fg: @text;
+    --x-segmented-control-thumb: @surface1;
+    --x-ring: @accent;
+
+    --x-shadow-sm: 0 1px 2px fade(@shadow-tone, 18%);
+    --x-shadow-md: 0 4px 12px fade(@shadow-tone, 25%);
+    --x-shadow-lg: 0 8px 24px fade(@shadow-tone, 32%);
+    --x-shadow-toast: 0 8px 32px fade(@shadow-tone, 40%);
+    --x-shadow-popup: 0 4px 20px fade(@shadow-tone, 35%);
+    --x-shadow-focus: 0 0 0 2px fade(@accent, 75%);
+    --x-shadow-focus-destructive: 0 0 0 2px fade(@red, 80%);
+
+    &[data-high-contrast="true"] {
+      --x-fg-secondary: @subtext1;
+      --x-fg-tertiary: @subtext0;
+      --x-border-normal: @surface2;
+    }
+  }
+
   #catppuccin(@flavor) {
     #lib.palette();
     #lib.defaults();
     @peach: #fab387;
     @mauve: #cba6f7;
     @accent: #fab387;
+
+    background-color: @base !important;
+    color: @text;
+
+    // x-web Tailwind arbitrary-value classes (upstream PR #2388)
+    .dark\:\[--x-border-normal\:\#16181c\] {
+      --x-border-normal: @surface0;
+    }
+
+    .border-\[\#3f4449\],
+    .border-\[\#202327\],
+    .border-\[\#cfd9de\],
+    .border-\[\#dadce0\],
+    .border-\[hsl\(214_10\%_14\%\)\] {
+      border-color: @surface0;
+    }
+
+    .bg-\[\#eff3f4\],
+    .bg-\[rgb\(239_243_244\)\] {
+      background-color: @surface0;
+    }
+
+    .bg-\[\#3C3940\],
+    .bg-\[\#393D40\] {
+      background-color: @surface1;
+    }
+
+    .bg-\[\#F4212E\] {
+      background-color: @red;
+    }
+
+    .bg-\[\#9C63FA\] {
+      background-color: @mauve;
+    }
+
+    .text-\[\#1A1A1A\],
+    .text-\[\#3c4043\],
+    .text-\[rgb\(15_20_25\)\] {
+      color: @text;
+    }
+
+    .text-\[\#B6B9BC\],
+    .text-\[rgb\(185\,202\,211\)\] {
+      color: @subtext0;
+    }
+
+    #icon-verified-premium-color path,
+    [fill="#1d9bf0" i] {
+      fill: @accent !important;
+    }
 
     body.LightsOut,
     body.Dim,
@@ -8670,6 +9089,10 @@
       path[d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"] {
         fill: @accent !important;
       }
+
+      svg[data-icon="icon-logo-x"] {
+        color: @accent !important;
+      }
     }
 
     a[aria-label^="Translated from"][aria-label$="by Google"] svg path {
@@ -8801,7 +9224,7 @@
 
     .notice,
     .notice p,
-    h2 {
+    h2:not([class*="text-"]) {
       color: @subtext1;
     }
 
