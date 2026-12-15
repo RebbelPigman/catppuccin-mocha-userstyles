@@ -7,7 +7,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "all-catppuccin-mocha.user.css"
-VERSION = "1.11.0"
+VERSION = "1.12.0"
 
 FILES = [
     "individual/kick-catppuccin-mocha.user.css",
@@ -30,6 +30,7 @@ FILES = [
     "individual/whatsapp-catppuccin-mocha.user.css",
     "individual/takealot-catppuccin-mocha.user.css",
     "individual/wootware-catppuccin-mocha.user.css",
+    "individual/openrouter-catppuccin-mocha.user.css",
 ]
 
 META_RE = re.compile(r"/\*\s*==UserStyle==.*?==/UserStyle==\s*\*/", re.S)
@@ -38,7 +39,7 @@ HEADER = f"""/* ==UserStyle==
 @name         Catppuccin Mocha — Everything
 @namespace    github.com/RebbelPigman
 @version      {VERSION}
-@description  One-click install of every Catppuccin Mocha userstyle in this repo (Kick, Rumble, YouTube, YouTube Music, Google, Teams, OneDrive, GitHub, Grok, Discord, Spotify, QuillBot, Claude, DuckDuckGo, Stylus, Proton, X/Twitter, WhatsApp Web, Takealot, Wootware). Use this OR the per-site styles — not both. Mocha base #1e1e2e, peach primary, mauve links, sky names.
+@description  One-click install of every Catppuccin Mocha userstyle in this repo (Kick, Rumble, YouTube, YouTube Music, Google, Teams, OneDrive, GitHub, Grok, Discord, Spotify, QuillBot, Claude, DuckDuckGo, Stylus, Proton, X/Twitter, WhatsApp Web, Takealot, Wootware, OpenRouter). Use this OR the per-site styles — not both. Mocha base #1e1e2e, peach primary, mauve links, sky names.
 @author       Rebbel
 @license      MIT
 

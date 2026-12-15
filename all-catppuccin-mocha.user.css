@@ -1,8 +1,8 @@
 /* ==UserStyle==
 @name         Catppuccin Mocha — Everything
 @namespace    github.com/RebbelPigman
-@version      1.11.0
-@description  One-click install of every Catppuccin Mocha userstyle in this repo (Kick, Rumble, YouTube, YouTube Music, Google, Teams, OneDrive, GitHub, Grok, Discord, Spotify, QuillBot, Claude, DuckDuckGo, Stylus, Proton, X/Twitter, WhatsApp Web, Takealot, Wootware). Use this OR the per-site styles — not both. Mocha base #1e1e2e, peach primary, mauve links, sky names.
+@version      1.12.0
+@description  One-click install of every Catppuccin Mocha userstyle in this repo (Kick, Rumble, YouTube, YouTube Music, Google, Teams, OneDrive, GitHub, Grok, Discord, Spotify, QuillBot, Claude, DuckDuckGo, Stylus, Proton, X/Twitter, WhatsApp Web, Takealot, Wootware, OpenRouter). Use this OR the per-site styles — not both. Mocha base #1e1e2e, peach primary, mauve links, sky names.
 @author       Rebbel
 @license      MIT
 
@@ -10509,5 +10509,746 @@
 
   :focus-visible {
     outline-color: #fab387 !important;
+  }
+}
+
+/* ===== individual/openrouter-catppuccin-mocha.user.css ===== */
+/*
+  No catppuccin/userstyles OpenRouter port yet.
+  OpenRouter runs two distinct front-ends on openrouter.ai:
+    1. Main Next.js app (/, /models, /chat, /rankings, /settings, etc.)
+       - Uses Tailwind v4 + shadcn HSL-triple tokens (--background, --card,
+         --popover, --primary, --link, etc. consumed as hsl(var(--*))),
+         hex/rgba semantic tokens (--surface, --chip-bg, --input-bg, --sidebar),
+         and 12-step Radix scales (--slate-1..12, --gray-1..12, --sand-1..12).
+       - Dark mode (.dark) paints near-black #03080a / #080d0f with neon volt
+         (#c8ff00) primary/links; light mode uses #fcfcfe with grape (#7624f4).
+    2. Mintlify docs (/docs/*)
+       - Uses RGB-triple tokens (--primary, --primary-light, --primary-dark,
+         --background-light, --background-dark, --gray-50..950 consumed as
+         rgb(var(--*))).
+  Splitting the two with @-moz-document keeps HSL and RGB tokens from colliding.
+*/
+
+/* ==========================================================================
+   1. OpenRouter Main App (everything on openrouter.ai except /docs)
+   ========================================================================== */
+@-moz-document regexp("https?://(?:www\\.)?openrouter\\.ai(?!/docs(?:/|$)).*") {
+  :root,
+  html,
+  body,
+  html.light,
+  html.dark,
+  :root.light,
+  :root.dark,
+  .light,
+  .dark,
+  .light-theme,
+  .dark-theme,
+  [data-interns-surface],
+  .dark [data-interns-surface],
+  .light [data-interns-surface] {
+    color-scheme: dark !important;
+    scrollbar-color: #585b70 #181825;
+
+    /* Catppuccin Mocha primitives */
+    --ctp-crust: #11111b;
+    --ctp-mantle: #181825;
+    --ctp-base: #1e1e2e;
+    --ctp-surface0: #313244;
+    --ctp-surface1: #45475a;
+    --ctp-surface2: #585b70;
+    --ctp-overlay0: #6c7086;
+    --ctp-overlay1: #7f849c;
+    --ctp-overlay2: #9399b2;
+    --ctp-subtext0: #a6adc8;
+    --ctp-subtext1: #bac2de;
+    --ctp-text: #cdd6f4;
+    --ctp-peach: #fab387;
+    --ctp-mauve: #cba6f7;
+    --ctp-lavender: #b4befe;
+    --ctp-sky: #89dceb;
+    --ctp-sapphire: #74c7ec;
+    --ctp-blue: #89b4fa;
+    --ctp-teal: #94e2d5;
+    --ctp-green: #a6e3a1;
+    --ctp-yellow: #f9e2af;
+    --ctp-red: #f38ba8;
+    --ctp-maroon: #eba0ac;
+    --ctp-pink: #f5c2e7;
+    --ctp-flamingo: #f2cdcd;
+    --ctp-rosewater: #f5e0dc;
+
+    /* OpenRouter brand tokens */
+    --or-ink: #1e1e2e !important;
+    --or-cloud: #cdd6f4 !important;
+    --or-grape: #cba6f7 !important;
+    --or-volt: #fab387 !important;
+    --or-coral: #fab387 !important;
+    --or-royal: #89b4fa !important;
+
+    /* Tailwind v4 / shadcn HSL component tokens (no hsl() wrapper) */
+    --background: 240 21% 15% !important;           /* #1e1e2e Base */
+    --foreground: 226 64% 88% !important;           /* #cdd6f4 Text */
+    --inverse: 226 64% 88% !important;              /* #cdd6f4 Text */
+    --inverse-foreground: 240 23% 9% !important;    /* #11111b Crust */
+    --inverse-muted-foreground: 228 24% 72% !important; /* #a6adc8 Subtext 0 */
+
+    --card: 240 21% 12% !important;                 /* #181825 Mantle */
+    --card-foreground: 226 64% 88% !important;      /* #cdd6f4 Text */
+    --table: 240 21% 12% !important;                /* #181825 Mantle */
+    --popover: 240 21% 12% !important;              /* #181825 Mantle */
+    --popover-foreground: 226 64% 88% !important;   /* #cdd6f4 Text */
+
+    --primary: 23 92% 75% !important;               /* #fab387 Peach */
+    --primary-foreground: 240 23% 9% !important;    /* #11111b Crust */
+    --primary-rgb: 250 179 135 !important;
+    --fg-rgb: 205 214 244 !important;
+
+    --secondary: 237 16% 23% !important;            /* #313244 Surface 0 */
+    --secondary-foreground: 189 71% 73% !important; /* #89dceb Sky */
+    --accent: 237 16% 23% !important;               /* #313244 Surface 0 */
+    --accent-foreground: 23 92% 75% !important;     /* #fab387 Peach */
+
+    --muted: 237 16% 23% !important;                /* #313244 Surface 0 */
+    --muted-foreground: 228 24% 72% !important;     /* #a6adc8 Subtext 0 */
+
+    --border: 237 16% 23% !important;               /* #313244 Surface 0 */
+    --input: 234 13% 31% !important;                /* #45475a Surface 1 */
+    --ring: 267 84% 81% !important;                 /* #cba6f7 Mauve */
+
+    --link: 267 84% 81% !important;                 /* #cba6f7 Mauve */
+    --link-hover: 232 97% 85% !important;           /* #b4befe Lavender */
+
+    --destructive: 343 81% 75% !important;          /* #f38ba8 Red */
+    --destructive-foreground: 240 23% 9% !important;
+    --success: 115 54% 76% !important;              /* #a6e3a1 Green */
+    --success-foreground: 240 23% 9% !important;
+    --warning-foreground: 240 23% 9% !important;
+    --info-foreground: 240 23% 9% !important;
+
+    /* Direct color tokens (consumed via var(--*), NOT hsl()) */
+    --surface: #181825 !important;
+    --card-hover: #313244 !important;
+    --selected-bg: #313244 !important;
+    --chip-bg: #313244 !important;
+    --input-bg: #181825 !important;
+    --doc-surface: #181825 !important;
+
+    --outline-button-bg: #181825 !important;
+    --outline-button-hover-bg: #313244 !important;
+    --outline-button-border: #45475a !important;
+    --notice-outline-button-bg: #313244 !important;
+    --notice-outline-button-hover-bg: #45475a !important;
+    --notice-outline-button-border: #585b70 !important;
+    --notice-cta: #fab387 !important;
+
+    --accent-subtle: rgba(250, 179, 135, 0.1) !important;
+    --accent-border: rgba(250, 179, 135, 0.28) !important;
+    --accent-hover: #f9c99e !important;
+    --accent-bg: rgba(250, 179, 135, 0.12) !important;
+    --accent-bg-strong: rgba(250, 179, 135, 0.22) !important;
+
+    --positive: #a6e3a1 !important;
+    --positive-text: #a6e3a1 !important;
+    --positive-bg: rgba(166, 227, 161, 0.14) !important;
+    --negative: #f38ba8 !important;
+    --negative-text: #f38ba8 !important;
+    --negative-bg: rgba(243, 139, 168, 0.14) !important;
+    --warning: #f9e2af !important;
+    --warning-text: #f9e2af !important;
+    --warning-bg: rgba(249, 226, 175, 0.14) !important;
+    --info: #89dceb !important;
+    --info-text: #89dceb !important;
+    --info-bg: rgba(137, 220, 235, 0.14) !important;
+    --promo: #cba6f7 !important;
+    --promo-text: #cba6f7 !important;
+    --promo-bg: rgba(203, 166, 247, 0.14) !important;
+
+    --tier-flex-text: #a6e3a1 !important;
+    --tier-flex-bg: rgba(166, 227, 161, 0.14) !important;
+    --tier-priority-text: #cba6f7 !important;
+    --tier-priority-bg: rgba(203, 166, 247, 0.14) !important;
+    --tier-ultrafast-text: #fab387 !important;
+    --tier-ultrafast-bg: rgba(250, 179, 135, 0.14) !important;
+
+    --focus-border: #cba6f7 !important;
+    --focus-glow: rgba(203, 166, 247, 0.16) !important;
+    --focus-shadow: 0 0 0 3px rgba(203, 166, 247, 0.18) !important;
+    --focus-ring: 0 0 0 1px #cba6f7, 0 0 0 4px rgba(203, 166, 247, 0.18) !important;
+    --focus-ring-inset: inset 0 0 0 1px #cba6f7 !important;
+    --error-border: #f38ba8 !important;
+    --error-shadow: 0 0 0 3px rgba(243, 139, 168, 0.2) !important;
+
+    --text-faint: #6c7086 !important;
+    --text-prose-body: #bac2de !important;
+
+    /* Sidebar tokens */
+    --sidebar: #181825 !important;
+    --sidebar-foreground: #cdd6f4 !important;
+    --sidebar-primary: #fab387 !important;
+    --sidebar-primary-foreground: #11111b !important;
+    --sidebar-accent: #313244 !important;
+    --sidebar-accent-foreground: #89dceb !important;
+    --sidebar-border: #313244 !important;
+    --sidebar-ring: #cba6f7 !important;
+
+    /* Chart & modality palette (Mocha pastels) */
+    --chart-1: #fab387 !important;
+    --chart-2: #89dceb !important;
+    --chart-3: #cba6f7 !important;
+    --chart-4: #a6e3a1 !important;
+    --chart-5: #f38ba8 !important;
+    --chart-6: #89b4fa !important;
+    --chart-7: #f9e2af !important;
+    --chart-8: #f5c2e7 !important;
+    --chart-9: #94e2d5 !important;
+    --chart-10: #eba0ac !important;
+    --chart-11: #74c7ec !important;
+    --chart-12: #b4befe !important;
+    --chart-13: #f2cdcd !important;
+    --chart-14: #a6e3a1 !important;
+    --chart-15: #f5e0dc !important;
+    --chart-16: #94e2d5 !important;
+    --chart-17: #f9e2af !important;
+    --chart-18: #cba6f7 !important;
+    --chart-19: #fab387 !important;
+    --chart-20: #89b4fa !important;
+    --chart-cost: #cba6f7 !important;
+    --chart-requests: #a6e3a1 !important;
+    --chart-tokens-prompt: #89b4fa !important;
+    --chart-tokens-completion: #cba6f7 !important;
+    --chart-tokens-reasoning: #f38ba8 !important;
+    --chart-tokens-cached: #f9e2af !important;
+    --chart-tokens-uncached: #9399b2 !important;
+    --chart-credits: #fab387 !important;
+    --chart-byok: #f9e2af !important;
+    --chart-other: #7f849c !important;
+    --chart-neutral: #7f849c !important;
+    --chart-session-length-single: #89b4fa !important;
+    --chart-session-length-short: #94e2d5 !important;
+    --chart-session-length-core: #f9e2af !important;
+    --chart-session-length-long: #cba6f7 !important;
+
+    /* Radix 12-step neutral scales → Catppuccin Mocha dark ladder */
+    --slate-1: #1e1e2e !important;
+    --slate-2: #181825 !important;
+    --slate-3: #262738 !important;
+    --slate-4: #313244 !important;
+    --slate-5: #3b3d52 !important;
+    --slate-6: #45475a !important;
+    --slate-7: #585b70 !important;
+    --slate-8: #6c7086 !important;
+    --slate-9: #7f849c !important;
+    --slate-10: #9399b2 !important;
+    --slate-11: #a6adc8 !important;
+    --slate-12: #cdd6f4 !important;
+
+    --gray-1: #1e1e2e !important;
+    --gray-2: #181825 !important;
+    --gray-3: #262738 !important;
+    --gray-4: #313244 !important;
+    --gray-5: #3b3d52 !important;
+    --gray-6: #45475a !important;
+    --gray-7: #585b70 !important;
+    --gray-8: #6c7086 !important;
+    --gray-9: #7f849c !important;
+    --gray-10: #9399b2 !important;
+    --gray-11: #a6adc8 !important;
+    --gray-12: #cdd6f4 !important;
+
+    --sand-1: #1e1e2e !important;
+    --sand-2: #181825 !important;
+    --sand-3: #262738 !important;
+    --sand-4: #313244 !important;
+    --sand-5: #3b3d52 !important;
+    --sand-6: #45475a !important;
+    --sand-7: #585b70 !important;
+    --sand-8: #6c7086 !important;
+    --sand-9: #7f849c !important;
+    --sand-10: #9399b2 !important;
+    --sand-11: #a6adc8 !important;
+    --sand-12: #cdd6f4 !important;
+
+    /* Radix accent scales → Mocha pastels */
+    --green-9: #a6e3a1 !important;
+    --green-10: #94e2d5 !important;
+    --green-11: #a6e3a1 !important;
+    --green-12: #a6e3a1 !important;
+    --red-9: #f38ba8 !important;
+    --red-10: #eba0ac !important;
+    --red-11: #f38ba8 !important;
+    --red-12: #f38ba8 !important;
+    --blue-9: #89b4fa !important;
+    --blue-10: #74c7ec !important;
+    --blue-11: #89dceb !important;
+    --blue-12: #89dceb !important;
+    --orange-9: #fab387 !important;
+    --orange-10: #fab387 !important;
+    --orange-11: #fab387 !important;
+    --orange-12: #fab387 !important;
+    --amber-9: #f9e2af !important;
+    --amber-10: #f9e2af !important;
+    --amber-11: #f9e2af !important;
+    --amber-12: #f9e2af !important;
+    --purple-9: #cba6f7 !important;
+    --purple-10: #b4befe !important;
+    --purple-11: #cba6f7 !important;
+    --purple-12: #cba6f7 !important;
+    --violet-9: #cba6f7 !important;
+    --violet-10: #b4befe !important;
+    --violet-11: #cba6f7 !important;
+    --violet-12: #cba6f7 !important;
+
+    /* Companion / [data-interns-surface] tokens */
+    --bg: #1e1e2e !important;
+    --sunk: #181825 !important;
+    --you: #313244 !important;
+    --fg: #cdd6f4 !important;
+    --fg-2: #a6adc8 !important;
+    --fg-3: #7f849c !important;
+    --line: #313244 !important;
+    --line-2: #45475a !important;
+    --line-float: #45475a !important;
+    --fill-hover: rgba(49, 50, 68, 0.7) !important;
+    --fill-selected: #313244 !important;
+    --fill-muted: rgba(49, 50, 68, 0.5) !important;
+    --fill-code: #11111b !important;
+    --border-strong: #45475a !important;
+    --grape: #fab387 !important;
+    --grape-hover: #f9c99e !important;
+    --on-grape: #11111b !important;
+    --grape-soft: rgba(250, 179, 135, 0.14) !important;
+    --grape-text: #fab387 !important;
+    --raised: #181825 !important;
+    --modal: #181825 !important;
+    --sidebar-bg: #181825 !important;
+    --sidebar-room: #11111b !important;
+    --home-card: #181825 !important;
+    --home-composer: #181825 !important;
+    --surface-2: #313244 !important;
+    --current-fill: rgba(250, 179, 135, 0.14) !important;
+    --selection: rgba(203, 166, 247, 0.24) !important;
+    --attn: #fab387 !important;
+    --attn-text: #fab387 !important;
+    --attn-soft: rgba(250, 179, 135, 0.14) !important;
+    --attn-line: rgba(250, 179, 135, 0.35) !important;
+    --ok: #a6e3a1 !important;
+    --del: #f38ba8 !important;
+    --knob: #11111b !important;
+    --switch-off: #585b70 !important;
+    --syn-kw: #cba6f7 !important;
+    --syn-str: #a6e3a1 !important;
+
+    /* Top loading progress bar */
+    --bprogress-color: #fab387 !important;
+    --bprogress-box-shadow: 0 0 10px #fab387, 0 0 5px #fab387 !important;
+  }
+
+  /* Base shell */
+  html,
+  body {
+    background-color: #1e1e2e !important;
+    color: #cdd6f4 !important;
+  }
+
+  /* Swap light-mode black logo for dark-mode white logo when html.light is active */
+  html:not(.dark) img[src*="nav-lockup-sprite"] {
+    object-position: bottom !important;
+  }
+
+  html:not(.dark) img[src*="openrouter-light"] {
+    display: none !important;
+  }
+
+  html:not(.dark) img[src*="openrouter-dark"] {
+    display: block !important;
+  }
+
+  /* Hard-coded white/black slabs if any component bypasses semantic tokens */
+  .bg-white,
+  .bg-black,
+  .bg-neutral-950,
+  .bg-zinc-950 {
+    background-color: #181825 !important;
+  }
+
+  /* Navigation & chrome */
+  header,
+  nav[aria-label],
+  footer {
+    border-color: #313244;
+  }
+
+  /* Inline / content links → mauve (hover lavender), leaving nav/card wrappers alone */
+  .prose a,
+  a.text-link,
+  a.underline,
+  a[class*="text-link"],
+  a[class*="hover:underline"]:not([class*="bg-primary"]) {
+    color: #cba6f7;
+  }
+
+  .prose a:hover,
+  a.text-link:hover,
+  a.underline:hover,
+  a[class*="text-link"]:hover,
+  a[class*="hover:underline"]:not([class*="bg-primary"]):hover {
+    color: #b4befe;
+  }
+
+  /* Prose readability in both light & dark HTML classes */
+  .prose,
+  .prose p,
+  .prose li,
+  .prose td {
+    color: #bac2de !important;
+  }
+
+  .prose h1,
+  .prose h2,
+  .prose h3,
+  .prose h4,
+  .prose strong,
+  .prose th {
+    color: #cdd6f4 !important;
+  }
+
+  .prose code:not(pre code) {
+    background-color: #313244 !important;
+    color: #89dceb !important;
+    border-radius: 4px;
+    padding: 0.1em 0.35em;
+  }
+
+  .prose pre,
+  pre {
+    background-color: #11111b !important;
+    border-color: #313244 !important;
+    color: #cdd6f4 !important;
+  }
+
+  /* Dual-theme syntax spans: force dark token color even if html.light */
+  .highlights-dual span {
+    color: var(--hls-dark, #cdd6f4);
+  }
+
+  /* OpenRouter data tables (.or-table) */
+  .or-table {
+    --or-table-row-hover: rgba(49, 50, 68, 0.55);
+    --or-table-row-selected: rgba(203, 166, 247, 0.14);
+  }
+
+  .or-table__header,
+  .or-table thead {
+    background-color: #181825 !important;
+    border-color: #313244 !important;
+  }
+
+  /* Inputs & textareas */
+  input:not([type="checkbox"]):not([type="radio"]):not([type="range"]),
+  textarea,
+  select {
+    caret-color: #fab387;
+  }
+
+  input[type="checkbox"],
+  input[type="radio"],
+  input[type="range"] {
+    accent-color: #fab387;
+  }
+
+  /* Floating portals: Radix Dialog/Popover/Dropdown/Select, cmdk, Sonner toasts, Clerk auth */
+  [role="dialog"],
+  [role="alertdialog"],
+  [role="menu"],
+  [role="listbox"],
+  [data-radix-popper-content-wrapper] > *,
+  [cmdk-root],
+  [cmdk-dialog],
+  [cmdk-list],
+  .cl-card,
+  .cl-cardBox,
+  .cl-modalContent,
+  .cl-popoverBox,
+  .cl-userButtonPopoverCard,
+  [data-sonner-toast] {
+    background-color: #181825 !important;
+    color: #cdd6f4 !important;
+    border-color: #313244 !important;
+  }
+
+  [cmdk-input],
+  .cl-formFieldInput {
+    background-color: #313244 !important;
+    color: #cdd6f4 !important;
+    border-color: #45475a !important;
+  }
+
+  [cmdk-item][aria-selected="true"],
+  [cmdk-item][data-selected="true"],
+  [role="menuitem"][data-highlighted],
+  [role="option"][data-highlighted],
+  [role="option"][aria-selected="true"] {
+    background-color: #313244 !important;
+    color: #89dceb !important;
+  }
+
+  .cl-formButtonPrimary {
+    background-color: #fab387 !important;
+    color: #11111b !important;
+  }
+
+  .cl-footerActionLink,
+  .cl-identityPreviewEditButton {
+    color: #cba6f7 !important;
+  }
+
+  .cl-headerTitle,
+  .cl-formFieldLabel,
+  .cl-userPreviewMainIdentifier {
+    color: #cdd6f4 !important;
+  }
+
+  .cl-headerSubtitle,
+  .cl-footerActionText,
+  .cl-dividerText,
+  .cl-userPreviewSecondaryIdentifier {
+    color: #a6adc8 !important;
+  }
+
+  .cl-socialButtonsBlockButton,
+  .cl-userButtonPopoverActionButton:hover {
+    background-color: #313244 !important;
+    color: #cdd6f4 !important;
+    border-color: #45475a !important;
+  }
+
+  /* Modal backdrop dimmers */
+  [data-state="open"].fixed.inset-0,
+  .fixed.inset-0[data-state="open"],
+  .cl-modalBackdrop,
+  ::backdrop {
+    background-color: rgba(17, 17, 27, 0.72) !important;
+  }
+
+  /* Tooltips */
+  [role="tooltip"] {
+    background-color: #313244 !important;
+    color: #cdd6f4 !important;
+    border-color: #45475a !important;
+  }
+
+  ::selection {
+    background-color: rgba(203, 166, 247, 0.28);
+    color: #cdd6f4;
+  }
+
+  :focus-visible {
+    outline-color: #cba6f7 !important;
+  }
+
+  /* Scrollbars */
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #181825;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #45475a;
+    border-radius: 6px;
+    border: 2px solid #181825;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #585b70;
+  }
+}
+
+/* ==========================================================================
+   2. OpenRouter Docs (Mintlify on openrouter.ai/docs/*)
+   ========================================================================== */
+@-moz-document url-prefix("https://openrouter.ai/docs") {
+  :root,
+  html,
+  html.dark,
+  html.light,
+  .dark,
+  .light {
+    color-scheme: dark !important;
+    scrollbar-color: #585b70 #181825;
+
+    /* Mintlify RGB component triples (consumed via rgb(var(--*))) */
+    --primary: 250 179 135 !important;         /* #fab387 Peach */
+    --primary-light: 203 166 247 !important;   /* #cba6f7 Mauve (links & active nav) */
+    --primary-dark: 250 179 135 !important;    /* #fab387 Peach */
+    --tooltip-foreground: 17 17 27 !important; /* #11111b Crust */
+
+    --background-light: 30 30 46 !important;   /* #1e1e2e Base */
+    --background-dark: 30 30 46 !important;    /* #1e1e2e Base */
+
+    /* Gray scale mapped to Mocha (light text → dark surfaces) */
+    --gray-50: 205 214 244 !important;         /* #cdd6f4 Text */
+    --gray-100: 186 194 222 !important;        /* #bac2de Subtext 1 */
+    --gray-200: 166 173 200 !important;        /* #a6adc8 Subtext 0 */
+    --gray-300: 147 153 178 !important;        /* #9399b2 Overlay 2 */
+    --gray-400: 127 132 156 !important;        /* #7f849c Overlay 1 */
+    --gray-500: 108 112 134 !important;        /* #6c7086 Overlay 0 */
+    --gray-600: 88 91 112 !important;          /* #585b70 Surface 2 */
+    --gray-700: 69 71 90 !important;           /* #45475a Surface 1 */
+    --gray-800: 49 50 68 !important;           /* #313244 Surface 0 */
+    --gray-900: 24 24 37 !important;           /* #181825 Mantle */
+    --gray-950: 17 17 27 !important;           /* #11111b Crust */
+
+    /* Twoslash popups */
+    --twoslash-border-color: #313244 !important;
+    --twoslash-popup-bg: #181825 !important;
+    --twoslash-error-color: #f38ba8 !important;
+    --twoslash-warn-color: #f9e2af !important;
+    --twoslash-tag-color: #89dceb !important;
+    --twoslash-tag-annotate-color: #a6e3a1 !important;
+  }
+
+  html,
+  html.dark,
+  html.light {
+    background: #1e1e2e !important;
+    background-color: #1e1e2e !important;
+    color: #cdd6f4 !important;
+  }
+
+  body {
+    color: #cdd6f4 !important;
+  }
+
+  /* Keep Mintlify readable Mocha even if user toggled Mintlify to Light */
+  html:not(.dark) img[src*="light"].block,
+  html:not(.dark) img[src*="light"][class*="dark:hidden"] {
+    display: none !important;
+  }
+
+  html:not(.dark) img[src*="dark"].hidden,
+  html:not(.dark) img[src*="dark"][class*="dark:block"] {
+    display: block !important;
+  }
+
+  html:not(.dark) .bg-white,
+  html:not(.dark) .bg-gray-50,
+  html:not(.dark) .bg-gray-100 {
+    background-color: #181825 !important;
+  }
+
+  html:not(.dark) .bg-blue-50,
+  html:not(.dark) .bg-sky-50 {
+    background-color: rgba(137, 180, 250, 0.14) !important;
+    border-color: rgba(137, 180, 250, 0.35) !important;
+    color: #cdd6f4 !important;
+  }
+
+  html:not(.dark) .bg-green-50,
+  html:not(.dark) .bg-emerald-50 {
+    background-color: rgba(166, 227, 161, 0.14) !important;
+    border-color: rgba(166, 227, 161, 0.35) !important;
+    color: #cdd6f4 !important;
+  }
+
+  html:not(.dark) .bg-amber-50,
+  html:not(.dark) .bg-yellow-50 {
+    background-color: rgba(249, 226, 175, 0.14) !important;
+    border-color: rgba(249, 226, 175, 0.35) !important;
+    color: #cdd6f4 !important;
+  }
+
+  html:not(.dark) .bg-red-50 {
+    background-color: rgba(243, 139, 168, 0.14) !important;
+    border-color: rgba(243, 139, 168, 0.35) !important;
+    color: #cdd6f4 !important;
+  }
+
+  html:not(.dark) .text-blue-800,
+  html:not(.dark) .text-blue-900 {
+    color: #89b4fa !important;
+  }
+
+  html:not(.dark) .text-green-800,
+  html:not(.dark) .text-green-900 {
+    color: #a6e3a1 !important;
+  }
+
+  html:not(.dark) .text-gray-950,
+  html:not(.dark) .text-gray-900,
+  html:not(.dark) .text-gray-800,
+  html:not(.dark) h1,
+  html:not(.dark) h2,
+  html:not(.dark) h3,
+  html:not(.dark) h4,
+  html:not(.dark) .prose th,
+  html:not(.dark) .prose strong {
+    color: #cdd6f4 !important;
+  }
+
+  html:not(.dark) .prose,
+  html:not(.dark) .prose p,
+  html:not(.dark) .prose li,
+  html:not(.dark) .prose td,
+  html:not(.dark) .text-gray-700,
+  html:not(.dark) .text-gray-600,
+  html:not(.dark) .text-gray-500 {
+    color: #bac2de !important;
+  }
+
+  html:not(.dark) .border-gray-200,
+  html:not(.dark) .border-gray-100,
+  html:not(.dark) .border-gray-950\/10 {
+    border-color: #313244 !important;
+  }
+
+  /* Navbar & sidebar chrome */
+  #navbar,
+  #sidebar,
+  header {
+    border-color: #313244 !important;
+  }
+
+  /* Code blocks & inline code */
+  .code-block,
+  .bg-codeblock,
+  .dark .dark\:bg-codeblock,
+  pre {
+    background-color: #11111b !important;
+    border-color: #313244 !important;
+  }
+
+  :not(pre) > code {
+    background-color: #313244 !important;
+    color: #89dceb !important;
+  }
+
+  /* Content links → mauve (hover lavender) */
+  article a:not([class*="bg-primary"]),
+  .prose a:not([class*="bg-primary"]) {
+    color: #cba6f7 !important;
+  }
+
+  article a:not([class*="bg-primary"]):hover,
+  .prose a:not([class*="bg-primary"]):hover {
+    color: #b4befe !important;
+  }
+
+  /* Search dialog / floating popovers */
+  [role="dialog"],
+  [role="menu"],
+  [role="listbox"],
+  [cmdk-root],
+  [cmdk-dialog] {
+    background-color: #181825 !important;
+    color: #cdd6f4 !important;
+    border-color: #313244 !important;
+  }
+
+  ::selection {
+    background-color: rgba(203, 166, 247, 0.28);
+    color: #cdd6f4;
   }
 }
