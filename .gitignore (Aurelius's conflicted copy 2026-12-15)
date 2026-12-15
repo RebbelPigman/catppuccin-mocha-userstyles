@@ -1,0 +1,29 @@
+# Hermes / env files if they ever land in this tree.
+secrets.env
+.env
+.env.*
+
+# Private keys copied into the checkout by accident.
+*.pem
+*.p12
+*.key
+id_rsa
+id_rsa.pub
+id_ed25519
+id_ed25519.pub
+
+# Local tooling
+.direnv/
+.venv/
+__pycache__/
+*~
+*.swp
+.ipynb_checkpoints/
+
+# Local agent instance configs and symlinked shared skills.
+CLAUDE.md
+CLAUDE.local.md
+GEMINI.md
+.agents/
+.claude/settings.local.json
+.claude/skills/
