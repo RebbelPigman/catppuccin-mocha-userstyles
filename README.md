@@ -1,6 +1,6 @@
 # Catppuccin Mocha userstyles
 
-Stylus userstyles for Kick, Rumble, YouTube, YouTube Music, Google, Teams, OneDrive, GitHub, Grok, Discord, Spotify, QuillBot, Claude, DuckDuckGo, Stylus, Proton, X/Twitter, WhatsApp Web, Takealot, Wootware, and OpenRouter. Mocha base `#1e1e2e`, peach primary, mauve links/chips, sky channel names. Google includes Colab.
+Stylus userstyles for Kick, Rumble, YouTube, YouTube Music, Google, Teams, OneDrive, Dropbox, GitHub, Grok, Discord, Spotify, QuillBot, Claude, DuckDuckGo, Stylus, Proton, X/Twitter, WhatsApp Web, Takealot, Wootware, and OpenRouter. Mocha base `#1e1e2e`, peach primary, mauve links/chips, sky channel names. Google includes Colab.
 
 **Upstream base:** site themes are checked against and often adapted from [catppuccin/userstyles](https://github.com/catppuccin/userstyles) (Mocha + peach/mauve/sky pack conventions on top).
 
@@ -10,7 +10,7 @@ Install with [Stylus](https://add0n.com/stylus.html). Leave **Check for updates*
 
 One Stylus install pulls every site style in this repo. Use **either** this pack **or** the per-site styles — not both (they would double-apply).
 
-[![Install everything](https://img.shields.io/badge/Install-Everything_1.12.0-cba6f7?style=for-the-badge)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/all-catppuccin-mocha.user.css)
+[![Install everything](https://img.shields.io/badge/Install-Everything_1.13.0-cba6f7?style=for-the-badge)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/all-catppuccin-mocha.user.css)
 
 Raw: [all-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/all-catppuccin-mocha.user.css)
 
@@ -23,6 +23,7 @@ Raw: [all-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPig
 [![Install Google](https://img.shields.io/badge/Install-Google_1.2.0-116b59)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/google-catppuccin-mocha.user.css)
 [![Install Teams](https://img.shields.io/badge/Install-Teams_1.0.0-116b59)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/teams-catppuccin-mocha.user.css)
 [![Install OneDrive](https://img.shields.io/badge/Install-OneDrive_1.0.0-116b59)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/onedrive-catppuccin-mocha.user.css)
+[![Install Dropbox](https://img.shields.io/badge/Install-Dropbox_1.0.0-116b59)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/dropbox-catppuccin-mocha.user.css)
 [![Install GitHub](https://img.shields.io/badge/Install-GitHub_1.1.0-116b59)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/github-catppuccin-mocha.user.css)
 [![Install Grok](https://img.shields.io/badge/Install-Grok_1.0.7-116b59)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/grok-catppuccin-mocha.user.css)
 [![Install Discord](https://img.shields.io/badge/Install-Discord_1.1.1-116b59)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/discord-catppuccin-mocha.user.css)
@@ -40,7 +41,7 @@ Raw: [all-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPig
 
 | Style | Version | File |
 | --- | --- | --- |
-| **Everything** | **1.12.0** | [all-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/all-catppuccin-mocha.user.css) |
+| **Everything** | **1.13.0** | [all-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/all-catppuccin-mocha.user.css) |
 | Kick Catppuccin Mocha | 1.0.3 | [individual/kick-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/kick-catppuccin-mocha.user.css) |
 | Rumble Catppuccin Mocha | 1.0.1 | [individual/rumble-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/rumble-catppuccin-mocha.user.css) |
 | YouTube Catppuccin Mocha | 1.1.4 | [individual/youtube-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/youtube-catppuccin-mocha.user.css) |
@@ -48,6 +49,7 @@ Raw: [all-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPig
 | Google Catppuccin Mocha | 1.2.0 | [individual/google-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/google-catppuccin-mocha.user.css) |
 | Teams Catppuccin Mocha | 1.0.0 | [individual/teams-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/teams-catppuccin-mocha.user.css) |
 | OneDrive Catppuccin Mocha | 1.0.0 | [individual/onedrive-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/onedrive-catppuccin-mocha.user.css) |
+| Dropbox Catppuccin Mocha | 1.0.0 | [individual/dropbox-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/dropbox-catppuccin-mocha.user.css) |
 | GitHub Catppuccin Mocha | 1.1.0 | [individual/github-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/github-catppuccin-mocha.user.css) |
 | Grok Catppuccin Mocha | 1.0.7 | [individual/grok-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/grok-catppuccin-mocha.user.css) |
 | Discord Catppuccin Mocha | 1.1.1 | [individual/discord-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/discord-catppuccin-mocha.user.css) |
@@ -72,6 +74,8 @@ Raw: [all-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPig
 **Teams** matches `teams.cloud.microsoft` and `teams.microsoft.com`. It overrides Fluent v9 tokens (peach primary, mauve links and mentions, sky chat and channel names) and includes a small classic-shell block. Sign-in at `login.microsoftonline.com` is not themed. Set Teams to Dark, and enable Stylus CSP patching if the shell stays blue.
 
 **OneDrive** matches `onedrive.live.com`, `photos.onedrive.com`, and every `{tenant}-my.sharepoint.com` host (OneDrive for Business, including `eduvosonline-my.sharepoint.com`). Team sites on `{tenant}.sharepoint.com` are not matched. File-type icons and photo thumbnails are left alone. Set OneDrive to Dark, and enable Stylus CSP patching if the shell stays blue.
+
+**Dropbox** matches `dropbox.com` and every subdomain (`www`, `app`, `paper`). The `dropboxstatic.com` CDN is not a page host and is not matched; `dropboxforum.com` is not themed. Hand-rolled (no upstream Catppuccin userstyle) from Dropbox's DIG design tokens: every `--dig-color__*` variant (`.dig-Theme`, `--bright`/`--dark`, `.dig-Mode--*`, vis2023) is forced to Mocha, replacing the near-black `#050505` dark theme. Peach primary buttons and focus ring, mauve links, sky folders and chips; file-type icons stay light so they read. Top bar and left nav on mantle, file browser on base; DIG modals, menus, popovers, tooltips, and snackbars covered. Login/register pages get the token remap only. Prefer Dropbox **Dark**, and enable Stylus CSP patching if the page stays light. Install the Everything pack or this per-site style, not both.
 
 **GitHub** matches `github.com` and `gist.github.com`. Peach primary buttons, mauve links, sky mentions/names. v1.1.0 adds a `docs.github.com` block (Primer Brand tokens, banners, menus/search overlay) from [catppuccin/userstyles](https://github.com/catppuccin/userstyles) GitHub Docs (PR 2366), forced Mocha.
 

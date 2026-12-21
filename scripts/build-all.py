@@ -7,7 +7,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "all-catppuccin-mocha.user.css"
-VERSION = "1.12.0"
+VERSION = "1.13.0"
 
 FILES = [
     "individual/kick-catppuccin-mocha.user.css",
@@ -17,6 +17,7 @@ FILES = [
     "individual/google-catppuccin-mocha.user.css",
     "individual/teams-catppuccin-mocha.user.css",
     "individual/onedrive-catppuccin-mocha.user.css",
+    "individual/dropbox-catppuccin-mocha.user.css",
     "individual/github-catppuccin-mocha.user.css",
     "individual/grok-catppuccin-mocha.user.css",
     "individual/discord-catppuccin-mocha.user.css",
@@ -39,7 +40,7 @@ HEADER = f"""/* ==UserStyle==
 @name         Catppuccin Mocha — Everything
 @namespace    github.com/RebbelPigman
 @version      {VERSION}
-@description  One-click install of every Catppuccin Mocha userstyle in this repo (Kick, Rumble, YouTube, YouTube Music, Google, Teams, OneDrive, GitHub, Grok, Discord, Spotify, QuillBot, Claude, DuckDuckGo, Stylus, Proton, X/Twitter, WhatsApp Web, Takealot, Wootware, OpenRouter). Use this OR the per-site styles — not both. Mocha base #1e1e2e, peach primary, mauve links, sky names.
+@description  One-click install of every Catppuccin Mocha userstyle in this repo (Kick, Rumble, YouTube, YouTube Music, Google, Teams, OneDrive, Dropbox, GitHub, Grok, Discord, Spotify, QuillBot, Claude, DuckDuckGo, Stylus, Proton, X/Twitter, WhatsApp Web, Takealot, Wootware, OpenRouter). Use this OR the per-site styles — not both. Mocha base #1e1e2e, peach primary, mauve links, sky names.
 @author       Rebbel
 @license      MIT
 

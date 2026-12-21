@@ -1,0 +1,397 @@
+/* ==UserStyle==
+@name         Dropbox Catppuccin Mocha
+@namespace    github.com/RebbelPigman
+@version      1.0.0
+@description  Catppuccin Mocha for Dropbox (dropbox.com, www, app, Paper). Hand-rolled from DIG design tokens (no upstream). Forced Mocha on every DIG theme/mode variant. Peach primary, mauve links, sky folders/chips. Login gets the token remap only.
+@author       Rebbel
+@license      MIT
+@updateURL    https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/dropbox-catppuccin-mocha.user.css
+@downloadURL  https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/dropbox-catppuccin-mocha.user.css
+==/UserStyle== */
+
+/*
+  No catppuccin/userstyles Dropbox port exists. Dropbox paints through DIG
+  (@dropbox/dig-components) custom properties: --dig-color__* on :root,
+  .dig-Theme, .dig-Theme--bright / --dark, .dig-Mode--bright / --dark and the
+  vis2023 variants. Dark DIG is near-black (#050505 / #121211 / #0a0a0a).
+  Every variant is remapped to Mocha, and the properties are reapplied on
+  html * so nested theme wrappers cannot bring the near-black back.
+  html * only carries custom properties, never background or color.
+  dropboxstatic.com is a CDN, not a page host, so it is not matched.
+
+  Block 1 (all of dropbox.com, login included): token remap + page base.
+  Block 2 (app pages, not login/register/reset): chrome, main, portals.
+*/
+
+@-moz-document domain("dropbox.com") {
+  html,
+  :root,
+  body,
+  html *,
+  .dig-Theme,
+  .dig-Theme--bright,
+  .dig-Theme--dark,
+  .dig-Mode--bright,
+  .dig-Mode--dark,
+  .dig-Theme-vis2023,
+  .dig-Theme-vis2023--bright,
+  .dig-Theme-vis2023--dark {
+    --scheme__color: dark !important;
+    --dig-color-scheme: dark !important;
+
+    /* Selection (selected rows, toggles) */
+    --dig-color__selection__base: #fab387 !important;
+    --dig-color__selection__base--state-1: #f5e0dc !important;
+    --dig-color__selection__base--state-2: #f2cdcd !important;
+    --dig-color__selection__on-base: #11111b !important;
+    --dig-color__selection__surface: #313244 !important;
+    --dig-color__selection__surface--state-1: #45475a !important;
+    --dig-color__selection__surface--state-2: #585b70 !important;
+    --dig-color__selection__on-surface: #cdd6f4 !important;
+
+    /* Identity (avatars, member chips) */
+    --dig-color__identity__yellow: #f9e2af !important;
+    --dig-color__identity__on-yellow: #11111b !important;
+    --dig-color__identity__green: #a6e3a1 !important;
+    --dig-color__identity__on-green: #11111b !important;
+    --dig-color__identity__purple: #cba6f7 !important;
+    --dig-color__identity__on-purple: #11111b !important;
+    --dig-color__identity__red: #f38ba8 !important;
+    --dig-color__identity__on-red: #11111b !important;
+    --dig-color__identity__cyan: #89dceb !important;
+    --dig-color__identity__on-cyan: #11111b !important;
+    --dig-color__identity__magenta: #f5c2e7 !important;
+    --dig-color__identity__on-magenta: #11111b !important;
+    --dig-color__identity__blue: #89b4fa !important;
+    --dig-color__identity__on-blue: #11111b !important;
+    --dig-color__identity__orange: #fab387 !important;
+    --dig-color__identity__on-orange: #11111b !important;
+
+    /* Folders: sky instead of Dropbox blue. File icons stay light paper. */
+    --dig-color__folder__closed: #89dceb !important;
+    --dig-color__folder__outside: #89dceb !important;
+    --dig-color__folder__inside: #74c7ec !important;
+    --dig-color__foldericon__container: #89dceb !important;
+    --dig-color__foldericon__shadow: #74c7ec !important;
+    --dig-color__foldericon__icon: #209fb5 !important;
+    --dig-color__foldericon__icon-shadow: #04a5e5 !important;
+    --dig-color__fileicon__container: #bac2de !important;
+    --dig-color__fileicon__shadow: #7f849c !important;
+    --dig-color__fileicon__icon: #45475a !important;
+    --dig-color__fileicon__icon-shadow: #313244 !important;
+
+    /* Primary / CTA: peach */
+    --dig-color__primary-cta__base: #fab387 !important;
+    --dig-color__primary-cta__base--state-1: #f5e0dc !important;
+    --dig-color__primary-cta__base--state-2: #f2cdcd !important;
+    --dig-color__primary-cta__on-base: #11111b !important;
+    --dig-color__primary__base: #fab387 !important;
+    --dig-color__primary__base--state-1: #f5e0dc !important;
+    --dig-color__primary__base--state-2: #f2cdcd !important;
+    --dig-color__primary__on-base: #11111b !important;
+    --dig-color__primary__surface: #313244 !important;
+    --dig-color__primary__surface--state-1: #45475a !important;
+    --dig-color__primary__surface--state-2: #585b70 !important;
+    --dig-color__primary__on-surface: #fab387 !important;
+    --dig-color__icon__accent: #fab387 !important;
+
+    /* Surfaces */
+    --dig-color__background__base: #1e1e2e !important;
+    --dig-color__background__overlay: #1e1e2ed9 !important;
+    --dig-color__background__subtle: #181825 !important;
+    --dig-color__background__raised: #181825 !important;
+    --dig-color__background__sunken: #11111b !important;
+
+    /* Text + borders */
+    --dig-color__text__base: #cdd6f4 !important;
+    --dig-color__text__subtle: #a6adc8 !important;
+    --dig-color__border__base: #585b70 !important;
+    --dig-color__border__subtle: #cdd6f41f !important;
+    --dig-color__border__bold: #6c7086 !important;
+    --dig-color__border__subtle--on-base: #313244 !important;
+
+    --dig-color__disabled__base: #45475a !important;
+    --dig-color__disabled__on-base: #6c7086 !important;
+    --dig-color__disabled__surface: #313244 !important;
+    --dig-color__disabled__on-surface: #6c7086 !important;
+
+    /* Secondary (default buttons, inverted pills) */
+    --dig-color__secondary__base: #cdd6f4 !important;
+    --dig-color__secondary__base--state-1: #bac2de !important;
+    --dig-color__secondary__base--state-2: #a6adc8 !important;
+    --dig-color__secondary__on-base: #11111b !important;
+    --dig-color__secondary__surface: #313244 !important;
+    --dig-color__secondary__surface--state-1: #45475a !important;
+    --dig-color__secondary__surface--state-2: #585b70 !important;
+    --dig-color__secondary__on-surface: #cdd6f4 !important;
+
+    /* Status */
+    --dig-color__warning__base: #f9e2af !important;
+    --dig-color__warning__base--state-1: color-mix(in srgb, #f9e2af 85%, #1e1e2e) !important;
+    --dig-color__warning__base--state-2: color-mix(in srgb, #f9e2af 70%, #1e1e2e) !important;
+    --dig-color__warning__on-base: #11111b !important;
+    --dig-color__warning__surface: color-mix(in srgb, #f9e2af 16%, #1e1e2e) !important;
+    --dig-color__warning__surface--state-1: color-mix(in srgb, #f9e2af 24%, #1e1e2e) !important;
+    --dig-color__warning__surface--state-2: color-mix(in srgb, #f9e2af 32%, #1e1e2e) !important;
+    --dig-color__warning__on-surface: #f9e2af !important;
+
+    --dig-color__success__base: #a6e3a1 !important;
+    --dig-color__success__base--state-1: color-mix(in srgb, #a6e3a1 85%, #1e1e2e) !important;
+    --dig-color__success__base--state-2: color-mix(in srgb, #a6e3a1 70%, #1e1e2e) !important;
+    --dig-color__success__on-base: #11111b !important;
+    --dig-color__success__surface: color-mix(in srgb, #a6e3a1 16%, #1e1e2e) !important;
+    --dig-color__success__surface--state-1: color-mix(in srgb, #a6e3a1 24%, #1e1e2e) !important;
+    --dig-color__success__surface--state-2: color-mix(in srgb, #a6e3a1 32%, #1e1e2e) !important;
+    --dig-color__success__on-surface: #a6e3a1 !important;
+
+    --dig-color__alert__base: #f38ba8 !important;
+    --dig-color__alert__base--state-1: color-mix(in srgb, #f38ba8 85%, #1e1e2e) !important;
+    --dig-color__alert__base--state-2: color-mix(in srgb, #f38ba8 70%, #1e1e2e) !important;
+    --dig-color__alert__on-base: #11111b !important;
+    --dig-color__alert__surface: color-mix(in srgb, #f38ba8 16%, #1e1e2e) !important;
+    --dig-color__alert__surface--state-1: color-mix(in srgb, #f38ba8 24%, #1e1e2e) !important;
+    --dig-color__alert__surface--state-2: color-mix(in srgb, #f38ba8 32%, #1e1e2e) !important;
+    --dig-color__alert__on-surface: #f38ba8 !important;
+
+    /* Hover / pressed washes, shadows, overlays, focus */
+    --dig-color__opacity__surface: #cdd6f414 !important;
+    --dig-color__opacity__surface--state-1: #cdd6f421 !important;
+    --dig-color__opacity__surface--state-2: #cdd6f42e !important;
+    --dig-color__shadow__elevated: #11111b80 !important;
+    --dig-color__utility__focus-ring: #fab387 !important;
+    --dig-color__utility__overlay: #11111bb3 !important;
+    --dig-color__utility__overlay-blur: #11111bb3 !important;
+
+    /* Highlights (search hits, Paper highlights) */
+    --dig-color__highlight__blue: color-mix(in srgb, #89b4fa 25%, #1e1e2e) !important;
+    --dig-color__highlight__blue--bold: color-mix(in srgb, #89b4fa 35%, #1e1e2e) !important;
+    --dig-color__highlight__blue--bolder: color-mix(in srgb, #89b4fa 45%, #1e1e2e) !important;
+    --dig-color__highlight__purple: color-mix(in srgb, #cba6f7 25%, #1e1e2e) !important;
+    --dig-color__highlight__purple--bold: color-mix(in srgb, #cba6f7 35%, #1e1e2e) !important;
+    --dig-color__highlight__purple--bolder: color-mix(in srgb, #cba6f7 45%, #1e1e2e) !important;
+    --dig-color__highlight__yellow: color-mix(in srgb, #f9e2af 25%, #1e1e2e) !important;
+    --dig-color__highlight__yellow--bold: color-mix(in srgb, #f9e2af 35%, #1e1e2e) !important;
+    --dig-color__highlight__yellow--bolder: color-mix(in srgb, #f9e2af 45%, #1e1e2e) !important;
+    --dig-color__highlight__red: color-mix(in srgb, #f38ba8 25%, #1e1e2e) !important;
+    --dig-color__highlight__red--bold: color-mix(in srgb, #f38ba8 35%, #1e1e2e) !important;
+    --dig-color__highlight__red--bolder: color-mix(in srgb, #f38ba8 45%, #1e1e2e) !important;
+    --dig-color__highlight__green: color-mix(in srgb, #a6e3a1 25%, #1e1e2e) !important;
+    --dig-color__highlight__green--bold: color-mix(in srgb, #a6e3a1 35%, #1e1e2e) !important;
+    --dig-color__highlight__green--bolder: color-mix(in srgb, #a6e3a1 45%, #1e1e2e) !important;
+
+    /* Accents (tags, labels, illustrations) */
+    --dig-color__accent__cyan: #89dceb !important;
+    --dig-color__accent__red: #f38ba8 !important;
+    --dig-color__accent__orange: #fab387 !important;
+    --dig-color__accent__green: #a6e3a1 !important;
+    --dig-color__accent__blue: #89b4fa !important;
+    --dig-color__accent__purple: #cba6f7 !important;
+    --dig-color__accent__magenta: #f5c2e7 !important;
+    --dig-color__accent__yellow: #f9e2af !important;
+    --dig-color__accent__on-accent: #11111b !important;
+
+    --dig-color__glyph__primary: #a6adc8 !important;
+    --dig-color__glyph__accent: #fab387 !important;
+    --dig-color__glyph__monochrome: #cdd6f4 !important;
+    --dig-color__illustration__dynamic-line: #cdd6f4 !important;
+
+    --dig-color__sync__success: #a6e3a1 !important;
+    --dig-color__sync__alert: #f38ba8 !important;
+    --dig-color__sync__warning: #f9e2af !important;
+    --dig-color__sync__attention: #89b4fa !important;
+    --dig-color__sync__neutral: #a6adc8 !important;
+    --dig-color__sync__icon: #11111b !important;
+  }
+
+  html,
+  body {
+    color-scheme: dark;
+    scrollbar-color: #585b70 #181825;
+    background: #1e1e2e !important;
+    background-color: #1e1e2e !important;
+    color: #cdd6f4 !important;
+  }
+
+  ::selection {
+    background: #45475a !important;
+    color: #cdd6f4 !important;
+  }
+}
+
+/* App pages: skip login / register / password reset (token remap only). */
+@-moz-document regexp("https?://([a-z0-9-]+\\.)?dropbox\\.com/(?!login|register|forgot|password_reset|logout|oauth2).*") {
+  /* Chrome: top bar + left nav (mantle) */
+  [class*="dig-GlobalHeader"],
+  [class*="dig-AppHeader"],
+  [class*="dig-SideNav"],
+  [class*="dig-Sidebar"],
+  [class*="maestro-nav"],
+  [class*="left-nav"],
+  [class*="LeftNav"],
+  [data-testid*="left-nav" i],
+  [data-testid*="global-header" i],
+  body > div header[role="banner"] {
+    background: #181825 !important;
+    background-color: #181825 !important;
+    color: #cdd6f4 !important;
+    border-color: #313244 !important;
+  }
+
+  [class*="maestro-nav"] [aria-current="page"],
+  [class*="left-nav"] [aria-current="page"],
+  [class*="LeftNav"] [aria-current="page"],
+  [class*="dig-SideNav"] [aria-current="page"] {
+    background: #313244 !important;
+    color: #fab387 !important;
+  }
+
+  /* Main canvas (base) with readable text */
+  main,
+  [role="main"],
+  [class*="maestro-app"],
+  [class*="maestro-portal"],
+  #embedded-app {
+    background-color: #1e1e2e !important;
+    color: #cdd6f4 !important;
+  }
+
+  /* File browser rows */
+  [role="grid"],
+  [role="row"],
+  [role="gridcell"],
+  table,
+  thead,
+  tbody,
+  tr {
+    background-color: transparent;
+    color: #cdd6f4;
+    border-color: #313244;
+  }
+
+  [role="row"]:hover,
+  tr:hover {
+    background-color: #cdd6f414 !important;
+  }
+
+  [role="row"][aria-selected="true"] {
+    background-color: #313244 !important;
+  }
+
+  /* Names: file rows read as text, folder rows sky */
+  [role="row"] a[href] {
+    color: #cdd6f4 !important;
+  }
+
+  [role="row"] a[href*="/home/"]:not([href*="preview="]),
+  [role="row"] a[href*="/folder/"],
+  [role="row"] a[href*="/scl/fo/"] {
+    color: #89dceb !important;
+  }
+
+  /* Links mauve (buttons excluded) */
+  a[href]:not([class*="dig-Button"]):not([class*="dig-IconButton"]):not([role="button"]):not([role="menuitem"]):not([role="tab"]) {
+    color: #cba6f7;
+  }
+
+  a[href]:not([class*="dig-Button"]):not([class*="dig-IconButton"]):not([role="button"]):not([role="menuitem"]):not([role="tab"]):hover {
+    color: #b4befe;
+  }
+
+  /* Primary actions only (not every button) */
+  .dig-Button--primary,
+  .dig-Button--primary-cta {
+    background-color: #fab387 !important;
+    border-color: #fab387 !important;
+    color: #11111b !important;
+  }
+
+  .dig-Button--primary:hover,
+  .dig-Button--primary-cta:hover {
+    background-color: #f5e0dc !important;
+    border-color: #f5e0dc !important;
+  }
+
+  /* Chips / tags: sky */
+  .dig-Chip,
+  [class*="dig-Chip--"],
+  .dig-Badge {
+    background-color: #313244 !important;
+    color: #89dceb !important;
+    border-color: #45475a !important;
+  }
+
+  /* Inputs */
+  .dig-TextInput-container,
+  .dig-TextArea,
+  .dig-Select,
+  input[type="text"],
+  input[type="search"],
+  input[type="email"],
+  input[type="url"],
+  textarea {
+    background-color: #11111b !important;
+    color: #cdd6f4 !important;
+    border-color: #45475a !important;
+    caret-color: #fab387;
+  }
+
+  .dig-TextInput-container input,
+  .dig-TextInput-input {
+    background-color: transparent !important;
+    color: #cdd6f4 !important;
+  }
+
+  ::placeholder {
+    color: #7f849c !important;
+  }
+
+  /* Floating portals: modals, menus, popovers, tooltips, toasts */
+  .dig-Modal-content,
+  .dig-Modal-body,
+  .dig-Modal-header,
+  .dig-Modal-footer,
+  .dig-Menu,
+  .dig-Menu-canvas,
+  .dig-Popover-content,
+  .dig-Typeahead-results,
+  .dig-Drawer,
+  [role="menu"],
+  [role="listbox"] {
+    background-color: #181825 !important;
+    color: #cdd6f4 !important;
+    border-color: #313244 !important;
+  }
+
+  .dig-Modal-overlay,
+  .dig-Modal-backdrop,
+  .dig-Overlay {
+    background-color: #11111bb3 !important;
+  }
+
+  .dig-Tooltip,
+  .dig-Tooltip-content,
+  [role="tooltip"] {
+    background-color: #313244 !important;
+    color: #cdd6f4 !important;
+    border-color: #45475a !important;
+  }
+
+  .dig-Snackbar,
+  .dig-Toast,
+  [class*="dig-Snackbar-"] {
+    background-color: #313244 !important;
+    color: #cdd6f4 !important;
+  }
+
+  [role="menuitem"]:hover,
+  [role="option"]:hover,
+  [role="option"][aria-selected="true"] {
+    background-color: #313244 !important;
+  }
+
+  pre,
+  code {
+    background-color: #181825 !important;
+    color: #cdd6f4 !important;
+  }
+}
