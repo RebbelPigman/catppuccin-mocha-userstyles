@@ -10,7 +10,7 @@ Install with [Stylus](https://add0n.com/stylus.html). Leave **Check for updates*
 
 One Stylus install pulls every site style in this repo. Use **either** this pack **or** the per-site styles — not both (they would double-apply).
 
-[![Install everything](https://img.shields.io/badge/Install-Everything_1.14.0-cba6f7?style=for-the-badge)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/all-catppuccin-mocha.user.css)
+[![Install everything](https://img.shields.io/badge/Install-Everything_1.14.1-cba6f7?style=for-the-badge)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/all-catppuccin-mocha.user.css)
 
 Raw: [all-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/all-catppuccin-mocha.user.css)
 
@@ -20,7 +20,7 @@ Raw: [all-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPig
 [![Install Rumble](https://img.shields.io/badge/Install-Rumble_1.0.1-116b59)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/rumble-catppuccin-mocha.user.css)
 [![Install YouTube](https://img.shields.io/badge/Install-YouTube_1.1.4-116b59)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/youtube-catppuccin-mocha.user.css)
 [![Install YouTube Music](https://img.shields.io/badge/Install-YouTube_Music_1.0.0-116b59)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/youtube-music-catppuccin-mocha.user.css)
-[![Install Google](https://img.shields.io/badge/Install-Google_1.3.0-116b59)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/google-catppuccin-mocha.user.css)
+[![Install Google](https://img.shields.io/badge/Install-Google_1.3.1-116b59)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/google-catppuccin-mocha.user.css)
 [![Install Teams](https://img.shields.io/badge/Install-Teams_1.0.0-116b59)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/teams-catppuccin-mocha.user.css)
 [![Install OneDrive](https://img.shields.io/badge/Install-OneDrive_1.0.0-116b59)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/onedrive-catppuccin-mocha.user.css)
 [![Install Dropbox](https://img.shields.io/badge/Install-Dropbox_1.0.0-116b59)](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/dropbox-catppuccin-mocha.user.css)
@@ -41,12 +41,12 @@ Raw: [all-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPig
 
 | Style | Version | File |
 | --- | --- | --- |
-| **Everything** | **1.14.0** | [all-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/all-catppuccin-mocha.user.css) |
+| **Everything** | **1.14.1** | [all-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/all-catppuccin-mocha.user.css) |
 | Kick Catppuccin Mocha | 1.0.3 | [individual/kick-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/kick-catppuccin-mocha.user.css) |
 | Rumble Catppuccin Mocha | 1.0.1 | [individual/rumble-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/rumble-catppuccin-mocha.user.css) |
 | YouTube Catppuccin Mocha | 1.1.4 | [individual/youtube-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/youtube-catppuccin-mocha.user.css) |
 | YouTube Music Catppuccin Mocha | 1.0.0 | [individual/youtube-music-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/youtube-music-catppuccin-mocha.user.css) |
-| Google Catppuccin Mocha | 1.3.0 | [individual/google-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/google-catppuccin-mocha.user.css) |
+| Google Catppuccin Mocha | 1.3.1 | [individual/google-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/google-catppuccin-mocha.user.css) |
 | Teams Catppuccin Mocha | 1.0.0 | [individual/teams-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/teams-catppuccin-mocha.user.css) |
 | OneDrive Catppuccin Mocha | 1.0.0 | [individual/onedrive-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/onedrive-catppuccin-mocha.user.css) |
 | Dropbox Catppuccin Mocha | 1.0.0 | [individual/dropbox-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPigman/catppuccin-mocha-userstyles/main/individual/dropbox-catppuccin-mocha.user.css) |
@@ -69,7 +69,7 @@ Raw: [all-catppuccin-mocha.user.css](https://raw.githubusercontent.com/RebbelPig
 
 **YouTube** imports the Catppuccin library from `userstyles.catppuccin.com` at apply time (LESS). Covers YouTube, Studio, and mobile. YouTube Music is self-contained and only matches `music.youtube.com`.
 
-**Google** is one file: a shared Material token layer for `*.google.com` (login at `accounts.google.com` excluded), plus product blocks from [catppuccin/userstyles](https://github.com/catppuccin/userstyles) children — Search (incl. Images + international TLDs), Drive, Gemini, and Photos — and a hand-rolled **Colab** block (`colab.research.google.com`, `colab.google`) from live `--colab-*` tokens (no upstream). Prefer Colab **Site → Theme → Dark** and a dark editor (Classic Dark) so Monaco syntax stays light-on-Mocha. Cell output iframes are sandboxed and stay host-themed. Gmail, Docs, Calendar, Keep, Meet, and Chat are not upstream yet. v1.3.0: Search/homepage and the account menu/app launcher (`ogs.google.com`), and Gemini (new `--lumi-sys-*` UI), are compiled from upstream LESS (including open fix PRs 2365 and 2384) with Mocha forced for light and dark OS schemes; Gemini's input keeps its native pill shape. Gemini code blocks no longer pull the external highlight.js colour sheet.
+**Google** is one file: a shared Material token layer for `*.google.com` (login at `accounts.google.com` excluded), plus product blocks from [catppuccin/userstyles](https://github.com/catppuccin/userstyles) children — Search (incl. Images + international TLDs), Drive, Gemini, and Photos — and a hand-rolled **Colab** block (`colab.research.google.com`, `colab.google`) from live `--colab-*` tokens (no upstream). Prefer Colab **Site → Theme → Dark** and a dark editor (Classic Dark) so Monaco syntax stays light-on-Mocha. Cell output iframes are sandboxed and stay host-themed. Gmail, Docs, Calendar, Keep, Meet, and Chat are not upstream yet. v1.3.0: Search/homepage and the account menu/app launcher (`ogs.google.com`), and Gemini (new `--lumi-sys-*` UI), are compiled from upstream LESS (including open fix PRs 2365 and 2384) with Mocha forced for light and dark OS schemes; Gemini's input keeps its native pill shape. v1.3.1 themes the AI Overview / AI Mode panels on Search (text, sources card, feedback buttons, "Ask anything" box, left rail), which redeclare Google's light palette on their own wrappers. Gemini code blocks no longer pull the external highlight.js colour sheet.
 
 **Teams** matches `teams.cloud.microsoft` and `teams.microsoft.com`. It overrides Fluent v9 tokens (peach primary, mauve links and mentions, sky chat and channel names) and includes a small classic-shell block. Sign-in at `login.microsoftonline.com` is not themed. Set Teams to Dark, and enable Stylus CSP patching if the shell stays blue.
 
